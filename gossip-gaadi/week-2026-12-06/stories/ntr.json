@@ -1,0 +1,487 @@
+{
+  "slug": "ntr",
+  "name_en": "NTR",
+  "name_te": "ఎన్టీఆర్",
+  "te": {
+    "lines": [
+      {
+        "say": "ఒకప్పుడు ప్రభుత్వ ఆఫీసులో సబ్-రిజిస్ట్రార్. తర్వాత తెరపై శ్రీకృష్ణుడు, శ్రీరాముడు. ఆ తర్వాత రాష్ట్రానికి ముఖ్యమంత్రి.",
+        "chapter": "హుక్",
+        "card": {
+          "small": "ఒకే జీవితం",
+          "big": "3 అవతారాలు",
+          "sub": "ఉద్యోగి · నటుడు · ముఖ్యమంత్రి",
+          "pill": "నిజమైన కథ"
+        }
+      },
+      {
+        "say": "ఆయనే నందమూరి తారక రామారావు. మనందరి ఎన్టీఆర్.",
+        "card": {
+          "small": "నందమూరి తారక రామారావు",
+          "big": "ఎన్టీఆర్",
+          "sub": "మనందరి ఎన్టీఆర్",
+          "pill": ""
+        }
+      },
+      {
+        "say": "పంతొమ్మిది వందల ఇరవై మూడు, మే ఇరవై ఎనిమిదిన, కృష్ణా జిల్లా నిమ్మకూరులో ఒక రైతు కుటుంబంలో పుట్టారు.",
+        "chapter": "మూలాలు",
+        "card": {
+          "small": "పుట్టిన రోజు · 28 మే 1923",
+          "big": "నిమ్మకూరు",
+          "sub": "కృష్ణా జిల్లా · రైతు కుటుంబం",
+          "pill": ""
+        }
+      },
+      {
+        "say": "విజయవాడలో చదువుకుని, గుంటూరు ఆంధ్ర క్రిస్టియన్ కాలేజీ నుంచి డిగ్రీ పూర్తి చేశారు.",
+        "card": {
+          "small": "చదువు",
+          "big": "డిగ్రీ",
+          "sub": "ఆంధ్ర క్రిస్టియన్ కాలేజీ, గుంటూరు",
+          "pill": ""
+        }
+      },
+      {
+        "say": "తర్వాత ప్రభుత్వ ఉద్యోగం సంపాదించి, మంగళగిరిలో సబ్-రిజిస్ట్రార్‌గా చేరారు.",
+        "card": {
+          "small": "మొదటి ఉద్యోగం",
+          "big": "మంగళగిరి",
+          "sub": "సబ్-రిజిస్ట్రార్ ఉద్యోగం",
+          "pill": "ప్రభుత్వ ఉద్యోగం"
+        }
+      },
+      {
+        "say": "కానీ ఆ ఉద్యోగానికి రాజీనామా చేసి, సినిమాల వైపు నడిచారు. ఆ ఒక్క నిర్ణయం తర్వాత ఏం జరిగిందో తెలిస్తే ఆశ్చర్యపోతారు.",
+        "card": {
+          "small": "ఒక్క నిర్ణయం",
+          "big": "రాజీనామా",
+          "sub": "తర్వాత ఏం జరిగింది?",
+          "pill": ""
+        }
+      },
+      {
+        "say": "ఆయన మొదట సంతకం చేసిన సినిమా 'పల్లెటూరి పిల్ల'. కానీ ముందు రిలీజ్ అయింది మాత్రం వేరే సినిమా.",
+        "chapter": "మొదటి అడుగు",
+        "card": {
+          "small": "మొదట సంతకం చేసిన సినిమా",
+          "big": "ట్విస్ట్",
+          "sub": "పల్లెటూరి పిల్ల · రిలీజ్ 1950",
+          "pill": "ముందు రిలీజ్ అయింది వేరే సినిమా"
+        }
+      },
+      {
+        "say": "పంతొమ్మిది వందల నలభై తొమ్మిదిలో, ఎల్.వి. ప్రసాద్ 'మన దేశం' లో పోలీస్ ఇన్‌స్పెక్టర్‌గా తెరపై కనిపించారు.",
+        "card": {
+          "small": "మొదటి రిలీజ్ · 1949",
+          "big": "మన దేశం",
+          "sub": "పోలీస్ ఇన్‌స్పెక్టర్ పాత్ర",
+          "pill": ""
+        }
+      },
+      {
+        "say": "పంతొమ్మిది వందల యాభై ఒకటిలో 'పాతాళ భైరవి', 'మల్లీశ్వరి' ఆయనకు పెద్ద విజయాలు అందించాయి.",
+        "card": {
+          "small": "1951",
+          "big": "పాతాళ భైరవి",
+          "sub": "మల్లీశ్వరి కూడా",
+          "pill": "స్టార్‌గా ఎదుగుదల"
+        }
+      },
+      {
+        "say": "పంతొమ్మిది వందల యాభై ఏడులో 'మాయాబజార్' లో మొదటిసారి శ్రీకృష్ణుడిగా నటించారు. నిజానికి ముందు నిర్మాతలు ఆయన్ని వద్దనుకున్నారు.",
+        "chapter": "దేవుడి పాత్రలు",
+        "card": {
+          "small": "1957 · మాయాబజార్",
+          "big": "శ్రీకృష్ణుడు",
+          "sub": "మొదట వద్దనుకున్న పాత్ర",
+          "pill": "తెలియని నిజం"
+        }
+      },
+      {
+        "say": "తర్వాత పదిహేడు సినిమాల్లో కృష్ణుడిగా కనిపించారు. 'లవకుశ' లో శ్రీరాముడిగా ఆయన రూపం శాశ్వతంగా నిలిచిపోయింది.",
+        "card": {
+          "small": "కృష్ణుడిగా",
+          "big": "17",
+          "sub": "సినిమాలు · లవకుశలో శ్రీరాముడు",
+          "pill": ""
+        }
+      },
+      {
+        "say": "దేవుళ్లే కాదు, 'భూకైలాస్' లో రావణుడిగా, దుర్యోధనుడిగా కూడా మెప్పించారు.",
+        "card": {
+          "small": "విలన్ పాత్రలు కూడా",
+          "big": "రావణుడు",
+          "sub": "భూకైలాస్ · దుర్యోధనుడు కూడా",
+          "pill": ""
+        }
+      },
+      {
+        "say": "'దాన వీర శూర కర్ణ' లో కృష్ణుడు, కర్ణుడు, దుర్యోధనుడు, మూడు పాత్రలు. డైరెక్టర్, ప్రొడ్యూసర్ కూడా ఆయనే.",
+        "card": {
+          "small": "దాన వీర శూర కర్ణ",
+          "big": "3 పాత్రలు",
+          "sub": "డైరెక్టర్, ప్రొడ్యూసర్ కూడా",
+          "pill": "ఒకే సినిమాలో"
+        }
+      },
+      {
+        "say": "'శ్రీ వెంకటేశ్వర మహాత్మ్యం' తర్వాత, తిరుపతి భక్తులు ఆయన ఇంటికీ వెళ్లేవారని చెబుతారు.",
+        "card": {
+          "small": "అభిమానుల భక్తి",
+          "big": "తిరుపతి",
+          "sub": "భక్తులు ఇంటికి వచ్చేవారు",
+          "pill": ""
+        }
+      },
+      {
+        "say": "దాదాపు మూడు వందల సినిమాల్లో నటించారు, డజనుకు పైగా సినిమాలకు డైరెక్షన్ చేశారు. పంతొమ్మిది వందల అరవై ఎనిమిదిలో పద్మశ్రీ అందుకున్నారు.",
+        "card": {
+          "small": "సినిమాలు",
+          "big": "300",
+          "sub": "డజనుకు పైగా డైరెక్షన్",
+          "pill": "1968 · పద్మశ్రీ"
+        }
+      },
+      {
+        "say": "పంతొమ్మిది వందల ఎనభై రెండు, మార్చి ఇరవై తొమ్మిదిన, తెలుగుదేశం పార్టీని స్థాపించారు.",
+        "chapter": "రాజకీయాలు",
+        "card": {
+          "small": "29 మార్చి 1982",
+          "big": "తెలుగుదేశం",
+          "sub": "పార్టీ స్థాపన",
+          "pill": ""
+        }
+      },
+      {
+        "say": "పంతొమ్మిది వందల ఎనభై మూడు, జనవరి తొమ్మిదిన ముఖ్యమంత్రిగా ప్రమాణం చేశారు. రాష్ట్రానికి మొదటి నాన్-కాంగ్రెస్ ముఖ్యమంత్రి ఆయనే.",
+        "card": {
+          "small": "9 జనవరి 1983",
+          "big": "ముఖ్యమంత్రి",
+          "sub": "మొదటి నాన్-కాంగ్రెస్ సీఎం",
+          "pill": "చరిత్ర సృష్టించిన రోజు"
+        }
+      },
+      {
+        "say": "మొత్తం మూడుసార్లు ముఖ్యమంత్రిగా పనిచేశారు.",
+        "card": {
+          "small": "ముఖ్యమంత్రిగా",
+          "big": "3 సార్లు",
+          "sub": "ఆంధ్రప్రదేశ్",
+          "pill": ""
+        }
+      },
+      {
+        "say": "పంతొమ్మిది వందల తొంభై ఆరు, జనవరి పద్దెనిమిదిన, హైదరాబాద్‌లో ఎన్టీఆర్ కన్నుమూశారు.",
+        "chapter": "వారసత్వం",
+        "card": {
+          "small": "వీడ్కోలు",
+          "big": "18.01.1996",
+          "sub": "హైదరాబాద్",
+          "pill": ""
+        }
+      },
+      {
+        "say": "రెండు వేల ఇరవై మూడులో, శత జయంతి సందర్భంగా ఆయన పేరుతో వంద రూపాయల నాణెం విడుదలైంది.",
+        "card": {
+          "small": "శత జయంతి · 2023",
+          "big": "₹100 నాణెం",
+          "sub": "ఎన్టీఆర్ గౌరవార్థం",
+          "pill": "రాష్ట్రపతి భవన్‌లో విడుదల"
+        }
+      },
+      {
+        "say": "ఎన్టీఆర్ సినిమాల్లో మీకు బాగా ఇష్టమైంది ఏది? కామెంట్స్‌లో చెప్పండి. సబ్‌స్క్రైబ్ చేయండి.",
+        "card": {
+          "small": "మీ ఫేవరెట్?",
+          "big": "కామెంట్",
+          "sub": "సబ్‌స్క్రైబ్ చేయండి",
+          "pill": ""
+        }
+      }
+    ],
+    "short_lines": 6,
+    "youtube": {
+      "title": "సబ్-రిజిస్ట్రార్ నుంచి ముఖ్యమంత్రి వరకు | ఎన్టీఆర్ అసలు కథ | NTR Untold Story",
+      "description": "ప్రభుత్వ ఉద్యోగి, తెరపై శ్రీకృష్ణుడు, తర్వాత ముఖ్యమంత్రి. ఒకే జీవితంలో ఇన్ని అవతారాలు ఎలా?\nనిమ్మకూరులో పుట్టిన నందమూరి తారక రామారావు, 'మన దేశం' నుంచి 'మాయాబజార్', 'లవకుశ' వరకు ఎలా ఎదిగారో చూడండి.\nదాదాపు 300 సినిమాలు, తెలుగుదేశం పార్టీ స్థాపన, మూడుసార్లు ముఖ్యమంత్రి, అన్నీ నిజాలే.",
+      "tags": [
+        "ఎన్టీఆర్",
+        "NTR",
+        "Sr NTR",
+        "Nandamuri Taraka Rama Rao",
+        "NTR untold story",
+        "Mayabazar",
+        "Lava Kusa",
+        "Mana Desam",
+        "Pathala Bhairavi",
+        "Daana Veera Soora Karna",
+        "Telugu Desam Party",
+        "Telugu cinema history",
+        "Tollywood facts",
+        "Gossip Gaadi"
+      ]
+    },
+    "short_youtube": {
+      "title": "సబ్-రిజిస్ట్రార్ ఉద్యోగం వదిలిన ఎన్టీఆర్! | NTR #Shorts",
+      "description": "ప్రభుత్వ ఉద్యోగం నుంచి శ్రీకృష్ణుడిగా, తర్వాత ముఖ్యమంత్రిగా. పూర్తి కథ మా YouTube ఛానెల్‌లో.",
+      "tags": [
+        "ఎన్టీఆర్",
+        "NTR",
+        "Sr NTR",
+        "Telugu Shorts",
+        "Tollywood facts",
+        "Gossip Gaadi"
+      ]
+    },
+    "instagram_caption": "సబ్-రిజిస్ట్రార్ నుంచి శ్రీకృష్ణుడిగా, తర్వాత ముఖ్యమంత్రిగా! ఇది ఎలా సాధ్యమైంది? 🎬\n\nఒకే జీవితంలో మూడు అవతారాలు, ఎన్టీఆర్ అసలు కథ.\n\nపూర్తి కథ రేపు ఉదయం మా YouTube లో! 🎥\nఇలాంటి నిజాల కోసం @gossip_gaadi ని ఫాలో అవ్వండి.\n\n#NTR #ఎన్టీఆర్ #Tollywood #TeluguReels #UntoldStory #GossipGaadi #TeluguFacts",
+    "thumb": {
+      "a": "ఒకే జీవితం",
+      "b": "3",
+      "c": "అవతారాలు",
+      "q1": "ఎన్టీఆర్",
+      "q2": "అసలు కథ",
+      "p": "సబ్-రిజిస్ట్రార్ to సీఎం"
+    }
+  },
+  "en": {
+    "lines": [
+      {
+        "say": "First, a government sub-registrar. Then Lord Krishna and Lord Rama on the big screen. And finally, Chief Minister of his state.",
+        "chapter": "The hook",
+        "card": {
+          "small": "One life",
+          "big": "3 avatars",
+          "sub": "Officer · actor · Chief Minister",
+          "pill": "A true story"
+        }
+      },
+      {
+        "say": "One man lived all these lives. Nandamuri Taraka Rama Rao, known to everyone as NTR.",
+        "card": {
+          "small": "Nandamuri Taraka Rama Rao",
+          "big": "NTR",
+          "sub": "One man, many lives",
+          "pill": ""
+        }
+      },
+      {
+        "say": "He was born on 28 May 1923 into a farming family in Nimmakuru, a village in today's Krishna district, then part of the Madras Presidency.",
+        "chapter": "Origins",
+        "card": {
+          "small": "Born · 28 May 1923",
+          "big": "Nimmakuru",
+          "sub": "Krishna district · farming family",
+          "pill": ""
+        }
+      },
+      {
+        "say": "He studied in Vijayawada and earned his degree from Andhra Christian College in Guntur.",
+        "card": {
+          "small": "Education",
+          "big": "Graduate",
+          "sub": "Andhra Christian College, Guntur",
+          "pill": ""
+        }
+      },
+      {
+        "say": "He then qualified for the civil service and became a sub-registrar at Mangalagiri. A safe, respected government job.",
+        "card": {
+          "small": "First job",
+          "big": "Sub-registrar",
+          "sub": "Mangalagiri",
+          "pill": "A secure government post"
+        }
+      },
+      {
+        "say": "But he resigned to chase acting. And what happened after that one decision changed Telugu history.",
+        "card": {
+          "small": "One decision",
+          "big": "Resigned",
+          "sub": "What happened next?",
+          "pill": ""
+        }
+      },
+      {
+        "say": "The first film he signed was Palletoori Pilla. But a different film reached theatres first.",
+        "chapter": "First steps",
+        "card": {
+          "small": "First film signed",
+          "big": "The twist",
+          "sub": "Palletoori Pilla · released 1950",
+          "pill": "Another film reached theatres first"
+        }
+      },
+      {
+        "say": "On 24 November 1949, his first released film, L. V. Prasad's Mana Desam, reached theatres. He played a police inspector.",
+        "card": {
+          "small": "First release · 1949",
+          "big": "Mana Desam",
+          "sub": "As a police inspector",
+          "pill": ""
+        }
+      },
+      {
+        "say": "In 1951, the blockbuster Pathala Bhairavi and B. N. Reddy's Malliswari pushed him towards stardom.",
+        "card": {
+          "small": "1951",
+          "big": "Big hits",
+          "sub": "Pathala Bhairavi · Malliswari",
+          "pill": "The rise of a star"
+        }
+      },
+      {
+        "say": "In 1957 he played Lord Krishna for the first time, in Mayabazar. Surprisingly, the producers had first turned him down for the role.",
+        "chapter": "Playing gods",
+        "card": {
+          "small": "1957 · Mayabazar",
+          "big": "Krishna",
+          "sub": "First rejected for the role",
+          "pill": "Lesser-known fact"
+        }
+      },
+      {
+        "say": "He went on to play Krishna in seventeen films. And as Lord Rama in Lava Kusa, in 1963, he won lasting fame.",
+        "card": {
+          "small": "Krishna in",
+          "big": "17 films",
+          "sub": "Lord Rama in Lava Kusa · 1963",
+          "pill": ""
+        }
+      },
+      {
+        "say": "He did not only play gods. He also played villains and anti-heroes, like Ravana in Bhookailas, in 1958, and Duryodhana.",
+        "card": {
+          "small": "Villains too",
+          "big": "Ravana",
+          "sub": "Bhookailas · and Duryodhana",
+          "pill": ""
+        }
+      },
+      {
+        "say": "In Daana Veera Soora Karna he played three roles, Krishna, Karna and Duryodhana, and also directed and produced the film.",
+        "card": {
+          "small": "Daana Veera Soora Karna",
+          "big": "3 roles",
+          "sub": "Also director and producer",
+          "pill": "All in one film"
+        }
+      },
+      {
+        "say": "After he played the deity in Sri Venkateswara Mahatyam, pilgrims headed to Tirupati reportedly stopped at his home too.",
+        "card": {
+          "small": "Fan devotion",
+          "big": "Tirupati",
+          "sub": "Pilgrims reportedly stopped at his home",
+          "pill": ""
+        }
+      },
+      {
+        "say": "He acted in about three hundred films and directed more than a dozen. In 1968 he received the Padma Shri.",
+        "card": {
+          "small": "Films",
+          "big": "300",
+          "sub": "Directed more than a dozen",
+          "pill": "1968 · Padma Shri"
+        }
+      },
+      {
+        "say": "On 29 March 1982, in Hyderabad, he founded the Telugu Desam Party, stepping from cinema into politics.",
+        "chapter": "Politics",
+        "card": {
+          "small": "29 March 1982",
+          "big": "Telugu Desam",
+          "sub": "Party founded",
+          "pill": ""
+        }
+      },
+      {
+        "say": "On 9 January 1983, he was sworn in as Chief Minister, the state's first non-Congress Chief Minister.",
+        "card": {
+          "small": "9 January 1983",
+          "big": "Chief Minister",
+          "sub": "First non-Congress CM of the state",
+          "pill": "A historic day"
+        }
+      },
+      {
+        "say": "In all, he served three terms as Chief Minister of Andhra Pradesh.",
+        "card": {
+          "small": "Chief Minister",
+          "big": "3 terms",
+          "sub": "Andhra Pradesh",
+          "pill": ""
+        }
+      },
+      {
+        "say": "On 18 January 1996, NTR passed away in Hyderabad. A remarkable journey, from Nimmakuru to the Chief Minister's chair, came to an end.",
+        "chapter": "Legacy",
+        "card": {
+          "small": "Farewell",
+          "big": "18.01.1996",
+          "sub": "Hyderabad",
+          "pill": ""
+        }
+      },
+      {
+        "say": "For his birth centenary in 2023, a one hundred rupee commemorative coin was released in his honour by President Droupadi Murmu at Rashtrapati Bhavan.",
+        "card": {
+          "small": "Centenary · 2023",
+          "big": "₹100 coin",
+          "sub": "Released in his honour",
+          "pill": "Released at Rashtrapati Bhavan"
+        }
+      },
+      {
+        "say": "Which NTR film is your favourite? Tell us in the comments, and subscribe for more true stories.",
+        "card": {
+          "small": "Your favourite?",
+          "big": "Comment",
+          "sub": "And subscribe for more",
+          "pill": ""
+        }
+      }
+    ],
+    "short_lines": 6,
+    "youtube": {
+      "title": "NTR: From Sub-Registrar to Lord Krishna to Chief Minister | Untold Story",
+      "description": "A government officer, then Lord Krishna on screen, then Chief Minister. How did one man live all these lives?\nFrom Mana Desam to Mayabazar and Lava Kusa, this is how Nandamuri Taraka Rama Rao became NTR.\nAbout 300 films, the Telugu Desam Party, and three terms as Chief Minister. Facts only, no rumours.",
+      "tags": [
+        "NTR",
+        "Sr NTR",
+        "Nandamuri Taraka Rama Rao",
+        "ఎన్టీఆర్",
+        "NTR untold story",
+        "Mayabazar",
+        "Lava Kusa",
+        "Mana Desam",
+        "Pathala Bhairavi",
+        "Daana Veera Soora Karna",
+        "Telugu Desam Party",
+        "Telugu cinema history",
+        "Indian cinema facts",
+        "Gossip Gaadi"
+      ]
+    },
+    "short_youtube": {
+      "title": "He Quit a Government Job to Act… and Changed History | NTR #Shorts",
+      "description": "From sub-registrar to Lord Krishna to Chief Minister. Full story on our YouTube channel.",
+      "tags": [
+        "NTR",
+        "Sr NTR",
+        "Telugu cinema",
+        "Indian cinema facts",
+        "Shorts",
+        "Gossip Gaadi"
+      ]
+    },
+    "instagram_caption": "A sub-registrar who became Lord Krishna on screen, and then Chief Minister. How? 🎬\n\nOne life, three avatars: the real story of NTR.\n\nFull story tomorrow morning on our YouTube channel! 🎥\nFollow @gossip_gaadi_english for more untold stories.\n\n#NTR #SrNTR #IndianCinema #TeluguCinema #UntoldStory #CinemaFacts #GossipGaadi",
+    "thumb": {
+      "a": "One life",
+      "b": "3",
+      "c": "avatars",
+      "q1": "NTR",
+      "q2": "Untold Story",
+      "p": "Sub-registrar to CM"
+    }
+  }
+}

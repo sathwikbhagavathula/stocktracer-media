@@ -1,0 +1,458 @@
+{
+ "slug": "silk-smitha",
+ "name_en": "Silk Smitha",
+ "name_te": "సిల్క్ స్మిత",
+ "te": {
+  "lines": [
+   {
+    "say": "సిల్క్ స్మిత అసలు పేరు మీకు తెలుసా? ఆమె అసలు పేరు సిల్క్ కాదు, విజయలక్ష్మి.",
+    "card": {
+     "small": "ఆమె అసలు పేరు",
+     "big": "విజయలక్ష్మి",
+     "sub": "సిల్క్ కాదు!",
+     "pill": ""
+    },
+    "chapter": "హుక్"
+   },
+   {
+    "say": "పంతొమ్మిది వందల అరవై, డిసెంబర్ రెండున, ఏలూరు దగ్గర కొవ్వలి అనే చిన్న ఊరిలో, ఒక పేద తెలుగు కుటుంబంలో పుట్టింది.",
+    "card": {
+     "small": "పుట్టింది",
+     "big": "1960",
+     "sub": "కొవ్వలి, ఏలూరు",
+     "pill": "డిసెంబర్ 2"
+    },
+    "chapter": "బాల్యం"
+   },
+   {
+    "say": "ఇంట్లో పేదరికం వల్ల, చిన్నప్పుడే చదువు ఆపేయాల్సి వచ్చింది.",
+    "card": {
+     "small": "చిన్నప్పుడే",
+     "big": "చదువు ఆగింది",
+     "sub": "పేదరికం వల్ల",
+     "pill": ""
+    }
+   },
+   {
+    "say": "కొన్నాళ్ళ తర్వాత, బతుకుదెరువు కోసం మద్రాసుకు వెళ్ళింది. అక్కడ ఒక నటికి టచ్ అప్ ఆర్టిస్టుగా పని మొదలుపెట్టింది.",
+    "card": {
+     "small": "మద్రాసులో మొదటి పని",
+     "big": "టచ్-అప్",
+     "sub": "ఒక నటికి మేకప్ సాయం",
+     "pill": ""
+    }
+   },
+   {
+    "say": "అప్పుడే రచయిత, నటుడు వినూ చక్రవర్తి ఆమెను గమనించారు. ఆమెను సినిమాల్లోకి తీసుకొచ్చింది ఆయనే అని అందరూ చెబుతారు.",
+    "card": {
+     "small": "ఆమెను కనిపెట్టింది",
+     "big": "వినూ చక్రవర్తి",
+     "sub": "రచయిత, నటుడు",
+     "pill": ""
+    }
+   },
+   {
+    "say": "మరి విజయలక్ష్మి, సిల్క్ స్మితగా ఎలా మారింది? ఆ కథ ఇంకా ఆసక్తికరం.",
+    "card": {
+     "small": "విజయలక్ష్మి నుంచి",
+     "big": "సిల్క్?",
+     "sub": "పేరు వెనుక కథ",
+     "pill": ""
+    }
+   },
+   {
+    "say": "పంతొమ్మిది వందల ఎనభైలో వచ్చిన తమిళ సినిమా వండిచక్కరం. అదే ఆమె మొదటి తమిళ సినిమా.",
+    "card": {
+     "small": "మొదటి తమిళ సినిమా",
+     "big": "1980",
+     "sub": "వండిచక్కరం",
+     "pill": ""
+    },
+    "chapter": "సిల్క్ పేరు"
+   },
+   {
+    "say": "ఆ సినిమాలో ఆమె ఒక డాన్సర్ పాత్ర చేసింది. ఆ పాత్ర పేరే సిల్క్.",
+    "card": {
+     "small": "ఆమె పాత్ర పేరు",
+     "big": "సిల్క్",
+     "sub": "వండిచక్కరం సినిమాలో",
+     "pill": ""
+    }
+   },
+   {
+    "say": "సినిమా హిట్ అయ్యింది. ఆ పాత్ర పేరు ఆమె పేరుగా మారిపోయింది. అలా విజయలక్ష్మి, సిల్క్ స్మిత అయ్యింది.",
+    "card": {
+     "small": "అలా వచ్చిన పేరు",
+     "big": "సిల్క్ స్మిత",
+     "sub": "పాత్ర పేరే ఆమె పేరు",
+     "pill": "సినిమా సూపర్ హిట్"
+    }
+   },
+   {
+    "say": "స్మిత అనే పేరు, మలయాళ దర్శకుడు ఆంటోనీ ఈస్ట్‌మన్ పెట్టారని అంటారు. ఆయన సినిమా ఇణయే తేడి లో, ఆమె మొదటిసారి హీరోయిన్‌గా నటించింది.",
+    "card": {
+     "small": "మొదటిసారి హీరోయిన్",
+     "big": "ఇణయే తేడి",
+     "sub": "మలయాళం · 1981",
+     "pill": ""
+    }
+   },
+   {
+    "say": "గ్లామర్ పాత్రలే కాదు. భారతీరాజా సినిమా అలైగళ్ ఓయివదిల్లై లో, గ్లామర్ లేని పాత్రలో కూడా అందరినీ మెప్పించింది.",
+    "card": {
+     "small": "1981",
+     "big": "నటిగా కూడా",
+     "sub": "అలైగళ్ ఓయివదిల్లై",
+     "pill": "గ్లామర్ లేని పాత్ర"
+    },
+    "chapter": "నటన"
+   },
+   {
+    "say": "బాలు మహేంద్ర సినిమా మూండ్రాం పిరైలో, కమల్ హాసన్, శ్రీదేవిలతో కలిసి నటించింది. దాని హిందీ రీమేక్ సద్మాలో కూడా నటించింది.",
+    "card": {
+     "small": "కమల్ హాసన్, శ్రీదేవితో",
+     "big": "మూండ్రాం పిరై",
+     "sub": "హిందీలో సద్మా",
+     "pill": ""
+    }
+   },
+   {
+    "say": "ఆమెకు ఎంత డిమాండ్ అంటే, పంతొమ్మిది వందల ఎనభై నాలుగు నాటికే దాదాపు రెండు వందల సినిమాలు చేశానని ఫిల్మ్‌ఫేర్‌కి చెప్పింది.",
+    "card": {
+     "small": "1984 నాటికే",
+     "big": "200",
+     "sub": "సినిమాలు",
+     "pill": "ఫిల్మ్‌ఫేర్ ఇంటర్వ్యూ"
+    },
+    "chapter": "పీక్"
+   },
+   {
+    "say": "దాదాపు పదిహేడేళ్ళ కెరీర్‌లో, తెలుగు, తమిళ, మలయాళ, కన్నడ, హిందీ భాషల్లో నాలుగు వందల యాభైకి పైగా సినిమాల్లో నటించింది.",
+    "card": {
+     "small": "17 ఏళ్ళ కెరీర్‌లో",
+     "big": "450+",
+     "sub": "సినిమాలు",
+     "pill": "5 భాషల్లో"
+    }
+   },
+   {
+    "say": "తర్వాత నిర్మాతగా కూడా మారి, పెణ్ సింహం అనే మలయాళ సినిమా నిర్మించింది.",
+    "card": {
+     "small": "నిర్మాతగా కూడా",
+     "big": "పెణ్ సింహం",
+     "sub": "మలయాళ సినిమా",
+     "pill": ""
+    }
+   },
+   {
+    "say": "పంతొమ్మిది వందల తొంభై ఆరు, సెప్టెంబర్ ఇరవై మూడున, చెన్నైలో ఆమె కన్నుమూసింది. అప్పటికి ఆమె వయసు ముప్పై ఐదేళ్ళు.",
+    "card": {
+     "small": "చెన్నై",
+     "big": "1996",
+     "sub": "సెప్టెంబర్ 23",
+     "pill": ""
+    },
+    "chapter": "లెగసీ"
+   },
+   {
+    "say": "కానీ ఆమె కథ అక్కడితో ఆగిపోలేదు. రెండు వేల పదకొండులో, ఆమె జీవితం స్ఫూర్తితో హిందీలో ద డర్టీ పిక్చర్ సినిమా వచ్చింది.",
+    "card": {
+     "small": "ఆమె జీవితం స్ఫూర్తితో",
+     "big": "2011",
+     "sub": "ద డర్టీ పిక్చర్",
+     "pill": ""
+    }
+   },
+   {
+    "say": "ఆ సినిమా ఆమె పుట్టినరోజు డిసెంబర్ రెండునే రిలీజ్ అయ్యింది. అందులో నటించిన విద్యా బాలన్‌కు ఉత్తమ నటిగా నేషనల్ అవార్డ్ వచ్చింది.",
+    "card": {
+     "small": "విద్యా బాలన్‌కు",
+     "big": "నేషనల్ అవార్డ్",
+     "sub": "ఉత్తమ నటి",
+     "pill": "డిసెంబర్ 2న రిలీజ్"
+    }
+   },
+   {
+    "say": "మీకు సిల్క్ స్మిత నటించిన ఏ సినిమా ఇష్టం? కామెంట్స్‌లో చెప్పండి. ఇలాంటి నిజాల కోసం గాసిప్ గాడీని సబ్‌స్క్రైబ్ చేయండి.",
+    "card": {
+     "small": "మీ ఫేవరెట్ సినిమా?",
+     "big": "కామెంట్ చేయండి",
+     "sub": "సబ్‌స్క్రైబ్ చేయండి",
+     "pill": "Gossip కాదు, నిజాలు మాత్రమే"
+    }
+   }
+  ],
+  "short_lines": 6,
+  "youtube": {
+   "title": "సిల్క్ స్మిత అసలు కథ | Silk Smitha Real Name & Untold Story",
+   "description": "సిల్క్ స్మిత అసలు పేరు విజయలక్ష్మి. మరి 'సిల్క్' అనే పేరు ఎలా వచ్చింది?\nఏలూరు దగ్గర కొవ్వలి అనే చిన్న ఊరి నుంచి, ఐదు భాషల్లో 450కి పైగా సినిమాల వరకు సాగిన ఆమె ప్రయాణం.\nవండిచక్కరం నుంచి ద డర్టీ పిక్చర్ వరకు, ఆమె పూర్తి కథ ఈ వీడియోలో.",
+   "tags": [
+    "సిల్క్ స్మిత",
+    "Silk Smitha",
+    "Silk Smitha real name",
+    "Vijayalakshmi",
+    "Silk Smitha life story",
+    "Vandichakkaram",
+    "The Dirty Picture",
+    "Kovvali",
+    "Eluru",
+    "తెలుగు సినిమా",
+    "Telugu cinema",
+    "Tollywood",
+    "సినిమా నిజాలు",
+    "Gossip Gaadi"
+   ]
+  },
+  "short_youtube": {
+   "title": "సిల్క్ స్మిత అసలు పేరు ఏంటో తెలుసా? 🎬 #Shorts",
+   "description": "సిల్క్ స్మిత అసలు పేరు విజయలక్ష్మి! పూర్తి కథ మా ఛానల్‌లో.",
+   "tags": [
+    "సిల్క్ స్మిత",
+    "Silk Smitha",
+    "Silk Smitha real name",
+    "Tollywood",
+    "Telugu facts",
+    "Gossip Gaadi"
+   ]
+  },
+  "instagram_caption": "సిల్క్ స్మిత అసలు పేరు మీకు తెలుసా? 🎬\n\nఏలూరు దగ్గర కొవ్వలి నుంచి 450+ సినిమాల వరకు ఆమె ప్రయాణం.\n\nపూర్తి కథ రేపు ఉదయం మా YouTube లో! 🎥\nఇలాంటి నిజాల కోసం @gossip_gaadi ని ఫాలో అవ్వండి.\n\n#SilkSmitha #Tollywood #TeluguReels #UntoldStory #TeluguCinema #GossipGaadi #TeluguFacts",
+  "thumb": {
+   "a": "అసలు పేరు",
+   "b": "?",
+   "c": "1960 · కొవ్వలి",
+   "q1": "సిల్క్ స్మిత",
+   "q2": "అసలు కథ",
+   "p": "450+ సినిమాల వెనుక నిజం"
+  }
+ },
+ "en": {
+  "lines": [
+   {
+    "say": "Do you know Silk Smitha's real name? It wasn't Silk. It was Vijayalakshmi.",
+    "card": {
+     "small": "Her real name",
+     "big": "Vijayalakshmi",
+     "sub": "Not Silk!",
+     "pill": ""
+    },
+    "chapter": "The hook"
+   },
+   {
+    "say": "She was born on 2 December 1960 in Kovvali, a small village near Eluru in Andhra Pradesh, into a poor Telugu family.",
+    "card": {
+     "small": "Born",
+     "big": "1960",
+     "sub": "Kovvali, near Eluru",
+     "pill": "2 December"
+    },
+    "chapter": "Early life"
+   },
+   {
+    "say": "Money was so tight at home that she had to leave school while she was still a little girl.",
+    "card": {
+     "small": "As a little girl",
+     "big": "School ended",
+     "sub": "Because of poverty",
+     "pill": ""
+    }
+   },
+   {
+    "say": "As a young woman, she moved to Madras, today's Chennai, looking for work. Her first job there was as a touch-up artist for an actress.",
+    "card": {
+     "small": "First job in Madras",
+     "big": "Touch-up artist",
+     "sub": "Make-up help for an actress",
+     "pill": ""
+    }
+   },
+   {
+    "say": "That is where actor and writer Vinu Chakravarthy noticed her. He is widely credited as the man who brought her into films.",
+    "card": {
+     "small": "The man who found her",
+     "big": "Vinu",
+     "sub": "Chakravarthy, actor-writer",
+     "pill": ""
+    }
+   },
+   {
+    "say": "So how did Vijayalakshmi become 'Silk'? The answer is hidden in her very first Tamil film.",
+    "card": {
+     "small": "From Vijayalakshmi to",
+     "big": "Silk?",
+     "sub": "The story behind the name",
+     "pill": ""
+    }
+   },
+   {
+    "say": "That film was Vandichakkaram, released in 1980. Vinu Chakravarthy wrote it, and he gave her the role of a dancer.",
+    "card": {
+     "small": "First Tamil film",
+     "big": "1980",
+     "sub": "Vandichakkaram",
+     "pill": ""
+    },
+    "chapter": "The name"
+   },
+   {
+    "say": "Her character's name in that film was Silk. The film was a hit, and its lead actors even won Filmfare Awards.",
+    "card": {
+     "small": "Her character's name",
+     "big": "Silk",
+     "sub": "in Vandichakkaram",
+     "pill": "A hit film"
+    }
+   },
+   {
+    "say": "Audiences never forgot that name. From then on, Vijayalakshmi was known everywhere as Silk Smitha.",
+    "card": {
+     "small": "A name for life",
+     "big": "Silk Smitha",
+     "sub": "The character became the star",
+     "pill": ""
+    }
+   },
+   {
+    "say": "The name 'Smitha' is said to have come from Malayalam director Antony Eastman. In his film Inaye Thedi, released in 1981, she played the heroine for the first time.",
+    "card": {
+     "small": "First role as heroine",
+     "big": "Inaye Thedi",
+     "sub": "Malayalam · 1981",
+     "pill": ""
+    }
+   },
+   {
+    "say": "People remember her glamour, but she could truly act. In Bharathiraja's Alaigal Oivathillai, she played a serious, non-glamour role and won praise.",
+    "card": {
+     "small": "1981",
+     "big": "An actress",
+     "sub": "Alaigal Oivathillai",
+     "pill": "A non-glamour role"
+    },
+    "chapter": "More than glamour"
+   },
+   {
+    "say": "She also acted in Balu Mahendra's Moondram Pirai, with Kamal Haasan and Sridevi, and in its Hindi remake, Sadma.",
+    "card": {
+     "small": "With Kamal Haasan & Sridevi",
+     "big": "Moondram Pirai",
+     "sub": "Hindi remake: Sadma",
+     "pill": ""
+    }
+   },
+   {
+    "say": "Hits like Moondru Mugam and Sakalakala Vallavan followed, and producers lined up for her.",
+    "card": {
+     "small": "1982",
+     "big": "Big hits",
+     "sub": "Moondru Mugam · Sakalakala Vallavan",
+     "pill": ""
+    },
+    "chapter": "The peak"
+   },
+   {
+    "say": "By 1984, she told Filmfare that she had already done about two hundred films.",
+    "card": {
+     "small": "By 1984",
+     "big": "200",
+     "sub": "films already",
+     "pill": "Her Filmfare interview"
+    }
+   },
+   {
+    "say": "In a career of about seventeen years, she acted in more than four hundred and fifty films, in Tamil, Telugu, Malayalam, Kannada and Hindi.",
+    "card": {
+     "small": "In about 17 years",
+     "big": "450+",
+     "sub": "films",
+     "pill": "In 5 languages"
+    }
+   },
+   {
+    "say": "She even turned producer, with the Malayalam film Penn Simham.",
+    "card": {
+     "small": "She turned",
+     "big": "Producer",
+     "sub": "Penn Simham (Malayalam)",
+     "pill": ""
+    }
+   },
+   {
+    "say": "Silk Smitha passed away in Chennai on 23 September 1996. She was just thirty-five.",
+    "card": {
+     "small": "Chennai",
+     "big": "1996",
+     "sub": "23 September",
+     "pill": ""
+    },
+    "chapter": "Legacy"
+   },
+   {
+    "say": "But her story did not end there. In 2011, the Hindi film The Dirty Picture, inspired by her life, was released on 2 December, her birthday.",
+    "card": {
+     "small": "Inspired by her life",
+     "big": "2011",
+     "sub": "The Dirty Picture",
+     "pill": "Released on her birthday"
+    }
+   },
+   {
+    "say": "Vidya Balan won the National Award for Best Actress for that role. And her story is still being retold on screen today.",
+    "card": {
+     "small": "Vidya Balan",
+     "big": "National Award",
+     "sub": "Best Actress",
+     "pill": ""
+    }
+   },
+   {
+    "say": "Which Silk Smitha film is your favourite? Tell us in the comments, and subscribe to Gossip Gaadi English for more untold stories.",
+    "card": {
+     "small": "Your favourite film?",
+     "big": "Comment below",
+     "sub": "Subscribe for more",
+     "pill": "Facts only, no rumours"
+    }
+   }
+  ],
+  "short_lines": 6,
+  "youtube": {
+   "title": "Silk Smitha's Real Name & Untold Story | From Kovvali to 450+ Films",
+   "description": "Silk Smitha's real name was Vijayalakshmi. So where did 'Silk' come from?\nFrom a small village near Eluru to more than 450 films in five languages, this is her full story.\nFrom Vandichakkaram to The Dirty Picture, facts only, no rumours.",
+   "tags": [
+    "Silk Smitha",
+    "Silk Smitha real name",
+    "Silk Smitha story",
+    "Vijayalakshmi",
+    "Vandichakkaram",
+    "The Dirty Picture",
+    "Vidya Balan",
+    "South Indian cinema",
+    "Tamil cinema",
+    "Telugu cinema",
+    "Indian cinema facts",
+    "untold story",
+    "Gossip Gaadi English"
+   ]
+  },
+  "short_youtube": {
+   "title": "Silk Smitha's real name will surprise you 🎬 #Shorts",
+   "description": "Silk Smitha was born Vijayalakshmi. The full story is on our channel.",
+   "tags": [
+    "Silk Smitha",
+    "Silk Smitha real name",
+    "Indian cinema",
+    "cinema facts",
+    "Gossip Gaadi English"
+   ]
+  },
+  "instagram_caption": "Do you know Silk Smitha's real name? 🎬\n\nFrom a small village near Eluru to more than 450 films.\n\nFull story tomorrow morning on our YouTube channel! 🎥\nFollow @gossip_gaadi_english for more untold stories.\n\n#SilkSmitha #IndianCinema #SouthIndianCinema #UntoldStory #CinemaFacts #GossipGaadi",
+  "thumb": {
+   "a": "Real name",
+   "b": "?",
+   "c": "1960 · Kovvali",
+   "q1": "Silk Smitha's",
+   "q2": "Untold Story",
+   "p": "The truth behind 450+ films"
+  }
+ }
+}

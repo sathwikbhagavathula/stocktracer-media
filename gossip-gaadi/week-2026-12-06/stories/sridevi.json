@@ -1,0 +1,487 @@
+{
+  "slug": "sridevi",
+  "name_en": "Sridevi",
+  "name_te": "శ్రీదేవి",
+  "te": {
+    "lines": [
+      {
+        "say": "నాలుగేళ్ల వయసులో కెమెరా ముందుకు వచ్చిన ఒక చిన్న పాప. యాభై ఏళ్ల తర్వాత, ఆమె మూడు వందలవ సినిమాకు నేషనల్ అవార్డు వచ్చింది.",
+        "chapter": "హుక్",
+        "card": {
+          "small": "4 ఏళ్ల నుంచి 300 సినిమాల వరకు",
+          "big": "300",
+          "sub": "సినిమాలు",
+          "pill": "నిజమైన కథ"
+        }
+      },
+      {
+        "say": "ఆ పాప పేరు శ్రీదేవి. సౌత్ నుంచి బాలీవుడ్ వరకు, తెరను ఏలిన నటి.",
+        "card": {
+          "small": "సౌత్ to బాలీవుడ్",
+          "big": "శ్రీదేవి",
+          "sub": "తెరను ఏలిన నటి",
+          "pill": ""
+        }
+      },
+      {
+        "say": "శ్రీదేవి అసలు పేరు శ్రీ అమ్మ యంగర్ అయ్యప్పన్. పంతొమ్మిది వందల అరవై మూడు, ఆగస్టు పదమూడున పుట్టారు.",
+        "chapter": "బాల్యం",
+        "card": {
+          "small": "అసలు పేరు",
+          "big": "శ్రీ అమ్మ",
+          "sub": "యంగర్ అయ్యప్పన్ · 13 ఆగస్టు 1963",
+          "pill": ""
+        }
+      },
+      {
+        "say": "పుట్టింది తమిళనాడులో శివకాశి దగ్గర మీనంపట్టి అనే ఊరిలో. కానీ ఆమె మాతృభాష తెలుగు.",
+        "card": {
+          "small": "పుట్టిన ఊరు",
+          "big": "మీనంపట్టి",
+          "sub": "శివకాశి దగ్గర, తమిళనాడు",
+          "pill": "మాతృభాష తెలుగు"
+        }
+      },
+      {
+        "say": "నాలుగేళ్ల వయసులో, పంతొమ్మిది వందల అరవై ఏడులో, తమిళ్ సినిమా 'కందన్ కరుణై' తో చైల్డ్ ఆర్టిస్ట్‌గా మొదలుపెట్టారు.",
+        "card": {
+          "small": "మొదటి సినిమా · 1967",
+          "big": "కందన్ కరుణై",
+          "sub": "నాలుగేళ్ల చైల్డ్ ఆర్టిస్ట్",
+          "pill": ""
+        }
+      },
+      {
+        "say": "మరి ఆ చైల్డ్ ఆర్టిస్ట్, దేశమంతా మెచ్చిన హీరోయిన్‌గా ఎలా మారారు? ఆ ప్రయాణమే అసలు కథ.",
+        "card": {
+          "small": "అసలు ప్రశ్న",
+          "big": "ఎలా?",
+          "sub": "చైల్డ్ ఆర్టిస్ట్ నుంచి సూపర్‌స్టార్‌గా",
+          "pill": ""
+        }
+      },
+      {
+        "say": "చిన్నప్పుడే మలయాళం సినిమా 'పూంబట్ట' కి, బెస్ట్ చైల్డ్ ఆర్టిస్ట్‌గా కేరళ స్టేట్ అవార్డు గెలుచుకున్నారు.",
+        "card": {
+          "small": "కేరళ స్టేట్ అవార్డు",
+          "big": "పూంబట్ట",
+          "sub": "బెస్ట్ చైల్డ్ ఆర్టిస్ట్",
+          "pill": ""
+        }
+      },
+      {
+        "say": "పంతొమ్మిది వందల డెబ్భై రెండులో 'రాణి మేరా నామ్' తో, చైల్డ్ ఆర్టిస్ట్‌గానే హిందీలోకి అడుగుపెట్టారు.",
+        "card": {
+          "small": "హిందీ ఎంట్రీ · 1972",
+          "big": "రాణి మేరా నామ్",
+          "sub": "చైల్డ్ ఆర్టిస్ట్‌గా",
+          "pill": ""
+        }
+      },
+      {
+        "say": "దాదాపు పదమూడేళ్ల వయసులో, కె. బాలచందర్ 'మూండ్రు ముడిచ్చు' లో కమల్ హాసన్, రజినీకాంత్‌లతో హీరోయిన్‌గా నటించారు.",
+        "chapter": "హీరోయిన్",
+        "card": {
+          "small": "మొదటి లీడ్ రోల్ · 1976",
+          "big": "13 ఏళ్లకే",
+          "sub": "మూండ్రు ముడిచ్చు",
+          "pill": "కమల్ హాసన్, రజినీకాంత్‌లతో"
+        }
+      },
+      {
+        "say": "'పదహారు వయదినిలే', 'సిగప్పు రోజాక్కళ్' లాంటి హిట్స్‌తో సౌత్‌లో పెద్ద స్టార్ అయిపోయారు.",
+        "card": {
+          "small": "సౌత్ స్టార్",
+          "big": "1977–78",
+          "sub": "16 వయదినిలే · సిగప్పు రోజాక్కళ్",
+          "pill": ""
+        }
+      },
+      {
+        "say": "తెలుగులోనే తొంభైకి పైగా సినిమాలు చేశారు. తమిళ్, హిందీ, మలయాళం, కన్నడలో కూడా నటించారు.",
+        "card": {
+          "small": "తెలుగులో",
+          "big": "90+",
+          "sub": "సినిమాలు",
+          "pill": "ఐదు భాషల్లో నటన"
+        }
+      },
+      {
+        "say": "హిందీలో హీరోయిన్‌గా మొదటి సినిమా 'సోల్వా సావన్'. కానీ అసలు బ్రేక్ పంతొమ్మిది వందల ఎనభై మూడులో 'హిమ్మత్‌వాలా' తో వచ్చింది.",
+        "chapter": "బాలీవుడ్",
+        "card": {
+          "small": "బాలీవుడ్ బ్రేక్ · 1983",
+          "big": "హిమ్మత్‌వాలా",
+          "sub": "జితేంద్రతో",
+          "pill": ""
+        }
+      },
+      {
+        "say": "అదే ఏడాది కమల్ హాసన్‌తో చేసిన 'సద్మా' లో ఆమె నటనకు విమర్శకులు ఫిదా అయ్యారు.",
+        "card": {
+          "small": "1983",
+          "big": "సద్మా",
+          "sub": "విమర్శకుల ప్రశంసలు",
+          "pill": ""
+        }
+      },
+      {
+        "say": "తర్వాత 'నగీనా', 'మిస్టర్ ఇండియా', 'చాందినీ', 'లమ్హే', 'ఖుదా గవా', వరుసగా హిట్స్.",
+        "card": {
+          "small": "వరుస హిట్స్",
+          "big": "మిస్టర్ ఇండియా",
+          "sub": "నగీనా · చాందినీ · లమ్హే",
+          "pill": "బాలీవుడ్ క్వీన్"
+        }
+      },
+      {
+        "say": "'చాల్‌బాజ్', 'లమ్హే' సినిమాలకు రెండుసార్లు ఫిల్మ్‌ఫేర్ బెస్ట్ యాక్ట్రెస్ అవార్డు అందుకున్నారు.",
+        "card": {
+          "small": "ఫిల్మ్‌ఫేర్",
+          "big": "2 సార్లు",
+          "sub": "చాల్‌బాజ్ · లమ్హే",
+          "pill": ""
+        }
+      },
+      {
+        "say": "'జుదాయి' తర్వాత సినిమాలకు బ్రేక్ తీసుకున్నారు. దాదాపు పదిహేనేళ్ల తర్వాత 'ఇంగ్లీష్ వింగ్లీష్' తో మళ్లీ వచ్చారు.",
+        "chapter": "రీఎంట్రీ",
+        "card": {
+          "small": "రీఎంట్రీ · 2012",
+          "big": "15 ఏళ్ల తర్వాత",
+          "sub": "ఇంగ్లీష్ వింగ్లీష్",
+          "pill": "గ్రాండ్ కమ్‌బ్యాక్"
+        }
+      },
+      {
+        "say": "రెండు వేల పదమూడులో, భారత ప్రభుత్వం ఆమెను పద్మశ్రీతో గౌరవించింది.",
+        "card": {
+          "small": "2013",
+          "big": "పద్మశ్రీ",
+          "sub": "భారత ప్రభుత్వ గౌరవం",
+          "pill": ""
+        }
+      },
+      {
+        "say": "రెండు వేల పద్దెనిమిది, ఫిబ్రవరి ఇరవై నాలుగున, దుబాయ్‌లో శ్రీదేవి గారు కన్నుమూశారు.",
+        "chapter": "వారసత్వం",
+        "card": {
+          "small": "వీడ్కోలు",
+          "big": "24.02.2018",
+          "sub": "దుబాయ్",
+          "pill": ""
+        }
+      },
+      {
+        "say": "ఆ తర్వాత, ఆమె మూడు వందలవ సినిమా 'మామ్' కి బెస్ట్ యాక్ట్రెస్‌గా నేషనల్ అవార్డు ప్రకటించారు.",
+        "card": {
+          "small": "300వ సినిమా · మామ్",
+          "big": "నేషనల్ అవార్డు",
+          "sub": "బెస్ట్ యాక్ట్రెస్",
+          "pill": "ఆమె మరణం తర్వాత ప్రకటించారు"
+        }
+      },
+      {
+        "say": "రెండు వేల ఇరవై మూడులో, ఆమె అరవయ్యవ జయంతికి గూగుల్ ప్రత్యేక డూడుల్‌తో గుర్తు చేసుకుంది.",
+        "card": {
+          "small": "2023",
+          "big": "గూగుల్ డూడుల్",
+          "sub": "60వ జయంతి సందర్భంగా",
+          "pill": ""
+        }
+      },
+      {
+        "say": "శ్రీదేవి సినిమాల్లో మీకు బాగా ఇష్టమైంది ఏది? కామెంట్స్‌లో చెప్పండి. సబ్‌స్క్రైబ్ చేయండి.",
+        "card": {
+          "small": "మీ ఫేవరెట్?",
+          "big": "కామెంట్",
+          "sub": "సబ్‌స్క్రైబ్ చేయండి",
+          "pill": ""
+        }
+      }
+    ],
+    "short_lines": 6,
+    "youtube": {
+      "title": "శ్రీదేవి అసలు కథ | 4 ఏళ్ల పాప నుంచి 300 సినిమాల వరకు | Sridevi Untold Story",
+      "description": "నాలుగేళ్ల వయసులో మొదలైన ప్రయాణం, మూడు వందలవ సినిమాకు నేషనల్ అవార్డుతో ఎలా ముగిసింది?\nచైల్డ్ ఆర్టిస్ట్ నుంచి సౌత్ స్టార్‌గా, తర్వాత బాలీవుడ్ క్వీన్‌గా శ్రీదేవి ఎదిగిన కథ.\n'మూండ్రు ముడిచ్చు', 'హిమ్మత్‌వాలా', 'మిస్టర్ ఇండియా' నుంచి 'ఇంగ్లీష్ వింగ్లీష్', 'మామ్' వరకు, అన్నీ నిజాలే.",
+      "tags": [
+        "శ్రీదేవి",
+        "Sridevi",
+        "Sridevi untold story",
+        "Sridevi biography",
+        "Himmatwala",
+        "Mr India",
+        "Chandni",
+        "Lamhe",
+        "English Vinglish",
+        "Mom movie",
+        "Moondru Mudichu",
+        "Telugu cinema facts",
+        "Bollywood facts",
+        "Gossip Gaadi"
+      ]
+    },
+    "short_youtube": {
+      "title": "4 ఏళ్ల వయసులో మొదలైన శ్రీదేవి ప్రయాణం! | Sridevi #Shorts",
+      "description": "నాలుగేళ్ల చైల్డ్ ఆర్టిస్ట్ నుంచి సూపర్‌స్టార్ వరకు. పూర్తి కథ మా YouTube ఛానెల్‌లో.",
+      "tags": [
+        "శ్రీదేవి",
+        "Sridevi",
+        "Telugu Shorts",
+        "Tollywood facts",
+        "Bollywood facts",
+        "Gossip Gaadi"
+      ]
+    },
+    "instagram_caption": "నాలుగేళ్ల వయసులో కెమెరా ముందుకు వచ్చిన పాప, ఇండియన్ సినిమాను ఎలా ఏలింది? 🎬\n\nచైల్డ్ ఆర్టిస్ట్ నుంచి 300 సినిమాల వరకు, శ్రీదేవి అసలు ప్రయాణం.\n\nపూర్తి కథ రేపు ఉదయం మా YouTube లో! 🎥\nఇలాంటి నిజాల కోసం @gossip_gaadi ని ఫాలో అవ్వండి.\n\n#Sridevi #శ్రీదేవి #Tollywood #TeluguReels #UntoldStory #GossipGaadi #TeluguFacts",
+    "thumb": {
+      "a": "మొదటి సినిమా",
+      "b": "4",
+      "c": "ఏళ్ల వయసులో",
+      "q1": "శ్రీదేవి",
+      "q2": "అసలు కథ",
+      "p": "4 ఏళ్ల పాప నుంచి 300 సినిమాలు"
+    }
+  },
+  "en": {
+    "lines": [
+      {
+        "say": "A little girl faced the camera at the age of four. Fifty years later, her three hundredth film won her a National Award.",
+        "chapter": "The hook",
+        "card": {
+          "small": "From age 4 to film 300",
+          "big": "300",
+          "sub": "Films",
+          "pill": "A true story"
+        }
+      },
+      {
+        "say": "Her name was Sridevi, the actress who ruled the screen from the South all the way to Bollywood.",
+        "card": {
+          "small": "South to Bollywood",
+          "big": "Sridevi",
+          "sub": "She ruled the screen",
+          "pill": ""
+        }
+      },
+      {
+        "say": "She was born Shree Amma Yanger Ayyapan, on 13 August 1963, in Meenampatti, a village near Sivakasi in Tamil Nadu.",
+        "chapter": "Early life",
+        "card": {
+          "small": "Real name",
+          "big": "Shree Amma",
+          "sub": "Yanger Ayyapan · 13 Aug 1963",
+          "pill": ""
+        }
+      },
+      {
+        "say": "She was born in Tamil Nadu, but her mother tongue was Telugu, and she was fluent in Tamil too.",
+        "card": {
+          "small": "Mother tongue",
+          "big": "Telugu",
+          "sub": "Fluent in Tamil too",
+          "pill": "Born near Sivakasi"
+        }
+      },
+      {
+        "say": "At the age of four, she made her debut as a child artist in the Tamil film Kandhan Karunai, in 1967.",
+        "card": {
+          "small": "First film · 1967",
+          "big": "Age 4",
+          "sub": "Kandhan Karunai (Tamil)",
+          "pill": ""
+        }
+      },
+      {
+        "say": "So how did a four-year-old become one of India's biggest heroines? That journey is the real story.",
+        "card": {
+          "small": "The big question",
+          "big": "How?",
+          "sub": "From child artist to superstar",
+          "pill": ""
+        }
+      },
+      {
+        "say": "As a child, she won the Kerala State Film Award for Best Child Artist for the Malayalam film Poombatta.",
+        "card": {
+          "small": "Kerala State Award",
+          "big": "Poombatta",
+          "sub": "Best Child Artist",
+          "pill": ""
+        }
+      },
+      {
+        "say": "In 1972 she reached Hindi cinema too, still as a child artist, in Rani Mera Naam.",
+        "card": {
+          "small": "Hindi debut · 1972",
+          "big": "Rani Mera Naam",
+          "sub": "Still a child artist",
+          "pill": ""
+        }
+      },
+      {
+        "say": "At about thirteen, she played her first lead role in K. Balachander's Moondru Mudichu, opposite Kamal Haasan and Rajinikanth.",
+        "chapter": "Heroine",
+        "card": {
+          "small": "First lead · 1976",
+          "big": "Age 13",
+          "sub": "Moondru Mudichu",
+          "pill": "With Kamal Haasan and Rajinikanth"
+        }
+      },
+      {
+        "say": "Hits like 16 Vayathinile and Sigappu Rojakkal then made her a star across the South, and 16 Vayathinile also won her a Filmfare Special Award.",
+        "card": {
+          "small": "Southern star",
+          "big": "1977–78",
+          "sub": "16 Vayathinile · Sigappu Rojakkal",
+          "pill": ""
+        }
+      },
+      {
+        "say": "She acted in Tamil, Telugu, Hindi, Malayalam and Kannada, with more than ninety films in Telugu alone.",
+        "card": {
+          "small": "Telugu films",
+          "big": "90+",
+          "sub": "Five languages in all",
+          "pill": "A true pan-India star"
+        }
+      },
+      {
+        "say": "Her first Hindi film as a heroine was Solva Sawan. But the real breakthrough came in 1983 with Himmatwala, opposite Jeetendra.",
+        "chapter": "Bollywood",
+        "card": {
+          "small": "Bollywood break · 1983",
+          "big": "Himmatwala",
+          "sub": "Opposite Jeetendra",
+          "pill": ""
+        }
+      },
+      {
+        "say": "The same year, critics praised her performance in Sadma, the Hindi remake of Moondram Pirai, opposite Kamal Haasan.",
+        "card": {
+          "small": "1983",
+          "big": "Sadma",
+          "sub": "Critics took notice",
+          "pill": ""
+        }
+      },
+      {
+        "say": "Then came a run of hits: Nagina, Mr. India, Chandni, ChaalBaaz, Lamhe and Khuda Gawah.",
+        "card": {
+          "small": "A run of hits",
+          "big": "Mr. India",
+          "sub": "Nagina · Chandni · Lamhe",
+          "pill": "The queen of Bollywood"
+        }
+      },
+      {
+        "say": "She won the Filmfare Best Actress award twice, for ChaalBaaz and for Lamhe.",
+        "card": {
+          "small": "Filmfare Best Actress",
+          "big": "2 times",
+          "sub": "ChaalBaaz · Lamhe",
+          "pill": ""
+        }
+      },
+      {
+        "say": "After Judaai in 1997 she stepped away from films. About fifteen years later, she returned with English Vinglish, directed by Gauri Shinde.",
+        "chapter": "Comeback",
+        "card": {
+          "small": "Comeback · 2012",
+          "big": "15 years",
+          "sub": "English Vinglish",
+          "pill": "A grand return"
+        }
+      },
+      {
+        "say": "In 2013, the Government of India honoured her with the Padma Shri, India's fourth-highest civilian honour.",
+        "card": {
+          "small": "2013",
+          "big": "Padma Shri",
+          "sub": "A national honour",
+          "pill": ""
+        }
+      },
+      {
+        "say": "On 24 February 2018, Sridevi passed away in Dubai. India lost one of its most loved stars.",
+        "chapter": "Legacy",
+        "card": {
+          "small": "Farewell",
+          "big": "24.02.2018",
+          "sub": "Dubai",
+          "pill": ""
+        }
+      },
+      {
+        "say": "Later that year, her three hundredth film, Mom, won her the National Award for Best Actress. It was awarded after she had passed away.",
+        "card": {
+          "small": "Film 300 · Mom",
+          "big": "National Award",
+          "sub": "Best Actress",
+          "pill": "Awarded after her passing"
+        }
+      },
+      {
+        "say": "And in 2023, Google celebrated her sixtieth birth anniversary with a special Doodle.",
+        "card": {
+          "small": "2023",
+          "big": "Google Doodle",
+          "sub": "On her 60th birth anniversary",
+          "pill": ""
+        }
+      },
+      {
+        "say": "Which Sridevi film is your favourite? Tell us in the comments, and subscribe for more true stories.",
+        "card": {
+          "small": "Your favourite?",
+          "big": "Comment",
+          "sub": "And subscribe for more",
+          "pill": ""
+        }
+      }
+    ],
+    "short_lines": 6,
+    "youtube": {
+      "title": "Sridevi: From Child Artist at 4 to 300 Films | Untold Story",
+      "description": "She faced the camera at four. Her three hundredth film won her a National Award.\nFrom Tamil child artist to southern star to the queen of Bollywood, this is how Sridevi did it.\nMoondru Mudichu, Himmatwala, Mr. India, Lamhe, English Vinglish and Mom. Facts only, no rumours.",
+      "tags": [
+        "Sridevi",
+        "Sridevi untold story",
+        "Sridevi biography",
+        "శ్రీదేవి",
+        "Himmatwala",
+        "Mr India",
+        "Chandni",
+        "Lamhe",
+        "ChaalBaaz",
+        "English Vinglish",
+        "Mom movie",
+        "Moondru Mudichu",
+        "Indian cinema facts",
+        "Gossip Gaadi"
+      ]
+    },
+    "short_youtube": {
+      "title": "She Started Acting at Just 4! | Sridevi #Shorts",
+      "description": "From a four-year-old child artist to one of India's biggest stars. Full story on our YouTube channel.",
+      "tags": [
+        "Sridevi",
+        "Indian cinema",
+        "Bollywood facts",
+        "Child artist",
+        "Shorts",
+        "Gossip Gaadi"
+      ]
+    },
+    "instagram_caption": "She faced the camera at just four. How did she go on to rule Indian cinema? 🎬\n\nFrom child artist to three hundred films, the real journey of Sridevi.\n\nFull story tomorrow morning on our YouTube channel! 🎥\nFollow @gossip_gaadi_english for more untold stories.\n\n#Sridevi #IndianCinema #Bollywood #UntoldStory #CinemaFacts #GossipGaadi",
+    "thumb": {
+      "a": "First film at",
+      "b": "4",
+      "c": "years old",
+      "q1": "SRIDEVI",
+      "q2": "Untold Story",
+      "p": "From age 4 to 300 films"
+    }
+  }
+}

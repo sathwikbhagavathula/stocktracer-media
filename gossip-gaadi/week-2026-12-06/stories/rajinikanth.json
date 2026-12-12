@@ -1,0 +1,474 @@
+{
+  "slug": "rajinikanth",
+  "name_en": "Rajinikanth",
+  "name_te": "రజినీకాంత్",
+  "te": {
+    "lines": [
+      {
+        "say": "బస్ కండక్టర్ నుంచి సూపర్ స్టార్ వరకు! రజినీకాంత్ అసలు పేరు శివాజీ రావు గైక్వాడ్. ఆ పేరు మార్చింది ఎవరో తెలుసా?",
+        "chapter": "హుక్",
+        "card": {
+          "small": "సూపర్ స్టార్ అసలు పేరు",
+          "big": "శివాజీ రావు",
+          "sub": "ఆ పేరు మార్చింది ఎవరు?",
+          "pill": "బస్ కండక్టర్ → సూపర్ స్టార్"
+        }
+      },
+      {
+        "say": "పంతొమ్మిది వందల యాభై, డిసెంబర్ పన్నెండున బెంగళూరులో పుట్టారు. మహారాష్ట్ర మూలాలున్న మరాఠీ కుటుంబం వాళ్లది.",
+        "chapter": "బాల్యం",
+        "card": {
+          "small": "జననం · బెంగళూరు",
+          "big": "12-12-1950",
+          "sub": "మరాఠీ కుటుంబం, మహారాష్ట్ర మూలాలు",
+          "pill": ""
+        }
+      },
+      {
+        "say": "నాన్న పోలీస్ కానిస్టేబుల్. నలుగురు పిల్లల్లో ఆయనే చిన్నవాడు. దాదాపు తొమ్మిదేళ్లకే అమ్మను కోల్పోయారు.",
+        "card": {
+          "small": "నలుగురిలో చిన్నవాడు",
+          "big": "కానిస్టేబుల్",
+          "sub": "నాన్న పోలీస్ కానిస్టేబుల్",
+          "pill": "దాదాపు 9 ఏళ్లకే అమ్మను కోల్పోయారు"
+        }
+      },
+      {
+        "say": "కూలీ, కార్పెంటర్ పనులు చేస్తూనే కన్నడ నాటకాలు వేసేవారు. తర్వాత బస్ కండక్టర్ ఉద్యోగం వచ్చింది.",
+        "card": {
+          "small": "బెంగళూరు ట్రాన్స్‌పోర్ట్",
+          "big": "బస్ కండక్టర్",
+          "sub": "ముందు కూలీ, కార్పెంటర్ పనులు",
+          "pill": ""
+        }
+      },
+      {
+        "say": "మనసంతా నటన మీదే. పంతొమ్మిది వందల డెబ్భై మూడులో మద్రాస్ ఫిల్మ్ ఇన్స్టిట్యూట్లో చేరారు.",
+        "card": {
+          "small": "మద్రాస్ ఫిల్మ్ ఇన్స్టిట్యూట్",
+          "big": "1973",
+          "sub": "మనసంతా నటన మీదే",
+          "pill": ""
+        }
+      },
+      {
+        "say": "మరి శివాజీ రావు, రజినీకాంత్ ఎలా అయ్యారు? ఆ కథ చాలా ఆసక్తికరం!",
+        "card": {
+          "small": "పేరు వెనుక కథ",
+          "big": "రజినీకాంత్?",
+          "sub": "శివాజీ రావు → రజినీకాంత్ ఎలా?",
+          "pill": ""
+        }
+      },
+      {
+        "say": "ఆ పేరు పెట్టింది లెజెండరీ డైరెక్టర్ కె. బాలచందర్. ఎందుకంటే, తమిళ సినిమాలో శివాజీ అనే పేరు అప్పటికే శివాజీ గణేశన్‌తో ఫేమస్.",
+        "chapter": "పేరు వెనుక కథ",
+        "card": {
+          "small": "పేరు పెట్టింది",
+          "big": "బాలచందర్",
+          "sub": "దర్శకుడు కె. బాలచందర్",
+          "pill": "శివాజీ పేరు అప్పటికే ఫేమస్"
+        }
+      },
+      {
+        "say": "అందుకే బాలచందర్, తన మేజర్ చంద్రకాంత్ కథలోని ఒక పాత్ర పేరు రజినీకాంత్‌ను ఆయనకు ఇచ్చారు.",
+        "card": {
+          "small": "పేరు ఎక్కడి నుంచి?",
+          "big": "రజినీకాంత్",
+          "sub": "మేజర్ చంద్రకాంత్‌లోని పాత్ర పేరు",
+          "pill": ""
+        }
+      },
+      {
+        "say": "మొదటి సినిమా కూడా బాలచందర్‌దే. పంతొమ్మిది వందల డెబ్భై ఐదులో అపూర్వ రాగంగళ్‌లో చిన్న పాత్ర చేశారు.",
+        "card": {
+          "small": "మొదటి సినిమా · 1975",
+          "big": "అపూర్వ రాగంగళ్",
+          "sub": "బాలచందర్ దర్శకత్వం, చిన్న పాత్ర",
+          "pill": ""
+        }
+      },
+      {
+        "say": "మొదట్లో ఎక్కువగా విలన్, సపోర్టింగ్ పాత్రలే. పదినారు వయదినిలే అలాంటి సినిమానే.",
+        "chapter": "స్టార్‌డమ్",
+        "card": {
+          "small": "మొదట్లో",
+          "big": "విలన్ రోల్స్",
+          "sub": "16 వయదినిలే · 1977",
+          "pill": ""
+        }
+      },
+      {
+        "say": "పంతొమ్మిది వందల డెబ్భై ఎనిమిదిలో భైరవితో హీరో అయ్యారు. ముల్లుం మలరుం సినిమాకి విమర్శకుల ప్రశంసలు వచ్చాయి.",
+        "card": {
+          "small": "హీరోగా · 1978",
+          "big": "భైరవి",
+          "sub": "ముల్లుం మలరుంకి ప్రశంసలు",
+          "pill": ""
+        }
+      },
+      {
+        "say": "పంతొమ్మిది వందల ఎనభైలో అమితాబ్ డాన్ రీమేక్ బిల్లా, ఆయనకు మొదటి పెద్ద కమర్షియల్ హిట్.",
+        "card": {
+          "small": "మొదటి పెద్ద హిట్ · 1980",
+          "big": "బిల్లా",
+          "sub": "అమితాబ్ బచ్చన్ డాన్ రీమేక్",
+          "pill": ""
+        }
+      },
+      {
+        "say": "తమిళం, తెలుగు, కన్నడ, హిందీ... నూట యాభైకి పైనే సినిమాలు చేశారు.",
+        "card": {
+          "small": "ఎన్నో భాషల్లో",
+          "big": "150+ సినిమాలు",
+          "sub": "తమిళం · తెలుగు · కన్నడ · హిందీ",
+          "pill": ""
+        }
+      },
+      {
+        "say": "రెండు వేల పదిలో ఎందిరన్‌లో రోబోతో సహా డబుల్ రోల్ చేశారు. అప్పట్లో అది అత్యంత ఖరీదైన భారతీయ సినిమాగా ప్రచారం పొందింది.",
+        "card": {
+          "small": "2010",
+          "big": "ఎందిరన్",
+          "sub": "రోబోతో సహా డబుల్ రోల్",
+          "pill": "అప్పట్లో అత్యంత ఖరీదైన భారతీయ సినిమా"
+        }
+      },
+      {
+        "say": "ఇంకో ట్విస్ట్. ఒకప్పుడు మారిన శివాజీ పేరే, రెండు వేల ఏడులో ఆయన సినిమా టైటిల్ అయ్యింది. శివాజీ: ద బాస్!",
+        "chapter": "తెలియని నిజాలు",
+        "card": {
+          "small": "2007 · దర్శకుడు శంకర్",
+          "big": "శివాజీ",
+          "sub": "శివాజీ: ద బాస్",
+          "pill": "మారిన పేరే సినిమా టైటిల్!"
+        }
+      },
+      {
+        "say": "ముత్తు సినిమా జపాన్‌లో ద డాన్సింగ్ మహారాజా పేరుతో రిలీజై హిట్ అయ్యింది. జపాన్‌లోనూ ఆయనకు ఫ్యాన్స్ ఏర్పడ్డారు.",
+        "card": {
+          "small": "జపాన్‌లో హిట్",
+          "big": "ముత్తు",
+          "sub": "ద డాన్సింగ్ మహారాజా",
+          "pill": "జపాన్‌లోనూ ఫ్యాన్స్"
+        }
+      },
+      {
+        "say": "రెండు వేలలో పద్మభూషణ్, రెండు వేల పదహారులో పద్మవిభూషణ్ అందుకున్నారు.",
+        "chapter": "లెగసీ",
+        "card": {
+          "small": "పద్మ పురస్కారాలు",
+          "big": "పద్మవిభూషణ్",
+          "sub": "2016 · పద్మభూషణ్ 2000",
+          "pill": ""
+        }
+      },
+      {
+        "say": "రెండు వేల ఇరవై ఒకటిలో భారత సినిమాకి అత్యున్నత గౌరవం, దాదాసాహెబ్ ఫాల్కే అవార్డు అందుకున్నారు. దాన్ని తనకు పేరు పెట్టిన బాలచందర్‌కే అంకితం చేశారు.",
+        "card": {
+          "small": "భారత సినిమా అత్యున్నత గౌరవం",
+          "big": "ఫాల్కే అవార్డు",
+          "sub": "2021లో అందుకున్నారు",
+          "pill": "బాలచందర్‌కు అంకితం"
+        }
+      },
+      {
+        "say": "ఒకప్పుడు బెంగళూరు బస్సులో టికెట్లు ఇచ్చిన శివాజీ రావు, ఈ రోజు కోట్లాది మంది అభిమానించే సూపర్ స్టార్.",
+        "card": {
+          "small": "బస్ టికెట్ల నుంచి",
+          "big": "సూపర్ స్టార్",
+          "sub": "శివాజీ రావు గైక్వాడ్ ప్రయాణం",
+          "pill": ""
+        }
+      },
+      {
+        "say": "మీకు ఇష్టమైన రజినీకాంత్ సినిమా ఏది? కామెంట్స్‌లో చెప్పండి, ఛానల్ సబ్‌స్క్రైబ్ చేయండి.",
+        "card": {
+          "small": "మీ ఫేవరెట్ ఏది?",
+          "big": "కామెంట్ చేయండి",
+          "sub": "మీకు ఇష్టమైన రజినీకాంత్ సినిమా?",
+          "pill": "సబ్‌స్క్రైబ్ చేయండి"
+        }
+      }
+    ],
+    "short_lines": 6,
+    "youtube": {
+      "title": "రజినీకాంత్ అసలు పేరు మార్చింది ఎవరు? | Rajinikanth Untold Story",
+      "description": "బస్ కండక్టర్ శివాజీ రావు గైక్వాడ్, సూపర్ స్టార్ రజినీకాంత్ ఎలా అయ్యారు?\nబెంగళూరు బస్సుల్లో టికెట్లు ఇచ్చిన యువకుడికి రజినీకాంత్ అనే పేరు ఎవరు, ఎందుకు పెట్టారు?\nఅపూర్వ రాగంగళ్ నుంచి బిల్లా, ఎందిరన్, జపాన్‌లో ముత్తు, దాదాసాహెబ్ ఫాల్కే అవార్డు వరకు, నిజాలు మాత్రమే.",
+      "tags": [
+        "రజినీకాంత్",
+        "Rajinikanth",
+        "సూపర్ స్టార్ రజినీకాంత్",
+        "Superstar Rajinikanth",
+        "Rajinikanth real name",
+        "Shivaji Rao Gaikwad",
+        "Rajinikanth bus conductor",
+        "K Balachander",
+        "Apoorva Raagangal",
+        "Billa",
+        "Muthu Japan",
+        "Dadasaheb Phalke Award",
+        "Rajinikanth untold story",
+        "Telugu cinema facts",
+        "Gossip Gaadi"
+      ]
+    },
+    "short_youtube": {
+      "title": "రజినీకాంత్ అసలు పేరు మార్చింది ఎవరు? | Rajinikanth Real Name #Shorts",
+      "description": "బస్ కండక్టర్ నుంచి సూపర్ స్టార్ వరకు. శివాజీ రావు పేరు ఎలా మారింది? పూర్తి కథ రేపు ఉదయం మా YouTube ఛానల్‌లో!",
+      "tags": [
+        "రజినీకాంత్",
+        "Rajinikanth",
+        "Shivaji Rao Gaikwad",
+        "Rajinikanth real name",
+        "Superstar",
+        "Telugu facts",
+        "Shorts",
+        "Gossip Gaadi"
+      ]
+    },
+    "instagram_caption": "బస్ కండక్టర్ నుంచి సూపర్ స్టార్ వరకు! రజినీకాంత్ అసలు పేరు శివాజీ రావు గైక్వాడ్. ఆ పేరు మార్చింది ఎవరో తెలుసా? 🎬\n\nశివాజీ రావు, రజినీకాంత్ ఎలా అయ్యారో ఆ కథ చాలా ఆసక్తికరం.\n\nపూర్తి కథ రేపు ఉదయం మా YouTube లో! 🎥\nఇలాంటి నిజాల కోసం @gossip_gaadi ని ఫాలో అవ్వండి.\n\n#Rajinikanth #Superstar #Tollywood #TeluguReels #UntoldStory #GossipGaadi #TeluguFacts",
+    "thumb": {
+      "a": "బస్ కండక్టర్",
+      "b": "?",
+      "c": "పేరు మార్చిందెవరు?",
+      "q1": "రజినీకాంత్",
+      "q2": "అసలు కథ",
+      "p": "గాసిప్ కాదు, నిజాలు మాత్రమే"
+    }
+  },
+  "en": {
+    "lines": [
+      {
+        "say": "From bus conductor to superstar! Rajinikanth's real name is Shivaji Rao Gaikwad. Do you know who changed that name?",
+        "chapter": "The hook",
+        "card": {
+          "small": "Superstar's real name",
+          "big": "Shivaji Rao",
+          "sub": "Who changed that name?",
+          "pill": "Bus conductor to superstar"
+        }
+      },
+      {
+        "say": "He was born on 12 December 1950 in Bangalore, into a Marathi family with roots in Maharashtra.",
+        "chapter": "Early life",
+        "card": {
+          "small": "Born · Bangalore",
+          "big": "1950",
+          "sub": "12 December · a Marathi family",
+          "pill": ""
+        }
+      },
+      {
+        "say": "His father was a police constable, his mother a homemaker. The youngest of four, he lost his mother at about nine.",
+        "card": {
+          "small": "Youngest of four",
+          "big": "Constable",
+          "sub": "His father's job",
+          "pill": "Lost his mother at about nine"
+        }
+      },
+      {
+        "say": "After school, he took odd jobs as a coolie and a carpenter, while acting in Kannada stage plays.",
+        "card": {
+          "small": "Before cinema",
+          "big": "Coolie",
+          "sub": "Carpenter work, Kannada stage plays",
+          "pill": ""
+        }
+      },
+      {
+        "say": "Then he got a job as a bus conductor with the Bangalore Transport Service. He punched tickets, but his heart was in acting.",
+        "card": {
+          "small": "Bangalore Transport Service",
+          "big": "Bus conductor",
+          "sub": "His heart was in acting",
+          "pill": ""
+        }
+      },
+      {
+        "say": "In 1973 he joined the Madras Film Institute. So how did Shivaji Rao become Rajinikanth? The story behind that name is fascinating.",
+        "card": {
+          "small": "Madras Film Institute",
+          "big": "1973",
+          "sub": "So who renamed him?",
+          "pill": "The story behind the name"
+        }
+      },
+      {
+        "say": "The man who renamed him was director K. Balachander. Tamil cinema already had a famous Sivaji: the legend Sivaji Ganesan.",
+        "chapter": "The name",
+        "card": {
+          "small": "Renamed by",
+          "big": "Balachander",
+          "sub": "Director K. Balachander",
+          "pill": "One famous Sivaji was enough"
+        }
+      },
+      {
+        "say": "So Balachander gave him the name Rajinikanth, taken from a character in his own work, Major Chandrakanth.",
+        "card": {
+          "small": "Where the name came from",
+          "big": "Rajinikanth",
+          "sub": "A character in Major Chandrakanth",
+          "pill": ""
+        }
+      },
+      {
+        "say": "Balachander also gave him his first film: Apoorva Raagangal, in 1975, with a small role as the heroine's estranged husband.",
+        "card": {
+          "small": "First film · 1975",
+          "big": "Debut",
+          "sub": "Apoorva Raagangal",
+          "pill": "A small role"
+        }
+      },
+      {
+        "say": "Early on he mostly played villains and supporting parts, such as in 16 Vayathinile. Bhuvana Oru Kelvi Kuri in 1977 gave him a positive role.",
+        "chapter": "Stardom",
+        "card": {
+          "small": "Early roles",
+          "big": "Villains",
+          "sub": "16 Vayathinile · 1977",
+          "pill": ""
+        }
+      },
+      {
+        "say": "In 1978, Bhairavi made him a solo hero, and Mullum Malarum won him critical acclaim.",
+        "card": {
+          "small": "Solo hero · 1978",
+          "big": "Bhairavi",
+          "sub": "Mullum Malarum won acclaim",
+          "pill": ""
+        }
+      },
+      {
+        "say": "Then in 1980 came Billa, a remake of Amitabh Bachchan's Don, and his first major solo commercial success.",
+        "card": {
+          "small": "First big hit · 1980",
+          "big": "Billa",
+          "sub": "Remake of Amitabh Bachchan's Don",
+          "pill": ""
+        }
+      },
+      {
+        "say": "Over the decades he has acted in well over one hundred and fifty films, in Tamil, Telugu, Kannada, Hindi and more.",
+        "card": {
+          "small": "Across languages",
+          "big": "150+ films",
+          "sub": "Tamil · Telugu · Kannada · Hindi",
+          "pill": ""
+        }
+      },
+      {
+        "say": "In 2010, Enthiran, where he played a dual role including a robot, was billed as the most expensive Indian film of its time.",
+        "card": {
+          "small": "2010",
+          "big": "Enthiran",
+          "sub": "A dual role, including a robot",
+          "pill": "Billed as India's costliest film then"
+        }
+      },
+      {
+        "say": "Now a fun twist. In 2007 he starred in Sivaji: The Boss, directed by Shankar. The name he once left behind came back as his film's title.",
+        "chapter": "Lesser-known facts",
+        "card": {
+          "small": "2007 · directed by Shankar",
+          "big": "Sivaji",
+          "sub": "Sivaji: The Boss",
+          "pill": "His old name, now a film title"
+        }
+      },
+      {
+        "say": "And in Japan? Muthu was released there as The Dancing Maharaja and became a hit, winning him fans in Japan.",
+        "card": {
+          "small": "A hit in Japan",
+          "big": "Muthu",
+          "sub": "Released as The Dancing Maharaja",
+          "pill": ""
+        }
+      },
+      {
+        "say": "He received the Padma Bhushan in 2000 and the Padma Vibhushan in 2016.",
+        "chapter": "Legacy",
+        "card": {
+          "small": "Padma Vibhushan",
+          "big": "2016",
+          "sub": "After the Padma Bhushan in 2000",
+          "pill": ""
+        }
+      },
+      {
+        "say": "In 2021 he was presented the Dadasaheb Phalke Award, India's highest film honour, and he dedicated it to K. Balachander, the man who named him.",
+        "card": {
+          "small": "India's highest film honour",
+          "big": "Phalke Award",
+          "sub": "Presented in 2021",
+          "pill": "Dedicated to K. Balachander"
+        }
+      },
+      {
+        "say": "From punching bus tickets in Bangalore to a superstar loved by millions: that's Shivaji Rao Gaikwad.",
+        "card": {
+          "small": "From bus tickets",
+          "big": "Superstar",
+          "sub": "Shivaji Rao Gaikwad's journey",
+          "pill": ""
+        }
+      },
+      {
+        "say": "Which Rajinikanth film is your favourite? Tell us in the comments, and subscribe for more facts only, no rumours.",
+        "card": {
+          "small": "Your favourite?",
+          "big": "Comment",
+          "sub": "Which Rajinikanth film do you love?",
+          "pill": "Subscribe for more"
+        }
+      }
+    ],
+    "short_lines": 6,
+    "youtube": {
+      "title": "Who Changed Rajinikanth's Real Name? | Bus Conductor to Superstar | Untold Story",
+      "description": "From bus conductor to superstar: who turned Shivaji Rao Gaikwad into Rajinikanth?\nHe punched tickets on Bangalore buses before a legendary director gave him a new name and his first film.\nFrom Apoorva Raagangal and Billa to Enthiran, Muthu in Japan and the Dadasaheb Phalke Award: facts only, no rumours.",
+      "tags": [
+        "Rajinikanth",
+        "Superstar Rajinikanth",
+        "రజినీకాంత్",
+        "Rajinikanth real name",
+        "Shivaji Rao Gaikwad",
+        "Rajinikanth bus conductor",
+        "K Balachander",
+        "Apoorva Raagangal",
+        "Billa",
+        "Enthiran",
+        "Muthu Japan",
+        "Dadasaheb Phalke Award",
+        "Rajinikanth untold story",
+        "Tamil cinema",
+        "Gossip Gaadi"
+      ]
+    },
+    "short_youtube": {
+      "title": "Rajinikanth's Real Name: Who Changed It? #Shorts",
+      "description": "From bus conductor to superstar. How did Shivaji Rao Gaikwad become Rajinikanth? Full story tomorrow morning on our YouTube channel!",
+      "tags": [
+        "Rajinikanth",
+        "Shivaji Rao Gaikwad",
+        "Rajinikanth real name",
+        "Superstar",
+        "Indian cinema",
+        "Shorts",
+        "Gossip Gaadi"
+      ]
+    },
+    "instagram_caption": "From bus conductor to superstar! Rajinikanth's real name is Shivaji Rao Gaikwad. Do you know who changed that name? 🎬\n\nThe story behind the name Rajinikanth is fascinating.\n\nFull story tomorrow morning on our YouTube channel! 🎥\nFollow @gossip_gaadi_english for more untold stories.\n\n#Rajinikanth #Superstar #IndianCinema #TamilCinema #UntoldStory #CinemaFacts #GossipGaadi",
+    "thumb": {
+      "a": "Bus conductor",
+      "b": "?",
+      "c": "Who renamed him?",
+      "q1": "Rajinikanth",
+      "q2": "Untold Story",
+      "p": "Bus conductor to superstar"
+    }
+  }
+}

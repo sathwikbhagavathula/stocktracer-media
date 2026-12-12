@@ -1,0 +1,52 @@
+# Gossip Gaadi: rules for the next batch (from the 6 Dec review)
+
+Sathwik approved these changes on 6 Dec 2026. Use them when making the next week's videos and schedule.
+
+## Video
+- Shorts (all pages): aim for about 35 seconds. The best Telugu shorts so far were 35–38 s.
+- Put a bold hook line on screen in the first second. Most Instagram viewers watch without sound.
+- English Tollywood shorts: use a different opening shot from the Telugu version, so the two aren't identical uploads.
+- English "long" videos: until the English channel has about 100–200 subscribers, make them vertical (9:16) and under 3 minutes, so YouTube treats them as Shorts. After that, make real long videos of 8–10 minutes.
+- Never upload a file that carries another app's watermark.
+- Music: every video already gets a background track from gossip-gaadi/tools/assets/music.mp3. Rotate 3–4 copyright-safe tracks matched to each story's mood (emotional, dramatic, mass/energetic) instead of one track for everything. Never bake in commercial film songs or trending Instagram tracks: they bring copyright claims, which send YouTube ad money to the label and can block monetisation.
+
+## Visuals (Sathwik asked for real images instead of plain text cards)
+- Replace most plain text/gradient cards with real, openly licensed photos and b-roll that fit each line of the script: places (the star's home town, Madras/Chennai film studios, Hyderabad, Hong Kong streets), eras (old cinemas, film reels, clapperboards, 1950s–80s street scenes), objects (bus ticket for Rajinikanth, radio mic for Nani, government office for NTR).
+- Sources: Wikimedia Commons (CC0 / CC BY / CC BY-SA, note the credit in the description), Pexels, Pixabay, Unsplash, or vidIQ b-roll search. Keep a credits list per video.
+- Do NOT use photos of the actors themselves, film stills or posters: they are copyrighted and also not something Claude puts into videos. Sathwik can add actor photos himself if he wants.
+- Edit to the story: a new visual every 2–3 seconds, slow zoom/pan (Ken Burns) on photos, text only for the hook and key facts. Should look hand-edited, not template-made; no blue/navy backgrounds.
+
+## Thumbnails (review of the 6 Dec batch)
+- Current thumbnails are clean but text-only: a red panel with "?" and a long headline. On a phone they read like a slide, with no picture and no emotion.
+- Next batch: one strong open-licensed photo filling most of the frame (an old cinema hall, a film reel, the star's town, a bus for Rajinikanth), plus at most 3–4 huge words. Examples: "REAL NAME?", "450 FILMS", "FIRED ON DAY 1", "BUS CONDUCTOR → SUPERSTAR".
+- Keep the brand logo small in one corner, keep contrast high, and drop the subtitle pill. No blue/navy. It should look hand-made, not template-made.
+- Make two versions per long video, so the weaker one can be swapped out after 48 hours.
+
+## Titles and captions
+- English YouTube long titles: star name plus "Real Life Story" / "Real Name" / "Untold Story". Leave out small place names people don't search for (e.g. "Kovvali").
+- Instagram captions: no "watch on YouTube" lines. End with a comment prompt, e.g. "Which star's story should we tell next? Comment below 👇" / "తర్వాత ఎవరి కథ కావాలి? కామెంట్ చేయండి 👇".
+
+## Posting
+- Telugu shorts: 7:30 PM IST. English Tollywood shorts on YouTube: 8:30 PM IST. English global shorts: 9:30 PM IST. Long videos: the next morning.
+- Instagram: post as Trial Reels (graduation_strategy SS_PERFORMANCE) and post the same video as a Story.
+- English YouTube: keep mixing global and pan-India stars with the Tollywood stories.
+
+## From the 7 Dec review (early data, keep unless later reviews disagree)
+- Long videos got 0 views in their first 15 h, while shorts on the same star got 1,000+. On every short, set YouTube's "Related video" link to the matching long video, and pin a comment pointing to it.
+- Open the first caption/on-screen line with a direct question about a big Tollywood name ("Do you know Chiranjeevi's real name?"). This was the best reel on English Instagram by about 10x.
+- Keep global Hollywood stars in the English mix but don't add more until they show traction; lean on pan-India stars.
+
+## Review
+- Compare views before and after these changes 7 days later (around 13 Dec), then keep what worked.
+
+## From the 9 Dec review
+- Telugu short titles: lead with the real name / secret / big transformation (e.g. "<star> అసలు పేరు ఏంటి?", "బస్ కండక్టర్ నుంచి సూపర్ స్టార్"). A plain "didn't want to be a hero" line (Nani) did 10x worse.
+- Telugu Instagram reels are falling each day. Use the same direct-question first line the English page uses ("<star> అసలు పేరు మీకు తెలుసా?") as both the on-screen hook and caption opener, and try a trending Telugu audio at low volume under the voice (added in the Instagram app, not baked into the file).
+- English page: favour Tollywood/pan-India stars; replace at least half of the global-star slots next week with pan-India names (e.g. Prabhas, Allu Arjun, Mahesh Babu, Samantha) until global stars show traction.
+- Long videos still get almost no views. Keep them short (≈3 min) and lean on the short → long "Related video" link and pinned comment; don't invest more time in long videos until they show traction.
+
+## From the 11 Dec review
+- Global stars on the English page: keep them only with a hook that is a name twist or a shocking number in the first line (Keanu "almost renamed Chuck Spadina" 86 on Instagram; Bruce Lee "first role at 3 months" is the top English YouTube short). Drop vague life-journey hooks ("struggled to read", "from campus cartoons", "from the workhouse"), which were the weakest.
+- Every short title (both channels) must carry the hook in words: real name, a number, or a guess question. A title that only states a feeling (Nani "హీరో అవ్వాలని రాలేదు!") does 10x worse; the already-planned "గెస్ చేయగలరా? / Can you guess" titles fit this.
+- Short length: 35–45 s. 50–53 s still works on Telugu YouTube but started slower.
+- Thumbnails: the 14/17/19 Dec longs have two versions; after 48 h, if a long is under half the long median, swap in its *-thumb-b file.
