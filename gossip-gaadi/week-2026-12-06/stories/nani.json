@@ -1,0 +1,460 @@
+{
+  "slug": "nani",
+  "name_en": "Nani",
+  "name_te": "నాని",
+  "te": {
+    "lines": [
+      {
+        "say": "నాని హీరో అవ్వడానికి రాలేదు... డైరెక్టర్ అవ్వడానికి వచ్చాడు! క్లాప్ డైరెక్టర్, రేడియో జాకీ, ఆ తర్వాత అష్టా చమ్మా హీరో.",
+        "chapter": "హుక్",
+        "card": {
+          "small": "నాని అసలు కల",
+          "big": "డైరెక్టర్",
+          "sub": "హీరో కాదు, డైరెక్టర్ అవ్వాలనుకున్నాడు",
+          "pill": "గాసిప్ కాదు, నిజాలు మాత్రమే"
+        }
+      },
+      {
+        "say": "నేచురల్ స్టార్ నాని అసలు పేరు ఘంటా నవీన్ బాబు. పంతొమ్మిది వందల ఎనభై నాలుగులో హైదరాబాద్‌లో పుట్టాడు.",
+        "chapter": "మొదలు",
+        "card": {
+          "small": "అసలు పేరు",
+          "big": "నవీన్ బాబు",
+          "sub": "ఘంటా నవీన్ బాబు · 1984, హైదరాబాద్",
+          "pill": ""
+        }
+      },
+      {
+        "say": "కానీ అతని కల కెమెరా ముందు నిలబడటం కాదు. కెమెరా వెనక ఉండి, తనే సినిమా తీయాలి. డైరెక్టర్ అవ్వాలి.",
+        "card": {
+          "small": "అసలు కల",
+          "big": "డైరెక్షన్",
+          "sub": "కెమెరా ముందు కాదు, వెనక",
+          "pill": ""
+        }
+      },
+      {
+        "say": "అలా రెండు వేల ఐదులో, బాపు గారి రాధా గోపాలం సినిమాకి క్లాప్ డైరెక్టర్‌గా ఇండస్ట్రీలో అడుగు పెట్టాడు.",
+        "card": {
+          "small": "మొదటి ఉద్యోగం · 2005",
+          "big": "రాధా గోపాలం",
+          "sub": "బాపు సినిమాకి క్లాప్ డైరెక్టర్",
+          "pill": "క్లాప్ బోర్డ్‌తో మొదలైన ప్రయాణం"
+        }
+      },
+      {
+        "say": "మరి కెమెరా వెనక ఉండాలనుకున్న ఈ కుర్రాడు, హీరో ఎలా అయ్యాడు? దానికి కారణం ఒక చిన్న టీవీ యాడ్! ఆ కథ ఇంకా ఆసక్తికరం.",
+        "card": {
+          "small": "ట్విస్ట్",
+          "big": "ఒక యాడ్",
+          "sub": "హీరోని చేసిన చిన్న టీవీ యాడ్",
+          "pill": ""
+        }
+      },
+      {
+        "say": "అసిస్టెంట్ డైరెక్టర్‌గా కూడా పని చేశాడు. మరోవైపు, ఒక ఫ్రెండ్ సాయంతో రేడియో జాకీ ఉద్యోగం వచ్చింది.",
+        "chapter": "కష్టాలు",
+        "card": {
+          "small": "మరో ఉద్యోగం",
+          "big": "రేడియో జాకీ",
+          "sub": "ఫ్రెండ్ సాయంతో వచ్చిన ఛాన్స్",
+          "pill": ""
+        }
+      },
+      {
+        "say": "ఆ రేడియో షో పేరు ఏంటో తెలుసా? నాన్-స్టాప్ నాని! కానీ మనసు మాత్రం ఎప్పుడూ డైరెక్షన్ మీదే.",
+        "card": {
+          "small": "రేడియో షో",
+          "big": "నాన్-స్టాప్",
+          "sub": "షో పేరు: నాన్-స్టాప్ నాని",
+          "pill": "RJ నాని"
+        }
+      },
+      {
+        "say": "అప్పుడే ఒక టీవీ యాడ్‌లో నానిని గమనించిన డైరెక్టర్ మోహన్ కృష్ణ ఇంద్రగంటి, తన సినిమాలో హీరోగా తీసుకున్నారు.",
+        "chapter": "బ్రేక్",
+        "card": {
+          "small": "బ్రేక్ ఇచ్చిన డైరెక్టర్",
+          "big": "ఇంద్రగంటి",
+          "sub": "టీవీ యాడ్ చూసి ఇచ్చిన ఛాన్స్",
+          "pill": "ఒక యాడ్ జీవితం మార్చేసింది"
+        }
+      },
+      {
+        "say": "ఆ సినిమానే రెండు వేల ఎనిమిదిలో వచ్చిన అష్టా చమ్మా. క్లాప్ కొట్టిన కుర్రాడు, మూడేళ్లలోనే హీరో అయ్యాడు!",
+        "card": {
+          "small": "హీరోగా మొదటి సినిమా · 2008",
+          "big": "అష్టా చమ్మా",
+          "sub": "క్లాప్ డైరెక్టర్ నుంచి హీరోగా",
+          "pill": ""
+        }
+      },
+      {
+        "say": "భీమిలి కబడ్డీ జట్టు సర్‌ప్రైజ్ హిట్. రెండు వేల పదకొండులో వచ్చిన అలా మొదలైంది, అసలైన బ్రేక్ ఇచ్చింది.",
+        "card": {
+          "small": "బ్రేక్‌త్రూ · 2011",
+          "big": "అలా మొదలైంది",
+          "sub": "రొమాంటిక్ హీరోగా గుర్తింపు",
+          "pill": ""
+        }
+      },
+      {
+        "say": "రెండు వేల పన్నెండులో రాజమౌళి ఈగ సినిమాలో, చనిపోయి ఈగగా మళ్ళీ పుట్టే యువకుడిగా నటించాడు.",
+        "chapter": "పీక్",
+        "card": {
+          "small": "రాజమౌళి సినిమా · 2012",
+          "big": "ఈగ",
+          "sub": "ఈగగా మళ్ళీ పుట్టే యువకుడు",
+          "pill": ""
+        }
+      },
+      {
+        "say": "ఎటో వెళ్ళిపోయింది మనసు సినిమాకి ఉత్తమ నటుడిగా నంది అవార్డు. కానీ అది ప్రకటించింది మాత్రం రెండు వేల పదిహేడులో!",
+        "card": {
+          "small": "ఉత్తమ నటుడు · 2012",
+          "big": "నంది అవార్డు",
+          "sub": "ఎటో వెళ్ళిపోయింది మనసు",
+          "pill": "ప్రకటించింది 2017 లో"
+        }
+      },
+      {
+        "say": "ఫ్యాన్స్ ఆయన్ని నేచురల్ స్టార్ అని పిలుస్తారు. తెరపై నాని నటన, పక్కింటి అబ్బాయిలా అంత సహజం.",
+        "card": {
+          "small": "ఫ్యాన్స్ పిలిచే పేరు",
+          "big": "నేచురల్ స్టార్",
+          "sub": "సహజమైన నటనకు గుర్తింపు",
+          "pill": ""
+        }
+      },
+      {
+        "say": "రెండు వేల పంతొమ్మిదిలో జెర్సీలో క్రికెటర్‌గా నటించాడు. ఆ సినిమా రెండు నేషనల్ అవార్డులు గెలుచుకుంది.",
+        "card": {
+          "small": "జెర్సీ · 2019",
+          "big": "2",
+          "sub": "నేషనల్ అవార్డులు గెలిచిన సినిమా",
+          "pill": "బెస్ట్ తెలుగు ఫిల్మ్ · బెస్ట్ ఎడిటింగ్"
+        }
+      },
+      {
+        "say": "రెండు వేల ఇరవై మూడులో దసరా సినిమాకి, కెరీర్‌లో మొదటి ఫిల్మ్‌ఫేర్ బెస్ట్ యాక్టర్ అవార్డు అందుకున్నాడు.",
+        "card": {
+          "small": "దసరా · 2023",
+          "big": "ఫిల్మ్‌ఫేర్",
+          "sub": "మొదటి బెస్ట్ యాక్టర్ అవార్డు",
+          "pill": ""
+        }
+      },
+      {
+        "say": "చాలా మందికి తెలియని విషయం... ది లయన్ కింగ్ తెలుగు వెర్షన్‌లో సింబాకి వాయిస్ ఇచ్చింది నానినే!",
+        "chapter": "తెలియని నిజాలు",
+        "card": {
+          "small": "తెలియని నిజం",
+          "big": "సింబా",
+          "sub": "ది లయన్ కింగ్ తెలుగు వెర్షన్",
+          "pill": "సింబా గొంతు నానిదే"
+        }
+      },
+      {
+        "say": "రెండు వేల పద్దెనిమిదిలో బిగ్ బాస్ తెలుగు సీజన్ టూకి హోస్ట్. అదే ఏడాది వాల్ పోస్టర్ సినిమా అనే ప్రొడక్షన్ హౌస్ పెట్టాడు.",
+        "card": {
+          "small": "2018",
+          "big": "బిగ్ బాస్ 2",
+          "sub": "హోస్ట్‌గా టీవీ డెబ్యూ",
+          "pill": ""
+        }
+      },
+      {
+        "say": "క్లాప్ బోర్డ్‌తో మొదలైన ప్రయాణం, సొంత ప్రొడక్షన్ హౌస్ దాకా. డైరెక్టర్ అవ్వాలని వచ్చిన కుర్రాడు, సొంత కష్టంతో స్టార్ అయ్యాడు.",
+        "card": {
+          "small": "ప్రయాణం",
+          "big": "సెల్ఫ్ మేడ్",
+          "sub": "క్లాప్ బోర్డ్ నుంచి నేచురల్ స్టార్",
+          "pill": ""
+        }
+      },
+      {
+        "say": "మీకు నాని సినిమాల్లో ఏది ఇష్టం? కామెంట్స్‌లో చెప్పండి. ఇలాంటి నిజాల కోసం సబ్‌స్క్రైబ్ చేయండి.",
+        "card": {
+          "small": "మీ ఫేవరెట్?",
+          "big": "కామెంట్ చేయండి",
+          "sub": "మీకు నచ్చిన నాని సినిమా ఏది?",
+          "pill": "సబ్‌స్క్రైబ్ చేయండి"
+        }
+      }
+    ],
+    "short_lines": 5,
+    "youtube": {
+      "title": "నాని అసలు కథ | క్లాప్ డైరెక్టర్ నుంచి నేచురల్ స్టార్ దాకా | Nani Untold Story",
+      "description": "నాని హీరో అవ్వడానికి రాలేదు... డైరెక్టర్ అవ్వడానికి వచ్చాడు!\nబాపు గారి రాధా గోపాలం సినిమాకి క్లాప్ డైరెక్టర్, తర్వాత రేడియో జాకీ, ఒక టీవీ యాడ్‌తో అష్టా చమ్మా హీరో.\nఈగ, జెర్సీ, దసరా దాకా నేచురల్ స్టార్ నాని అసలు ప్రయాణం, నిజాలు మాత్రమే.",
+      "tags": [
+        "నాని",
+        "Nani",
+        "Natural Star Nani",
+        "నేచురల్ స్టార్",
+        "Nani untold story",
+        "Nani biography",
+        "Ashta Chamma",
+        "అష్టా చమ్మా",
+        "Radha Gopalam",
+        "Eega",
+        "Jersey",
+        "Dasara",
+        "Nani radio jockey",
+        "Tollywood facts",
+        "Gossip Gaadi"
+      ]
+    },
+    "short_youtube": {
+      "title": "నాని హీరో కాదు, డైరెక్టర్ అవ్వాలనుకున్నాడు! | Nani Untold Story #Shorts",
+      "description": "క్లాప్ డైరెక్టర్ నుంచి హీరోగా నాని ప్రయాణం. పూర్తి కథ మా YouTube ఛానల్‌లో.",
+      "tags": [
+        "నాని",
+        "Nani",
+        "Natural Star Nani",
+        "Nani untold story",
+        "Ashta Chamma",
+        "Radha Gopalam",
+        "Tollywood facts",
+        "Telugu shorts",
+        "Gossip Gaadi",
+        "Shorts"
+      ]
+    },
+    "instagram_caption": "నాని హీరో అవ్వడానికి కాదు, డైరెక్టర్ అవ్వడానికి వచ్చాడని తెలుసా? 🎬\n\nక్లాప్ డైరెక్టర్, రేడియో జాకీ, ఆ తర్వాత అష్టా చమ్మా హీరో... ఒక టీవీ యాడ్ జీవితాన్నే మార్చేసింది.\n\nపూర్తి కథ రేపు ఉదయం మా YouTube లో! 🎥\nఇలాంటి నిజాల కోసం @gossip_gaadi ని ఫాలో అవ్వండి.\n\n#Nani #NaturalStarNani #Tollywood #TeluguReels #UntoldStory #GossipGaadi #TeluguFacts",
+    "thumb": {
+      "a": "మొదటి ఉద్యోగం",
+      "b": "🎬",
+      "c": "క్లాప్ డైరెక్టర్",
+      "q1": "నాని",
+      "q2": "అసలు కథ",
+      "p": "హీరో కాదు, డైరెక్టర్ అవ్వాలని"
+    }
+  },
+  "en": {
+    "lines": [
+      {
+        "say": "Nani didn't come to become a hero... he came to become a director! Clap director, radio jockey, then Ashta Chamma hero.",
+        "chapter": "The Hook",
+        "card": {
+          "small": "Nani's real dream",
+          "big": "Director",
+          "sub": "Not a hero. A director.",
+          "pill": "Facts only, no rumours"
+        }
+      },
+      {
+        "say": "Fans lovingly call him the Natural Star, but his real name is Ghanta Naveen Babu. He was born on 24 February 1984, in Hyderabad.",
+        "chapter": "Beginnings",
+        "card": {
+          "small": "Real name",
+          "big": "Naveen Babu",
+          "sub": "Ghanta Naveen Babu · b. 1984, Hyderabad",
+          "pill": ""
+        }
+      },
+      {
+        "say": "But his dream was never to stand in front of the camera. He wanted to stand behind it, and make his own films.",
+        "card": {
+          "small": "The dream",
+          "big": "Direction",
+          "sub": "Behind the camera, not in front",
+          "pill": ""
+        }
+      },
+      {
+        "say": "So in 2005, he entered the industry as a clap director on the legendary Bapu's film, Radha Gopalam.",
+        "card": {
+          "small": "First job · 2005",
+          "big": "Radha Gopalam",
+          "sub": "Clap director for Bapu",
+          "pill": "A journey that began with a clapboard"
+        }
+      },
+      {
+        "say": "So how did a boy who wanted to stay behind the camera become a hero? The answer is one small TV ad. And that story is even more surprising.",
+        "card": {
+          "small": "The twist",
+          "big": "One TV ad",
+          "sub": "The ad that made him a hero",
+          "pill": ""
+        }
+      },
+      {
+        "say": "He also worked as an assistant director. And along the way, a friend helped him get a job as a radio jockey.",
+        "chapter": "The Struggle",
+        "card": {
+          "small": "Another job",
+          "big": "Radio jockey",
+          "sub": "A friend helped him get it",
+          "pill": ""
+        }
+      },
+      {
+        "say": "The name of his radio show? Non-Stop Nani! But his heart was always set on direction.",
+        "card": {
+          "small": "His radio show",
+          "big": "Non-Stop Nani",
+          "sub": "RJ by voice, director at heart",
+          "pill": "RJ Nani"
+        }
+      },
+      {
+        "say": "Then director Mohan Krishna Indraganti noticed Nani in a TV commercial, and cast him as the hero of his film.",
+        "chapter": "The Break",
+        "card": {
+          "small": "The director who spotted him",
+          "big": "Indraganti",
+          "sub": "Noticed him in a TV ad",
+          "pill": "One ad changed his life"
+        }
+      },
+      {
+        "say": "That film was Ashta Chamma, released in 2008. The boy who held the clapboard became a hero in just three years!",
+        "card": {
+          "small": "First film as hero · 2008",
+          "big": "Ashta Chamma",
+          "sub": "From clapboard to hero",
+          "pill": ""
+        }
+      },
+      {
+        "say": "Bheemili Kabaddi Jattu became a surprise hit. And in 2011, Ala Modalaindi gave him his real breakthrough as a romantic hero.",
+        "card": {
+          "small": "Breakthrough · 2011",
+          "big": "Ala Modalaindi",
+          "sub": "Established as a romantic lead",
+          "pill": ""
+        }
+      },
+      {
+        "say": "In 2012, in S. S. Rajamouli's Eega, he played a young man who dies and is reborn as a housefly.",
+        "chapter": "The Peak",
+        "card": {
+          "small": "Rajamouli film · 2012",
+          "big": "Eega",
+          "sub": "Reborn as a housefly",
+          "pill": ""
+        }
+      },
+      {
+        "say": "He also won the Nandi Award for Best Actor for Yeto Vellipoyindhi Manasu. But that award was announced only in 2017!",
+        "card": {
+          "small": "Best Actor · 2012",
+          "big": "Nandi Award",
+          "sub": "Yeto Vellipoyindhi Manasu",
+          "pill": "Announced only in 2017"
+        }
+      },
+      {
+        "say": "Fans call him the Natural Star, because on screen, Nani feels as real as the boy next door.",
+        "card": {
+          "small": "What fans call him",
+          "big": "Natural Star",
+          "sub": "For his realistic acting",
+          "pill": ""
+        }
+      },
+      {
+        "say": "In 2019, he played a cricketer in Jersey. The film won two National Awards: Best Telugu Film and Best Editing.",
+        "card": {
+          "small": "Jersey · 2019",
+          "big": "2",
+          "sub": "National Awards for the film",
+          "pill": "Best Telugu Film · Best Editing"
+        }
+      },
+      {
+        "say": "And in 2023, Dasara won Nani his first Filmfare Award for Best Actor.",
+        "card": {
+          "small": "Dasara · 2023",
+          "big": "Filmfare",
+          "sub": "His first Best Actor award",
+          "pill": ""
+        }
+      },
+      {
+        "say": "Here is something many people don't know. In the Telugu version of The Lion King, the voice of Simba is Nani's!",
+        "chapter": "Lesser-Known Facts",
+        "card": {
+          "small": "Lesser-known fact",
+          "big": "Simba",
+          "sub": "The Lion King, Telugu version",
+          "pill": "Simba speaks in Nani's voice"
+        }
+      },
+      {
+        "say": "In 2018, he made his TV debut as host of Bigg Boss Telugu Season 2. The same year, he launched his own production house, Wall Poster Cinema.",
+        "card": {
+          "small": "2018",
+          "big": "Bigg Boss 2",
+          "sub": "TV debut as host",
+          "pill": ""
+        }
+      },
+      {
+        "say": "A journey that began with a clapboard now includes his own production house. The boy who came to direct became a self-made star.",
+        "card": {
+          "small": "The journey",
+          "big": "Self-made",
+          "sub": "From clapboard to Natural Star",
+          "pill": ""
+        }
+      },
+      {
+        "say": "Which Nani film is your favourite? Tell us in the comments, and subscribe to Gossip Gaadi for more true stories.",
+        "card": {
+          "small": "Your favourite?",
+          "big": "Comment",
+          "sub": "Which Nani film do you love most?",
+          "pill": "Subscribe for more true stories"
+        }
+      }
+    ],
+    "short_lines": 5,
+    "youtube": {
+      "title": "Nani Untold Story | From Clap Director to Natural Star",
+      "description": "Nani didn't come to become a hero... he came to become a director!\nHe started as a clap director on Bapu's Radha Gopalam, worked as a radio jockey, and one TV ad made him the hero of Ashta Chamma.\nFrom Eega to Jersey to Dasara, this is the true journey of the Natural Star.",
+      "tags": [
+        "Nani",
+        "నాని",
+        "Natural Star Nani",
+        "Nani untold story",
+        "Nani biography",
+        "Nani life story",
+        "Ashta Chamma",
+        "Radha Gopalam",
+        "Eega",
+        "Jersey",
+        "Dasara",
+        "Nani radio jockey",
+        "Telugu cinema facts",
+        "Tollywood",
+        "Gossip Gaadi"
+      ]
+    },
+    "short_youtube": {
+      "title": "Nani Wanted to Be a Director, Not a Hero! | Nani Untold Story #Shorts",
+      "description": "From clap director to hero: the surprising start of Nani's journey. Full story on our YouTube channel.",
+      "tags": [
+        "Nani",
+        "Natural Star Nani",
+        "Nani untold story",
+        "Ashta Chamma",
+        "Radha Gopalam",
+        "Tollywood",
+        "Indian cinema facts",
+        "Gossip Gaadi",
+        "Shorts"
+      ]
+    },
+    "instagram_caption": "Did you know Nani came to become a director, not a hero? 🎬\n\nClap director, radio jockey, then Ashta Chamma hero... and one TV ad changed everything.\n\nFull story tomorrow morning on our YouTube channel! 🎥\nFollow @gossip_gaadi_english for more untold stories.\n\n#Nani #NaturalStarNani #Tollywood #IndianCinema #UntoldStory #CinemaFacts #GossipGaadi",
+    "thumb": {
+      "a": "First job",
+      "b": "🎬",
+      "c": "Clap director",
+      "q1": "NANI",
+      "q2": "Untold Story",
+      "p": "Came to direct, not to act"
+    }
+  }
+}

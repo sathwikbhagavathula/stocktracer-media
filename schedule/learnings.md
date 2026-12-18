@@ -1,0 +1,165 @@
+# Gossip Gaadi: running learnings
+
+The recurring performance review appends dated notes here (what was changed and why). Read this together with next-batch-rules.md before making a new batch.
+
+## Review 7 Dec 2026 (first automated review, ~22:45 IST)
+
+Data: Windsor YouTube returned no rows for either channel (new channels; YouTube analytics lag 2–3 days), so Telugu views came from one vidIQ read (5 credits). English YouTube not read: none of its videos had been live 48 h yet. Instagram from Windsor.
+
+### What changed
+- No edits this run.
+- Only two videos had been live 48 h+, both Telugu shorts. Telugu shorts median (last 14 d) = 917 views, so the bar is 458.
+  - Silk Smitha short (6_a7RPYIIag): 1,278 views. Fine.
+  - Channel intro "Gossip Gaadi వచ్చేసింది!" (i_1IuBwPQZc, 11 s): 370 views, technically under the bar. Left alone: it's a channel trailer, not a star story, so a "Real Name / Untold Story" retitle would mislead viewers.
+- Flag: the Telugu Silk Smitha LONG video (scheduled 6 Dec 18:00 IST) does not appear among the Telugu channel's public videos. It may have failed to upload or still be private/scheduled. Sathwik to check in Studio.
+
+### Snapshot (views at time of review)
+Telugu YouTube: Silk Smitha short 1,278 (51 h) · Chiranjeevi short 1,203 (27 h) · Rajinikanth short 631 (3 h, fastest start so far) · intro 370 · Chiranjeevi LONG 0 (15 h).
+Instagram @gossip_gaadi: Chiranjeevi 114 · Silk Smitha 32 · Rajinikanth 11 (3 h) · intro 1.
+Instagram @gossip_gaadi_english: Chiranjeevi 555 · Silk Smitha 46 · Jackie Chan 25 · Rajinikanth 18 (3 h) · Tom Cruise 0 (1 h).
+
+### Patterns (early, 2–3 days of data; treat as hints)
+- Topics: big Tollywood names (Chiranjeevi, Rajinikanth) win on every page. Global Hollywood stars (Jackie Chan, Tom Cruise) are weakest on English Instagram so far.
+- Title/caption style: a direct question hook ("Do you know X's real name?") did best; the English Chiranjeevi reel opened with the full question in the first line and reached 516 accounts, roughly 10x the other English reels.
+- Length: 35–38 s shorts all performed; the 11 s intro was weakest.
+- Posting: 7:30 PM IST shorts are pulling 600–1,300 views on Telugu YouTube within a day. Telugu long video at 8:00 AM got 0 views in 15 h: long videos get almost no discovery on a new channel yet.
+- Instagram trial vs regular: Windsor doesn't expose which reels were trial reels, so this can't be compared yet. Telugu YouTube shorts (~1,000 views) far outperform Telugu Instagram reels (~30–110).
+- Next review: Silk Smitha/Chiranjeevi long videos and English videos become eligible (48 h) on the next run.
+
+## Review 9 Dec 2026 (~22:45 IST)
+
+Data: Windsor YouTube is still stale (cached, missing every video after ~7 Dec and showing old counts), so Telugu views came from one vidIQ read (5 credits). English YouTube from Windsor only (stale; Rajinikanth/Tom Cruise/Nani English shorts not yet in its data). Instagram from Windsor.
+
+### What changed
+- English long "Chiranjeevi" (tnkakL2iKdo, live 62 h): 1 view vs English long median 8 (bar 4). Retitled "Chiranjeevi Real Name & Life Story | Megastar's Untold Struggle" → "Do You Know Chiranjeevi's Real Name? | Megastar's Untold Story" (the question hook is our best performer). New first description line: "Do you know Megastar Chiranjeevi's REAL name? Most fans don't, and the story of who renamed him is even better." Tags reordered to lead with "Chiranjeevi real name", added "Chiranjeevi life story", "Chiranjeevi biography", "Konidela Siva Sankara Vara Prasad". Week JSON left untouched (already uploaded). Do not edit this video again before 16 Dec.
+- Thumbnail idea for it (no thumb-b file exists, so nothing swapped): an open-licensed photo of an old single-screen cinema hall / film reel filling the frame, huge yellow-on-black words "REAL NAME?" plus "MEGASTAR", small logo in a corner, no red text panel. Sathwik: if you make it, upload in Studio: https://studio.youtube.com/video/tnkakL2iKdo/edit
+- Telugu: no edits. Shorts median (14 d) = 821, bar 410. Only eligible short under the bar is the 11 s channel intro (371), left alone as before (trailer, not a story). Telugu Chiranjeevi long (79_AUYDAcUo) has 3 views vs long median 2, so not flagged by the rule, though all Telugu longs are near zero.
+- Still missing: the Telugu Silk Smitha LONG video is not on the Telugu channel at all (public or private). Sathwik to check/upload.
+
+### Snapshot
+Telugu YouTube shorts: Silk Smitha 1,375 · Chiranjeevi 1,211 · Rajinikanth 1,204 · Ravi Teja 438 (3 h) · intro 371 · Nani 110 (27 h). Longs: Chiranjeevi 3 · Rajinikanth 2 · Nani 0.
+English YouTube (Windsor, stale): Chiranjeevi short 35 · Jackie Chan 30 · Silk Smitha long 15 · Chiranjeevi long 1.
+Instagram @gossip_gaadi: Chiranjeevi 115 · Silk Smitha 32 · Rajinikanth 17 · Nani 16 · Ravi Teja 7 (3 h) · intro 1.
+Instagram @gossip_gaadi_english: Chiranjeevi 556 · Nani 90 · Ravi Teja 79 (3 h) · Silk Smitha 46 · Bruce Lee 31 · Rajinikanth 28 · Jackie Chan 25 · Tom Cruise 8 · Bong Joon-ho 1 (1 h).
+
+### Patterns
+- Topics: Chiranjeevi still #1 everywhere. On English Instagram, Tollywood stars (Chiranjeevi, Nani, Ravi Teja) beat every global star; Tom Cruise (8) and Jackie Chan (25) are the weakest. Global stars still show no traction.
+- Title style: Telugu shorts with "అసలు పేరు"/real-name or a big transformation hook (Silk, Chiranjeevi, Rajinikanth bus conductor) got 1,200+; the Nani short ("హీరో అవ్వాలని రాలేదు!", 30 s, no name/secret hook) is the weakest story short at 110 after a day.
+- English Instagram: captions opening "Did you know / Do you know <Tollywood star>…?" are the top 3 (Chiranjeevi, Nani, Ravi Teja). Ravi Teja hit 79 in 3 h, the fastest English start after Chiranjeevi.
+- Length: 33–38 s shorts do best; 30 s Nani and 11 s intro weakest.
+- Posting: 7:30 PM IST Telugu shorts keep working (400+ within 3 h). Long videos at 8:00 AM get 0–3 views on both channels after 1–3 days: no discovery yet.
+- Telugu Instagram is shrinking per reel (115 → 32 → 17 → 16 → 7) while English Instagram grows. Trial vs regular still can't be told apart from Windsor.
+
+## Review 11 Dec 2026 (~22:45 IST)
+
+Data: Windsor YouTube still serves a stale cache (nothing after ~9 Dec 02:30 UTC; force refresh not in the plan), so Telugu views came from one vidIQ read (5 credits). English YouTube from Windsor only (stale: Ravi Teja/Bong Joon-ho/Keanu/Savitri/Sridevi/Chaplin shorts and the Rajinikanth/Ravi Teja/Savitri longs are missing). Instagram from Windsor (fresh).
+
+### What changed
+- Telugu short Nani (Vt1sgERtkk0, live 75 h): 112 views vs Telugu shorts median 1,148 (bar 574). Retitled "నాని హీరో అవ్వాలని రాలేదు! | Nani Untold Story #shorts" → "నాని అసలు పేరు మీకు తెలుసా? | Nani Real Name & Untold Story #shorts" (the video does say his real name, Ghanta Naveen Babu). New first description line with the real-name question, plus a link to the Telugu Nani long (29lfPuTcbBM). Tags now lead with "నాని అసలు పేరు", "Nani real name", "Ghanta Naveen Babu". Not in the week JSON (Telugu shorts uploaded separately). Do not edit again before 18 Dec.
+- English short Tom Cruise (0QURcTKFUas, live 4 days): 18 views vs English shorts median 38.5 (bar 19, stale data). Retitled "Tom Cruise Struggled to Read as a Child | Untold Story #Shorts" → "Do You Know Tom Cruise's Real Name? | His Untold Story #Shorts"; first description line now opens with the real-name question; tags lead with "Tom Cruise real name", "Thomas Cruise Mapother IV". Week JSON left untouched (already uploaded). Do not edit again before 18 Dec.
+- Not flagged: Telugu longs (Chiranjeevi 4, Rajinikanth 2, Nani 2; median 2, bar 1). English longs in Windsor (Silk 33, Chiranjeevi 2, Nani 1; median 2, bar 1). Telugu intro (371) left alone as before (trailer). English Chiranjeevi long edited 9 Dec, locked until 16 Dec.
+- Thumbnails: no long video met the underperformer rule, and no *-thumb-b file exists for any already-live video (b-versions exist only for Venkatesh 14 Dec, Prabhas 17 Dec, Allu Arjun 19 Dec), so nothing swapped. All longs sit at 1–4 views, so the 48 h A/B swap on those upcoming longs is the first real thumbnail test.
+
+### Snapshot
+Telugu YouTube shorts (vidIQ): Silk Smitha 1,376 · Chiranjeevi 1,215 · Rajinikanth 1,204 · Ravi Teja 1,151 · Savitri 1,144 (27 h) · intro 371 · Nani 112 · Sridevi 53 (3 h). Longs: Chiranjeevi 4 · Rajinikanth 2 · Nani 2 · Ravi Teja 2 · Savitri 2.
+English YouTube (Windsor, stale): Bruce Lee 77 · Chiranjeevi short 42 · Jackie Chan 39 · Rajinikanth 38 · Silk long 33 · Nani short 23 · Tom Cruise 18 · Chiranjeevi long 2 · Nani long 1.
+Instagram @gossip_gaadi: Chiranjeevi 115 · Silk 32 · Rajinikanth 17 · Nani 16 · Ravi Teja 15 · Savitri 11 · Sridevi 0 (1 h) · intro 1.
+Instagram @gossip_gaadi_english: Chiranjeevi 556 · Ravi Teja 110 · Nani 90 · Keanu Reeves 86 · Silk 46 · Bruce Lee 31 · Rajinikanth 28 · Jackie Chan 25 · Bong Joon-ho 16 · Savitri 15 · Sridevi 11 (3 h) · Tom Cruise 8 · Chaplin 0 (1 h).
+
+### Patterns
+- Telugu YouTube shorts are steady: every star story with a real-name/transformation hook lands at ~1,150–1,375 within 1–2 days (Ravi Teja, Savitri joined that band). Nani (no hook in title) is the one outlier, hence the retitle.
+- Length: Savitri (50 s) still reached 1,144, so 50 s is not a problem on Telugu YouTube; Sridevi (53 s) started slower (53 in 3 h vs Ravi Teja 438 in 3 h). Keep ~35–45 s as the target.
+- English Instagram: Tollywood heroes with "Did you know…" openers still lead (Ravi Teja 110, Nani 90). New: Keanu Reeves (86) is the first global star with traction; its opener was a surprising name fact ("Hollywood almost renamed Keanu Reeves 'Chuck Spadina'"). Bruce Lee (a surprising number: first role at 3 months) is the best English YouTube short. Global stars work when the hook is a name or a shocking number, not a vague life-journey line (Tom Cruise, Bong Joon-ho, Chaplin weakest).
+- Classic actresses (Savitri 15, Sridevi 11) are weak on English Instagram so far but fine on Telugu YouTube.
+- Telugu Instagram stays tiny (11–17 per reel since 7 Dec); YouTube shorts carry the Telugu brand. Trial vs regular reels still can't be told apart from Windsor.
+- Posting: 7:30 PM IST Telugu shorts keep working. Long videos (8:00/9:30 AM) still get 1–4 views on both channels.
+
+## 7-day review of the 6 Dec changes (13 Dec 2026, ~20:50 IST)
+
+Compared 7–13 Dec with 5–6 Dec. Windsor data (YouTube now current to 13 Dec, Instagram fresh). No vidIQ credits used.
+
+- Telugu YouTube shorts: flat. 5–6 Dec 1,215–1,381 per story short; 7–13 Dec Rajinikanth 1,204 · Ravi Teja 1,100 · Savitri 1,100. Every story short stops near ~1,100–1,400 (likely the new-channel test pool). Nani still 110 after the 11 Dec retitle: the retitle didn't help.
+- Telugu longs: 2–4 views each all week. Not working.
+- English YouTube shorts: slightly up. 5–6 Dec 39–43; 7–13 Dec Tollywood shorts at 8:30 PM 41–48 (flat), Bruce Lee 116 (best), Tom Cruise / Bong Joon-ho 8–14.
+- English longs: the Silk Smitha retitle worked: 4 views → 38. The other longs got 1–2 views.
+- English Instagram: typical reel up a little (most now 50–160 vs 25–46 before), no repeat of Chiranjeevi's 556. Leaders: Paramanandayya 158 · Ravi Teja 111 · Venkatesh 115 · Nani 90 · Keanu 88 · Dhruv Rathee 67 · Akshay 60.
+- Telugu Instagram: the week's story reels (as Trial Reels) got 11–25, lower than before. The 13 Dec reels with "guess" hooks and timely topics jumped: Paramanandayya 149 · Yash/Google search 136 · Venkatesh birthday 128.
+- Trial vs regular can't be told apart from Windsor.
+
+Keep: real-name/transformation hooks; "Guess before you watch 👇" openers; timely topics (birthdays, trending searches, viral folk-comedy); global stars only with a surprising name or number hook; captions without YouTube lines.
+Rethink: daily long videos (1–4 views); Telugu Instagram story reels without a guess hook; classic actresses and vague "life journey" global stars on the English pages.
+
+## Review 13 Dec 2026 (~22:45 IST)
+
+Data: Telugu YouTube from one vidIQ read (5 credits, fresh). English YouTube from Windsor only (still stale: the Keanu, Savitri, Sridevi, Chaplin, Akshay, NTR, Venkatesh, Yash shorts and the Ravi Teja/Savitri/Sridevi/NTR longs are missing, so they could not be judged). Instagram from Windsor (fresh). vidIQ used: 2 calls (1 read, 1 edit).
+
+### What changed
+- Telugu short Sridevi (zBQHLFVpSXE, 53 s, live 51 h): 479 views vs Telugu shorts median ~1,175 (bar ~588). Retitled "4 ఏళ్ల వయసులో మొదలైన శ్రీదేవి ప్రయాణం! | Sridevi #Shorts" → "శ్రీదేవి అసలు పేరు మీకు తెలుసా? | Sridevi Real Name & Untold Story #Shorts" (the short does say her real name, Shree Amma Yanger Ayyapan, in its 3rd line). New first description line with the real-name question and a link to the Telugu Sridevi long (_R08U4lbCKs). Tags lead with "శ్రీదేవి అసలు పేరు", "Sridevi real name", "Shree Amma Yanger Ayyapan". Week JSON left alone (already uploaded). Do not edit again before 20 Dec.
+- English short Bong Joon-ho (37rCe0H08us, live 3.5 days): 14 views vs English shorts median 42 (bar 21). Retitled "Bong Joon-ho: From Campus Cartoons to Oscar History | Untold Story #Shorts" → "Bong Joon-ho's First Film Barely Sold… Then 4 Oscars in One Night! | Untold Story #Shorts" (shocking-number hook, per the 11 Dec rule). First description line now leads with the 4-Oscars-in-one-night fact; tags lead with "Bong Joon-ho untold story", "Parasite 4 Oscars", "Parasite Best Picture". Week JSON left alone. Do not edit again before 20 Dec.
+- Not edited: Nani TE short (112) and Tom Cruise EN short (22) are locked until 18 Dec; Chiranjeevi EN long locked until 16 Dec; Telugu intro (372) left alone as before (trailer).
+- Longs: no long met the underperformer rule (Telugu eligible longs 2–6, median 2, bar 1; English longs in Windsor 1–38, median 2). Sridevi longs (live 37 h) and NTR longs become eligible on the next run. No thumbnail swaps (no *-thumb-b for an eligible underperforming long). Next run (15 Dec): the Venkatesh 14 Dec long is the first with a thumb-b; swap it in if it's under half the long median after 48 h.
+
+### Snapshot
+Telugu YouTube shorts: Silk 1,377 · NTR 1,280 (27 h) · Chiranjeevi 1,216 · Rajinikanth 1,204 · Savitri 1,203 · Ravi Teja 1,150 · Venkatesh "guess" 995 (3 h, fastest start yet) · Yash/Google search "guess" 838 (10 h) · Sridevi 479 · intro 372 · Nani 112 · Paramanandayya 5 (4 h). Longs: Savitri 6 · Chiranjeevi 4 · Rajinikanth/Nani/Ravi Teja 2 · NTR 1 (13 h) · Sridevi 0 (37 h).
+English YouTube (Windsor, stale): Bruce Lee 116 · Ravi Teja 48 · Nani 45 · Chiranjeevi short 43 · Rajinikanth 41 · Jackie Chan 39 · Silk long 38 · Tom Cruise 22 · Bong Joon-ho 14 · longs 1–2.
+Instagram @gossip_gaadi: Paramanandayya 149 · Yash/Google 136 · Venkatesh 128 (3 h) · Chiranjeevi 115 · Silk 32 · NTR 25 · Rajinikanth 18 · Nani/Ravi Teja 16 · Sridevi 12 · Savitri 11.
+Instagram @gossip_gaadi_english: Chiranjeevi 556 · Paramanandayya 158 · Venkatesh 115 · Ravi Teja 111 · Nani 90 · Keanu 88 · Dhruv Rathee 67 · Akshay 60 · NTR 52 · Silk 46 · Bruce Lee 32 · Rajinikanth 28 · Jackie Chan/Sridevi 25 · Savitri 18 · Bong Joon-ho 17 · Tom Cruise 8 · Chaplin 7 · Yash 0 (just posted).
+
+### Patterns
+- Trend vs 11 Dec: Telugu YouTube up (new shorts start much faster: Venkatesh 995 in 3 h vs Ravi Teja 438 in 3 h); Telugu Instagram up sharply (13 Dec reels 128–149 vs 11–25 for the week's story reels); English Instagram up (typical new reel 50–160); English YouTube flat (stale data, 14–48 for most shorts).
+- Title style: "guess" questions and timely hooks (birthday, Google Year in Search) are the fastest starters on both Telugu YouTube and Instagram. Journey/feeling titles without a name, number or question (Sridevi "ప్రయాణం", Nani "హీరో అవ్వాలని రాలేదు") are the only Telugu story shorts stuck under 500.
+- Length: Sridevi (53 s) is the slowest story short; NTR (49 s) and Savitri (50 s) did fine, so the title hook matters more than length. Keep 35–45 s as the target.
+- Folk comedy (Paramanandayya, 67 s) is a top reel on both Instagram pages but got 5 views in 4 h on Telugu YouTube; check it again on the next run before making more for YouTube.
+- Global stars on English Instagram: Chaplin (7) and Bong Joon-ho (17) with life-journey hooks stay at the bottom; Akshay (60, "chef and waiter in Bangkok") and Keanu (88, name twist) work. Pan-India (Venkatesh, NTR) keeps beating global.
+- Posting: 7:30 PM IST Telugu shorts and 12:30 PM IST timely reels both work. Long videos still get 0–6 views.
+- Trial vs regular reels still can't be told apart from Windsor.
+
+## Review 15 Dec 2026 (~22:45 IST)
+
+Data: Telugu YouTube from one vidIQ read (5 credits, fresh). English YouTube from Windsor only: Windsor is now current for videos up to 12 Dec, but videos from 13 Dec on show almost no views there (Telugu Venkatesh short: Windsor 1 vs vidIQ 1,451), and the Keanu/Savitri/Sridevi/Chaplin/Akshay/NTR/Yash/Pawan/Vijay/Brahmanandam/Amitabh English shorts and the Savitri/Sridevi/NTR English longs are missing entirely. The current description came free from Windsor (field video_description). Instagram from Windsor (fresh). vidIQ used: 2 calls (1 read, 1 edit).
+
+### What changed
+- Telugu short Paramanandayya (GnBkyAaF8ak, 67 s folk comedy, live 52 h): 3 views vs Telugu shorts median 1,204 (bar 602). Retitled "ఆరుగురు వెళ్లారు, ఐదుగురే వచ్చారా? 😂 పరమానందయ్య శిష్యుల కథ #shorts" → "ఆరుగురు వెళ్లారు, ఐదుగురే వచ్చారు! ఆరో వాడు ఎక్కడ? 😂 | Paramanandayya Sishyulu Real Story #Shorts". The first description line is now a guess prompt ("ఆరో శిష్యుడు ఎక్కడ పోయాడో గెస్ చేయగలరా? 🤔 చూసే ముందు మీ గెస్ కామెంట్ చేయండి 👇"); the rest is kept, including the AI note. Tags cleaned (25 with duplicates and generic "viral/trending" → 14, led by "పరమానందయ్య శిష్యుల కథ", "Paramanandayya Sishyulu"). Not in any week JSON. Do not edit again before 22 Dec. Note: 3 views is so low that it looks like YouTube isn't showing it at all, not a weak title. A private copy (sJxzn3cN1S4) of the same video is still on the channel; a duplicate upload may be why. Left alone (no privacy changes allowed).
+- Not edited: Sridevi TE short (478, locked until 20 Dec), Nani TE short (112, locked until 18 Dec), Telugu intro (372, trailer). English: shorts median 44 (bar 22); Tom Cruise 21 and Bong Joon-ho 20 are locked (18 / 20 Dec). The English Venkatesh short shows 7 in Windsor, but 13 Dec data is not reliable there (see above), so it wasn't judged. English longs: median 2, bar 1, none under. Chiranjeevi EN long is still locked until 16 Dec.
+- Longs / thumbnails: Telugu longs median 2 (bar 1); NTR 1 and Sridevi 1 are at the bar, not under it. The Telugu Venkatesh long (L8fsvtR6FSU, 0 views) has been live only 39 h, so the thumb-b swap (posts/2026-12-14/te/venkatesh-thumb-b.jpg) is NOT done yet. Next run (17 Dec): if it is still under half the long median, swap in that file via vidiq_update_video_thumbnail. Thumbnail idea for all the near-zero longs (no b-files exist): one big open-licensed photo filling the frame (a single-screen cinema, film reel or old studio gate) with 2–3 huge words ("REAL NAME?" / "ముఖ్యమంత్రి?" for NTR, "300 FILMS" for Sridevi). But at 0–6 views the problem is discovery, not the thumbnail.
+
+### Snapshot
+Telugu YouTube shorts (vidIQ): Venkatesh "guess" 1,451 · Ram Charan/Rana classmates "guess" 1,410 (10 h) · Silk 1,381 · Pawan "guess" 1,349 (27 h) · Rana birthday "guess" 1,300 (34 h) · NTR 1,286 · Chiranjeevi 1,216 · Rajinikanth/Savitri 1,204 · Google search "guess" 1,172 · Ravi Teja 1,150 · Brahmanandam "guess" 906 (3 h) · Sridevi 478 · intro 372 · Nani 112 · Paramanandayya 3. Longs: Savitri 6 · Chiranjeevi 5 · Ravi Teja 3 · Rajinikanth/Nani 2 · NTR/Sridevi 1 · Venkatesh 0.
+English YouTube (Windsor, current only to 12 Dec): Bruce Lee 116 · Dhruv Rathee 56 · Ravi Teja 55 · Nani 46 · Chiranjeevi short/Rajinikanth 44 · Jackie Chan 40 · Silk long 39 · Tom Cruise 21 · Bong Joon-ho 20 · longs 1–3.
+Instagram @gossip_gaadi: Brahmanandam 1,265 (~2 h!) · Paramanandayya 151 · Rana 149 · Google/Yash 140 · Pawan 137 · Ram Charan classmates 135 · Venkatesh 134 · Chiranjeevi 115 · Silk 32 · NTR 26 · older story reels 12–18.
+Instagram @gossip_gaadi_english: Chiranjeevi 556 · Paramanandayya 168 · Vijay Sethupathi 118 · Venkatesh 116 · Yash 114 · Brahmanandam 112 · Ravi Teja 111 · Pawan 107 · Amitabh 102 (2 h) · Nani 90 · Keanu 88 · Akshay 71 · Dhruv Rathee 67 · NTR 52 · the rest under 50.
+
+### Patterns
+- Trend vs 13 Dec: Telugu YouTube up a little (every "guess" short lands at 1,170–1,450, at or above the old story-short ceiling of ~1,200–1,380). Telugu Instagram way up (since 13 Dec every guess reel gets 134–151, and Brahmanandam broke out at 1,265 in about 2 hours, 10x any earlier Telugu reel). English Instagram up and steady (every guess reel 100–120, vs 8–90 for the old story reels). English YouTube can't be judged (Windsor lag).
+- Topic: Brahmanandam (comedy legend + "what job before acting?" guess) is the biggest Telugu Instagram reel so far. Birthdays (Venkatesh, Rana) and "who studied with whom" (Ram Charan / Rana / Satya Nadella) also start fast.
+- Format: "guess" titles/captions now beat story titles on all four pages. On Telugu YouTube the 12:30 PM IST slot works as well as 7:30 PM (Ram Charan 1,410 in 10 h, Rana 1,300).
+- Folk comedy (Paramanandayya): top-3 reel on both Instagram pages (151 / 168) but 3 views on Telugu YouTube after 2 days. Keep folk comedy on Instagram only until YouTube shows it.
+- Length: 31–40 s guess shorts all did well; Paramanandayya (67 s) failed on YouTube; Sridevi (53 s) still slowest story short.
+- Long videos: 0–6 views each after up to 9 days on both channels. Still no discovery.
+- Trial vs regular: every reel since 13 Dec was posted as a Trial Reel, so there is nothing to compare. The Telugu Brahmanandam reel went live at 20:54 IST instead of the planned 19:30 and still broke out, so the exact posting minute isn't critical.
+
+## Review 17 Dec 2026 (~22:45 IST)
+
+Data: Telugu YouTube from one vidIQ read (5 credits, fresh). English YouTube from Windsor: now has the 13–14 Dec shorts (Venkatesh, Yash, Vijay Sethupathi) but still misses Keanu, Savitri, Sridevi, Chaplin, Akshay, NTR, Pawan, Brahmanandam, Amitabh, Prabhas, Mammootty, Mahesh, Nawazuddin shorts and the Savitri/Sridevi/NTR/Prabhas longs, so those weren't judged. Windsor's Telugu numbers for 15 Dec on are wrong (Brahmanandam 1 vs vidIQ 1,305). Instagram from Windsor (fresh). vidIQ used: 3 calls (1 read, 1 edit, 1 thumbnail).
+
+### What changed
+- Telugu long Venkatesh (L8fsvtR6FSU, live 3.6 days): 0 views vs Telugu long median 2 (bar 1). Retitled "వెంకటేష్ మొదటి సినిమాకి అసలు హీరో ఎవరు? MBA నుంచి విక్టరీ వరకు | Venkatesh Untold Story" → "MBA చేసిన వెంకటేష్ ఏం అమ్మాలనుకున్నారు? మొదటి సినిమా ట్విస్ట్ | Venkatesh Untold Story" (same hook as the 1,564-view Venkatesh short). First description line is now the guess prompt (the old one gave the answer away), plus a link to the short (d_Y9S0P6Kuw). Tags lead with "వెంకటేష్ అసలు కథ", "Venkatesh untold story", "Venkatesh MBA business". Thumbnail swapped to venkatesh-thumb-b.jpg (from commit 5bd6e08; the file is no longer on main). Week JSON left alone (already uploaded). Do not edit again before 24 Dec.
+- English long Ravi Teja (muiozSWBol4, live 6.5 days): 1 view vs English long median 4 (bar 2). Retitled "Ravi Teja Real Life Story | 10 Years of Struggle Before Success" → "Do You Know Ravi Teja's Real Name? | Mass Maharaja's Untold Story" (the video says it: Bhupatiraju Ravi Shankar Raju). New first description line with the real-name question; tags lead with "Ravi Teja real name", "Bhupatiraju Ravi Shankar Raju". Week JSON left alone. Do not edit again before 24 Dec.
+  Thumbnail idea (no b-file exists): open-licensed photo of a packed single-screen cinema / film reel filling the frame, huge yellow-on-black "REAL NAME?" + "10 YEARS", small logo, no red panel. Sathwik to upload in Studio: https://studio.youtube.com/video/muiozSWBol4/edit
+- English short Paramanandayya (TEKNB2lUfM8, live 4 days): 2 views vs English shorts median 50 (bar 25). Retitled "Six went in, only five came out? 😂 Paramanandayya's disciples #shorts" → "Six Went In, Only Five Came Out! Where's the Sixth? 😂 Paramanandayya Real Story #Shorts"; first description line is a guess prompt; 22 spammy tags ("viral/trending shorts") cut to 11 topic tags. Not in any week JSON. Do not edit again before 24 Dec. Same caveat as the Telugu copy: 2–3 views means YouTube isn't showing it at all (a private duplicate dCGtzFX0bec also exists), so don't expect much.
+- Not edited: Telugu Paramanandayya (3, locked to 22 Dec; the 15 Dec retitle did nothing: 3 → 3), Nani TE short (112, locked to 18 Dec), Sridevi TE short (478, locked to 20 Dec), Telugu intro (372, trailer). Tom Cruise EN (14, locked to 18 Dec), Bong Joon-ho EN (20, locked to 20 Dec). Telugu petrol-tax short (388) is only 13 h old. Telugu NTR long (1) and English Rajinikanth long (2) sit exactly at the bar, not under.
+- Prabhas longs (17 Dec) have b-thumbnails (posts/2026-12-17/{te,en}/prabhas-thumb-b.jpg); they're 15 h old, so check on 19 Dec. The Telugu Prabhas long doesn't need it so far (170 views).
+
+### Snapshot
+Telugu YouTube shorts (vidIQ): Ram Charan classmates 1,598 · Venkatesh 1,564 · Silk 1,381 · Pawan 1,363 · Nagarjuna 1,330 (34 h) · Brahmanandam 1,305 · Rana 1,301 · NTR 1,286 · Chiranjeevi 1,216 · Savitri 1,206 · Rajinikanth 1,204 · Google/Yash 1,173 · Ravi Teja 1,150 · Prabhas 1,126 (27 h) · Adivi Sesh 1,098 (10 h) · Mahesh 831 (3 h) · Sridevi 478 · petrol tax 388 (13 h) · intro 372 · Nani 112 · Paramanandayya 3. Longs: Prabhas 170 (15 h!) · Savitri 6 · Chiranjeevi 5 · Ravi Teja 3 · Sridevi/Nani/Rajinikanth 2 · NTR 1 · Venkatesh 0.
+English YouTube (Windsor, partial): Venkatesh 1,006 · Yash 671 · Vijay Sethupathi 479 · Bruce Lee 117 · Dhruv Rathee 58 · Ravi Teja 57 · Rajinikanth 50 · Nani 47 · Chiranjeevi 46 · Jackie Chan 40 · Bong 20 · Tom Cruise 14 · Paramanandayya 2. Longs: Silk 40 · Chiranjeevi 5 · Nani 4 · Rajinikanth 2 · Ravi Teja 1.
+Instagram @gossip_gaadi: Brahmanandam 1,343 · Rana 152 · Paramanandayya 151 · Prabhas 143 · Google/Yash 141 · Pawan 139 · Mahesh 139 · Ram Charan 138 · Venkatesh 137 · Adivi Sesh 134 · Nagarjuna 133 · petrol tax 132 · Chiranjeevi 115 · older story reels 12–32.
+Instagram @gossip_gaadi_english: Prabhas 1,182 (39 likes) · Chiranjeevi 556 · Paramanandayya 168 · Amitabh 154 · Nawazuddin 124 (2 h) · Vijay Sethupathi 118 · Venkatesh 116 · Mahesh 115 · Yash 114 · Brahmanandam 112 · Mammootty 111 · Ravi Teja 111 · Pawan 107 · the rest under 100.
+
+### Patterns
+- Trend vs 15 Dec: Telugu YouTube flat-to-up (guess shorts keep landing 1,100–1,600; Ram Charan and Venkatesh still climbing). Telugu Instagram steady (every guess reel 132–152, Brahmanandam still the outlier). English Instagram up (Prabhas breakout 1,182; floor of new reels now ~110). English YouTube clearly up: the first guess shorts Windsor shows reach 479–1,006 vs 14–117 for the old story shorts.
+- First long video with traction: Telugu Prabhas long, 170 views in 15 h (every earlier long 0–6 after days). It went up the morning after the 1,126-view Prabhas short, and its title opens with the same real-name question ("ప్రభాస్ అసలు పేరు ఏంటి?"). Watch whether this holds; if it does, long titles should copy the matching short's question.
+- Topic: Prabhas (real-name word-count guess) broke out on English Instagram, 10x the usual. Biggest pan-India superstars + a countable guess (number of words, years, films) are the strongest combo; Brahmanandam (comedy legend) remains the Telugu Instagram record.
+- Non-cinema explainer (petrol tax, 40 s): normal on Telugu Instagram (132) but slow on Telugu YouTube (388 in 13 h vs 1,000+ for cinema shorts at that age). Keep the channel cinema-first.
+- Retitling dead uploads doesn't revive them: Telugu Paramanandayya 3 → 3 after its 15 Dec retitle. When a short sits under 10 views after 48 h, it's a distribution problem (likely the duplicate upload), not the title.
+- Posting: 12:30 PM and 7:30 PM IST Telugu shorts both reach ~1,100+ within 1–2 days. Instagram: every reel since 13 Dec was a Trial Reel, so trial vs regular still can't be compared.
