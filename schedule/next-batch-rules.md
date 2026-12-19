@@ -69,3 +69,9 @@ Sathwik approved these changes on 6 Dec 2026. Use them when making the next week
 - Prioritise the biggest pan-India stars with a countable guess (how many words / years / films): Prabhas hit 1,182 on English Instagram, 10x the page's usual.
 - Keep Gossip Gaadi cinema-first: the petrol-tax explainer was fine on Instagram but slow on Telugu YouTube (388 in 13 h vs 1,000+ for cinema shorts).
 - Never upload the same short twice (public + private copy): both Paramanandayya uploads are stuck at 2–3 views and retitling didn't help.
+
+## From the 19 Dec review
+- Top hook family now: "who directed <biggest star>'s first film? / first film at age N" guesses. Jr NTR's version broke out on both Instagram pages (1,555 TE, 1,473 EN) the same day. Use it for the remaining top-tier names not yet covered (Ram Charan first film, Chiranjeevi first film director, NTR Sr, Mahesh's first lead director, Pawan's first director) before smaller stars.
+- No "vs / who's bigger / poll" shorts: Ravi Teja vs Chiranjeevi was the slowest new cinema short on YouTube (474 in 10 h) and the lowest reel on Telugu Instagram. Every guess needs one factual answer revealed in the video.
+- Long videos: the short → next-morning long pairing (same question in both titles) now works twice on Telugu (Prabhas 208, Allu Arjun 88 in 13 h). Pair a ~3 min long with each top-tier star short; still skip longs for mid-tier stars and non-cinema topics.
+- Non-cinema shorts (illusions, ticket/petrol explainers): at most one a day on Telugu YouTube, never in the 19:30 IST slot; they get views but few likes and don't build the cinema audience.
