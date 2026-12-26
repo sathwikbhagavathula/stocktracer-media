@@ -1,0 +1,830 @@
+{
+  "Jackie Chan": {
+    "angle": "Before he was Jackie Chan, 'Chan the Hong Kong-born' spent a decade in a brutal Peking Opera school, then took hits as a stuntman in Bruce Lee films before inventing his own kung fu comedy.",
+    "hook": "His real name literally means 'born in Hong Kong', and before he was a star, he was a Bruce Lee stuntman.",
+    "facts": [
+      {
+        "fact": "Jackie Chan was born Chan Kong-sang on 7 April 1954 in Hong Kong.",
+        "year": 1954,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Jackie_Chan",
+          "https://www.biography.com/actors/jackie-chan",
+          "https://www.britannica.com/print/article/105246"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "'Kong-sang' (港生) means roughly 'born in Hong Kong'; Wikipedia renders the full name as 'Chan the [Hong] Kong-born'.",
+        "year": null,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Jackie_Chan",
+          "https://uhlibraries.pressbooks.pub/chin3343sp23/chapter/jackiechan/"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "As a young child (around 1960, age about 6-7) he was enrolled at the China Drama Academy, a Peking Opera boarding school run by the strict master Yu Jim-yuen, and trained there for about ten years in acrobatics, martial arts, singing and acting.",
+        "year": 1960,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Jackie_Chan",
+          "https://www.britannica.com/print/article/105246",
+          "https://www.biography.com/actors/jackie-chan",
+          "https://variety.com/2021/film/asia/sammo-hung-hong-kong-seven-little-fortunes-1235021516"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "He became one of the 'Seven Little Fortunes', the school's child performing troupe, alongside future stars Sammo Hung and Yuen Biao.",
+        "year": null,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Jackie_Chan",
+          "https://variety.com/2021/film/asia/sammo-hung-hong-kong-seven-little-fortunes-1235021516",
+          "https://www.filmarchive.gov.hk/en/web/hkfa/pe-event-2009-1.html"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "He appeared as a child actor at age eight in 'Big and Little Wong Tin Bar' (1962).",
+        "year": 1962,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Jackie_Chan"
+        ],
+        "confidence": "single-source"
+      },
+      {
+        "fact": "He worked as a stuntman and extra in Bruce Lee's 'Fist of Fury' (1972).",
+        "year": 1972,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Jackie_Chan",
+          "https://www.biography.com/actors/jackie-chan",
+          "https://www.scmp.com/culture/film-tv/article/2154384/jackie-chan-working-bruce-lee-everyone-thought-he-was-god"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "In 'Enter the Dragon' (1973) he was a stuntman and played a minor henchman killed by Lee's character.",
+        "year": 1973,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Jackie_Chan",
+          "https://www.scmp.com/culture/film-tv/article/2154384/jackie-chan-working-bruce-lee-everyone-thought-he-was-god"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "Chan on Lee: 'Everyone thought he was a god.' He recalled that when he got hurt, Lee rushed up and asked 'Are you okay?'",
+        "year": null,
+        "sources": [
+          "https://www.scmp.com/culture/film-tv/article/2154384/jackie-chan-working-bruce-lee-everyone-thought-he-was-god"
+        ],
+        "confidence": "single-source"
+      },
+      {
+        "fact": "His first big hits were 'Snake in the Eagle's Shadow' and 'Drunken Master' (both 1978), comedic kung fu that broke from imitating Bruce Lee.",
+        "year": 1978,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Jackie_Chan",
+          "https://www.britannica.com/print/article/105246",
+          "https://www.biography.com/actors/jackie-chan"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "Doing his own stunts nearly killed him: a fall from a tree while filming 'Armour of God' (1986) fractured his skull.",
+        "year": 1986,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Jackie_Chan",
+          "https://www.britannica.com/print/article/105246"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "He received an honorary Academy Award in 2016.",
+        "year": 2016,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Jackie_Chan",
+          "https://www.britannica.com/print/article/105246",
+          "https://www.biography.com/actors/jackie-chan"
+        ],
+        "confidence": "two-source"
+      }
+    ],
+    "conflicts": [
+      "Training-school name: Wikipedia/Variety say 'China Drama Academy'; Biography.com calls it the 'Chinese Opera Research Institute'; the Hong Kong Film Archive says 'Hong Kong-China Opera Institute' founded by Yu Zhanyuan (= Yu Jim-yuen). Safest on screen: 'a Peking Opera school'.",
+      "Age at enrolment: Wikipedia says around 1960 (age ~6); Britannica and Biography.com say age 7 (Britannica: 7 to 17). Say 'as a small child' or 'at about seven'.",
+      "Name meaning: the UH Pressbooks course page also claims 'Chan' means 'snow' - this is wrong/unsupported (Chan is a surname); use only the 'Kong-sang = born in Hong Kong' part."
+    ]
+  },
+  "Tom Cruise": {
+    "angle": "Thomas Cruise Mapother IV was a dyslexic kid who moved school after school and once planned to be a priest - then a school musical sent him to Hollywood, where he became the star who does his own stunts.",
+    "hook": "The biggest action star on Earth once called himself a 'functional illiterate'.",
+    "facts": [
+      {
+        "fact": "Tom Cruise was born Thomas Cruise Mapother IV on 3 July 1962 in Syracuse, New York.",
+        "year": 1962,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Tom_Cruise",
+          "https://www.britannica.com/summary/Tom-Cruise",
+          "https://www.biography.com/actors/tom-cruise"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "He grew up with dyslexia (Biography.com says his mother and three sisters had it too), which made school hard.",
+        "year": null,
+        "sources": [
+          "https://www.biography.com/actors/tom-cruise",
+          "https://dyslexiahelp.umich.edu/success-story/tom-cruise/",
+          "https://en.wikipedia.org/wiki/Tom_Cruise"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "He was diagnosed with dyslexia at age seven and has described his younger self as a 'functional illiterate' who could barely read even in his earliest roles.",
+        "year": null,
+        "sources": [
+          "https://dyslexiahelp.umich.edu/success-story/tom-cruise/"
+        ],
+        "confidence": "single-source"
+      },
+      {
+        "fact": "His family moved often; he attended about fifteen schools in fourteen years.",
+        "year": null,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Tom_Cruise"
+        ],
+        "confidence": "single-source"
+      },
+      {
+        "fact": "At about 14 he enrolled at a Franciscan seminary (St. Francis Seminary, Cincinnati) intending to become a priest, and left after about a year.",
+        "year": 1976,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Tom_Cruise",
+          "https://www.biography.com/actors/tom-cruise"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "A knee injury ended his high-school wrestling; at 16 a teacher pushed him into the school musical 'Guys and Dolls', where he won the lead role of Nathan Detroit.",
+        "year": 1978,
+        "sources": [
+          "https://www.biography.com/actors/tom-cruise"
+        ],
+        "confidence": "single-source"
+      },
+      {
+        "fact": "His first film role was a small part in 'Endless Love' (1981).",
+        "year": 1981,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Tom_Cruise",
+          "https://www.biography.com/actors/tom-cruise"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "In 'Taps' (1981) he was first cast as a background actor, but his part grew into a major supporting role.",
+        "year": 1981,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Tom_Cruise",
+          "https://www.biography.com/actors/tom-cruise"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "'Risky Business' (1983) was his breakthrough leading role.",
+        "year": 1983,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Tom_Cruise",
+          "https://www.britannica.com/summary/Tom-Cruise",
+          "https://www.biography.com/actors/tom-cruise"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "For 'Mission: Impossible - Ghost Protocol' (2011) he did the climb outside the Burj Khalifa in Dubai, the world's tallest building, himself, on a harness.",
+        "year": 2011,
+        "sources": [
+          "https://screenrant.com/mission-impossible-ghost-protocol-tom-cruise-burj-khalifa-stunt/",
+          "https://nzherald.co.nz/entertainment/cruises-mission-climb-worlds-tallest-building/E7CDK43IIVR73C23DXN26Q7Q6U"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "In August 2017, filming 'Mission: Impossible - Fallout' in London, he broke his ankle on a rooftop jump, kept running past the camera to save the take, and the shot is in the finished film. Production paused for about two months.",
+        "year": 2017,
+        "sources": [
+          "https://www.slashfilm.com/1180341/tom-cruise-pushed-through-the-pain-of-a-broken-ankle-to-finish-a-mission-impossible-fallout-scene",
+          "https://www.cinemablend.com/movies/the-story-behind-tom-cruises-injury-filming-mission-impossible-fallout-and-the-scene-where-the-stunt-happens-in-the-movie"
+        ],
+        "confidence": "two-source"
+      }
+    ],
+    "conflicts": [
+      "First film: Wikipedia calls 'Endless Love' (1981) his first role (a bit part); Biography.com lists 'Taps' first and calls 'Endless Love' his 'first major film appearance'. Both were 1981; 'Endless Love' was released first. Script safely as 'his first film role was a tiny part in Endless Love (1981)'.",
+      "Seminary exit: priests say he left when his family moved; a former classmate claimed they were asked to leave for drinking (Wikipedia). Skip the reason - it's gossip-adjacent.",
+      "Dyslexia: Cruise has publicly credited Scientology's 'Study Technology' for overcoming it (Wikipedia, Biography.com). This is his own unverified claim and religion-related - recommend leaving it out.",
+      "Schools count ('15 schools in 14 years') appears in Wikipedia only; Biography.com says only that the family moved often - treat number as single-source."
+    ]
+  },
+  "Bruce Lee": {
+    "angle": "Before he was a kung fu legend, Bruce Lee was an American-born baby on screen at three months old and a Hong Kong child star with about 20 films by 18.",
+    "hook": "Bruce Lee's first movie role? He was three months old - and playing a baby girl.",
+    "facts": [
+      {
+        "fact": "Bruce Lee was born Lee Jun-fan on 27 November 1940 in San Francisco (Chinatown).",
+        "year": 1940,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Bruce_Lee",
+          "https://www.biography.com/actors/bruce-lee",
+          "https://www.britannica.com/biography/Bruce-Lee"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "He was born in the US because his father, Cantonese opera singer Lee Hoi-chuen, was on an opera tour in San Francisco - which made Bruce a US citizen by birth.",
+        "year": 1940,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Bruce_Lee",
+          "https://www.biography.com/actors/bruce-lee"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "His Chinese name was said to mean 'return again', because his mother expected him to return to the US when he grew up.",
+        "year": null,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Bruce_Lee"
+        ],
+        "confidence": "single-source"
+      },
+      {
+        "fact": "His screen debut was 'Golden Gate Girl' (1941), filmed in San Francisco, at about three months old, as a stand-in baby - Wikipedia says he played the infant daughter of a character.",
+        "year": 1941,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Golden_Gate_Girl",
+          "https://www.biography.com/actors/bruce-lee",
+          "https://scmp.com/magazines/style/celebrity/article/3167557/bruce-lees-forgotten-child-star-start-enter-dragon-and"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "Back in Hong Kong he became a child actor, appearing in around 20 films by age 18, often cast as a street urchin or delinquent.",
+        "year": null,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Bruce_Lee",
+          "https://www.biography.com/actors/bruce-lee",
+          "https://www.britannica.com/biography/Bruce-Lee"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "At age nine he got his first leading role in 'The Kid' (1950), co-starring with his father.",
+        "year": 1950,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Bruce_Lee",
+          "https://scmp.com/magazines/style/celebrity/article/3167557/bruce-lees-forgotten-child-star-start-enter-dragon-and"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "His stage name was Lee Siu-lung, meaning 'Little Dragon', chosen because he was born in the year and hour of the Dragon.",
+        "year": null,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Bruce_Lee",
+          "https://scmp.com/magazines/style/celebrity/article/3167557/bruce-lees-forgotten-child-star-start-enter-dragon-and"
+        ],
+        "confidence": "single-source"
+      },
+      {
+        "fact": "He began studying Wing Chun kung fu under Ip Man (Yip Man) in Hong Kong as a teenager, from 1953.",
+        "year": 1953,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Bruce_Lee",
+          "https://www.biography.com/actors/bruce-lee"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "In 1959, at 18, his parents sent him to the US; he settled in Seattle, finished school and studied at the University of Washington.",
+        "year": 1959,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Bruce_Lee",
+          "https://www.britannica.com/biography/Bruce-Lee"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "He missed the release of his last child-star film, 'The Orphan' (1960), because he had already left for America.",
+        "year": 1960,
+        "sources": [
+          "https://scmp.com/magazines/style/celebrity/article/3167557/bruce-lees-forgotten-child-star-start-enter-dragon-and"
+        ],
+        "confidence": "single-source"
+      },
+      {
+        "fact": "American TV fame came as Kato in 'The Green Hornet' (1966-67).",
+        "year": 1966,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Bruce_Lee",
+          "https://www.britannica.com/biography/Bruce-Lee",
+          "https://www.biography.com/actors/bruce-lee"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "He died on 20 July 1973 in Hong Kong, aged 32, weeks before 'Enter the Dragon' was released.",
+        "year": 1973,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Bruce_Lee",
+          "https://www.britannica.com/biography/Bruce-Lee",
+          "https://www.biography.com/actors/bruce-lee"
+        ],
+        "confidence": "two-source"
+      }
+    ],
+    "conflicts": [
+      "Number of childhood films: Wikipedia says 20 films by age 18; Biography.com 'roughly 20'; Britannica's filmography lists 19 films from 1946-1960. Say 'about 20'.",
+      "Golden Gate Girl role: Wikipedia says he played an infant girl; Biography.com says he was a 'stand-in for an American baby'. Both agree ~3 months old. Safer wording: 'carried on screen as a baby at three months old'.",
+      "Gap between death and Enter the Dragon: Britannica says six days before the Hong Kong release; Biography.com says about a month before its (US) premiere. Use 'weeks before' or 'before the film came out'.",
+      "Stage name 'Little Dragon' is two-source for the name; the 'year and hour of the Dragon' reason is Wikipedia only.",
+      "Cause of death has differing official descriptions (cerebral edema / reaction to medication) - avoid in a 'no rumours' video."
+    ]
+  },
+  "Bong Joon-ho": {
+    "angle": "A sociology student who drew cartoons for his campus paper made a first film almost nobody noticed - 19 years later Parasite became the first non-English-language film ever to win Best Picture, with four Oscars in one night.",
+    "hook": "His first film barely made a sound. Nineteen years later he rewrote 92 years of Oscar history.",
+    "facts": [
+      {
+        "fact": "Bong Joon-ho was born on 14 September 1969 in Daegu, South Korea.",
+        "year": 1969,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Bong_Joon_Ho",
+          "https://www.britannica.com/print/article/2159014"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "He studied sociology at Yonsei University (enrolled 1988), drew cartoons for the campus newspaper and co-founded a film club there.",
+        "year": 1988,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Bong_Joon_Ho",
+          "https://www.britannica.com/print/article/2159014",
+          "https://lithub.com/tracing-bong-joon-hos-rise-to-fame-from-secret-government-blacklist-to-making-oscars-history"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "He then trained at the Korean Academy of Film Arts, making short films, and for several years worked mostly as a writer on other directors' films.",
+        "year": null,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Bong_Joon_Ho",
+          "https://www.britannica.com/print/article/2159014"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "His first feature, 'Barking Dogs Never Bite' (2000), got good reviews but little commercial interest; it only broke even more than two years later, helped by overseas sales.",
+        "year": 2000,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Bong_Joon_Ho",
+          "https://www.britannica.com/print/article/2159014"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "'Memories of Murder' (2003) was his breakthrough hit, selling over five million tickets.",
+        "year": 2003,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Bong_Joon_Ho",
+          "https://www.britannica.com/print/article/2159014",
+          "https://lithub.com/tracing-bong-joon-hos-rise-to-fame-from-secret-government-blacklist-to-making-oscars-history"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "'The Host' (2006) set South Korean box-office records, with about 13 million tickets sold.",
+        "year": 2006,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Bong_Joon_Ho",
+          "https://www.britannica.com/print/article/2159014"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "He was among artists placed on a secret South Korean government blacklist meant to deny them state funding (created under President Lee Myung-bak, expanded under Park Geun-hye).",
+        "year": null,
+        "sources": [
+          "https://lithub.com/tracing-bong-joon-hos-rise-to-fame-from-secret-government-blacklist-to-making-oscars-history"
+        ],
+        "confidence": "single-source"
+      },
+      {
+        "fact": "'Parasite' (2019) won the Palme d'Or at Cannes, the first for a South Korean film.",
+        "year": 2019,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Bong_Joon_Ho",
+          "https://www.britannica.com/print/article/2159014",
+          "https://variety.com/2020/film/awards/south-koreas-parasite-crashes-the-subtitles-barrier-1203488979"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "At the Golden Globes he said: 'Once you overcome the one-inch-tall barrier of subtitles, you will be introduced to so many more amazing films.'",
+        "year": 2020,
+        "sources": [
+          "https://variety.com/2020/film/awards/south-koreas-parasite-crashes-the-subtitles-barrier-1203488979",
+          "https://www.koreatimes.co.kr/www/art/2020/02/689_283218.html"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "At the 92nd Academy Awards on 9 February 2020, 'Parasite' won four Oscars: Best Picture, Best Director, Best Original Screenplay and Best International Feature Film.",
+        "year": 2020,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Bong_Joon_Ho",
+          "https://www.pbs.org/newshour/arts/parasite-becomes-first-non-english-language-film-to-win-best-picture-oscar",
+          "https://www.koreatimes.co.kr/www/art/2020/02/689_283218.html"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "It was the first non-English-language film to win Best Picture in the Oscars' 92-year history.",
+        "year": 2020,
+        "sources": [
+          "https://www.pbs.org/newshour/arts/parasite-becomes-first-non-english-language-film-to-win-best-picture-oscar",
+          "https://en.wikipedia.org/wiki/Bong_Joon_Ho",
+          "https://www.britannica.com/print/article/2159014"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "It was the first film since 'Marty' (1955) to win both Cannes' top prize and the Best Picture Oscar.",
+        "year": 2020,
+        "sources": [
+          "https://www.koreatimes.co.kr/www/art/2020/02/689_283218.html"
+        ],
+        "confidence": "single-source"
+      },
+      {
+        "fact": "In his Best Director speech he quoted Martin Scorsese: 'The most personal is the most creative.'",
+        "year": 2020,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Bong_Joon_Ho"
+        ],
+        "confidence": "single-source"
+      }
+    ],
+    "conflicts": [
+      "Suggested angle wording 'first Asian film to win Best Picture': not false, but sources consistently state the record as 'first non-English-language (foreign-language) film to win Best Picture'. Use that wording; if you say 'Asian', Korea Times supports only 'first Asian-made movie to win multiple Oscars'.",
+      "Yonsei graduation year: Wikipedia says 1995; Britannica says 1993. Avoid the year.",
+      "Screenplay category: Wikipedia/Britannica/Korea Times say Best Original Screenplay; PBS just says 'Best Screenplay'. Use 'Best Original Screenplay'. Britannica notes the screenplay Oscar was for co-writing (shared with a co-writer). Campus-newspaper cartoons are from Britannica only; the film club from Lit Hub only."
+    ]
+  },
+  "Keanu Reeves": {
+    "angle": "Born in Beirut, raised across three countries, a dyslexic hockey goalie who left high school without a diploma - and Hollywood's first move was to try to change his name to 'Chuck Spadina'.",
+    "hook": "Hollywood almost made Keanu Reeves change his name to 'Chuck Spadina'.",
+    "facts": [
+      {
+        "fact": "Keanu Charles Reeves was born on 2 September 1964 in Beirut, Lebanon.",
+        "year": 1964,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Keanu_Reeves",
+          "https://www.thecanadianencyclopedia.ca/article/keanu-reeves",
+          "https://www.biography.com/actors/keanu-reeves"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "His English mother and Hawaiian-born American father split up; his mother moved the family to Australia (Sydney), then New York City, then Toronto, where he grew up.",
+        "year": null,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Keanu_Reeves",
+          "https://www.thecanadianencyclopedia.ca/article/keanu-reeves",
+          "https://www.mentalfloss.com/entertainment/movies/keanu-reeves-facts"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "'Keanu' is a Hawaiian name often translated as 'cool breeze over the mountains'.",
+        "year": null,
+        "sources": [
+          "https://www.biography.com/actors/keanu-reeves",
+          "https://www.mentalfloss.com/entertainment/movies/keanu-reeves-facts"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "He went through four high schools, was expelled from one (Etobicoke School of the Arts), and left school without a diploma at 17.",
+        "year": null,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Keanu_Reeves",
+          "https://www.thecanadianencyclopedia.ca/article/keanu-reeves"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "He has dyslexia, which he has said made him a poor student.",
+        "year": null,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Keanu_Reeves",
+          "https://www.thecanadianencyclopedia.ca/article/keanu-reeves"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "He was a talented ice hockey goalie, nicknamed 'the Wall', who dreamed of playing for Team Canada; an injury ended those hopes.",
+        "year": null,
+        "sources": [
+          "https://www.thecanadianencyclopedia.ca/article/keanu-reeves",
+          "https://en.wikipedia.org/wiki/Keanu_Reeves"
+        ],
+        "confidence": "single-source"
+      },
+      {
+        "fact": "When he arrived in Hollywood (around age 20), his manager/agents wanted him to change his name; options included 'Chuck Spadina' (from his middle name and a Toronto street). He was credited once as 'KC Reeves' (a 1986 Disney TV episode) before dropping it.",
+        "year": 1986,
+        "sources": [
+          "https://time.com/4834839/keanu-reeves-on-name-change-on-fallon/",
+          "https://www.mentalfloss.com/entertainment/movies/keanu-reeves-facts",
+          "https://www.slashfilm.com/2007808/why-keanu-reeves-changed-name-one-early-role"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "In his early Hollywood film 'Youngblood' (1986) he played a hockey goalie alongside Rob Lowe and Patrick Swayze.",
+        "year": 1986,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Keanu_Reeves",
+          "https://www.thecanadianencyclopedia.ca/article/keanu-reeves",
+          "https://www.mentalfloss.com/entertainment/movies/keanu-reeves-facts"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "'Bill & Ted's Excellent Adventure' (1989) was his breakthrough; 'Point Break' (1991), 'Speed' (1994) and 'The Matrix' (1999) made him a major star.",
+        "year": 1989,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Keanu_Reeves",
+          "https://www.thecanadianencyclopedia.ca/article/keanu-reeves",
+          "https://www.biography.com/actors/keanu-reeves"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "He received a star on the Hollywood Walk of Fame in 2005.",
+        "year": 2005,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Keanu_Reeves",
+          "https://www.thecanadianencyclopedia.ca/article/keanu-reeves"
+        ],
+        "confidence": "two-source"
+      }
+    ],
+    "conflicts": [
+      "First film: Wikipedia lists 'Youngblood' (1986) as his film debut; Biography.com says his big-screen debut was the Canadian feature 'One Step Away' (1985); The Canadian Encyclopedia calls 'One Step Away' an NFB docudrama and 'Youngblood' his break. Say 'one of his first films / first Hollywood film, Youngblood'.",
+      "First screen work: Wikipedia names the TV series 'Hangin' In' (1984); The Canadian Encyclopedia names the CBC series 'Going Great' (1984). Avoid naming.",
+      "Moves: Wikipedia/Mental Floss name Sydney; The Canadian Encyclopedia says 'Australia'; Biography.com omits Australia entirely. Mental Floss says the move followed his mother remarrying; Wikipedia/TCE tie it to the divorce. Keep to 'Australia, New York, then Toronto'.",
+      "Breakthrough: Biography.com says he 'first gained attention' with 'River's Edge' (1986); Wikipedia calls Bill & Ted the breakthrough.",
+      "'The Wall' nickname: only The Canadian Encyclopedia - single-source.",
+      "Name change: Time says 'agents'; Slashfilm says 'manager'; quote in Time mentions both."
+    ]
+  },
+  "Charlie Chaplin": {
+    "angle": "Cinema's most famous tramp was once a London workhouse child, who first stepped on stage at five when his mother's voice gave out mid-show - and in 1914 he turned that poverty into the Little Tramp.",
+    "hook": "At five years old, Charlie Chaplin walked on stage to replace his own mother - mid-show.",
+    "facts": [
+      {
+        "fact": "Charles Chaplin was born on 16 April 1889 in London (he believed in Walworth, South London); no official birth record has been found.",
+        "year": 1889,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Charlie_Chaplin",
+          "https://britannica.com/biography/Charlie-Chaplin/Introduction",
+          "https://www.english-heritage.org.uk/visit/blue-plaques/charlie-chaplin/"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "Both his parents were music-hall performers; they separated when he was a baby and his mother raised Charlie and his brother Sydney in poverty, mostly in Lambeth.",
+        "year": null,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Charlie_Chaplin",
+          "https://britannica.com/biography/Charlie-Chaplin/Introduction",
+          "https://www.english-heritage.org.uk/visit/blue-plaques/charlie-chaplin/"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "At about five he made his first stage appearance in Aldershot, taking his mother's place after her voice failed during a performance.",
+        "year": null,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Charlie_Chaplin",
+          "https://britannica.com/biography/Charlie-Chaplin/Introduction",
+          "https://www.english-heritage.org.uk/visit/blue-plaques/charlie-chaplin/"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "Aged seven (1896) he entered the workhouse with his mother and brother, and was then sent to the Central London District School for pauper children at Hanwell.",
+        "year": 1896,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Charlie_Chaplin",
+          "https://www.workhouses.org.uk/Chaplin"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "In 1898, aged nine, he was back in the Lambeth workhouse; his mother was committed to the Cane Hill asylum that year.",
+        "year": 1898,
+        "sources": [
+          "https://www.workhouses.org.uk/Chaplin",
+          "https://en.wikipedia.org/wiki/Charlie_Chaplin",
+          "https://www.english-heritage.org.uk/visit/blue-plaques/charlie-chaplin/"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "As a child he toured music halls with the clog-dancing troupe the Eight Lancashire Lads.",
+        "year": 1899,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Charlie_Chaplin",
+          "https://britannica.com/biography/Charlie-Chaplin/Introduction"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "In 1908 he joined Fred Karno's comedy company, and while touring America with Karno in 1913 he was signed by Mack Sennett's Keystone studio.",
+        "year": 1913,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Charlie_Chaplin",
+          "https://britannica.com/biography/Charlie-Chaplin/Introduction"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "His first film was 'Making a Living', released 2 February 1914.",
+        "year": 1914,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Charlie_Chaplin",
+          "https://britannica.com/biography/Charlie-Chaplin/Introduction"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "The Tramp debuted on screen in 'Kid Auto Races at Venice', released 7 February 1914 - his second film - in tight jacket, baggy trousers and oversized shoes.",
+        "year": 1914,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Charlie_Chaplin",
+          "https://britannica.com/biography/Charlie-Chaplin/Introduction",
+          "https://www.english-heritage.org.uk/visit/blue-plaques/charlie-chaplin/"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "English Heritage notes his childhood poverty shaped the Little Tramp character.",
+        "year": null,
+        "sources": [
+          "https://www.english-heritage.org.uk/visit/blue-plaques/charlie-chaplin/"
+        ],
+        "confidence": "single-source"
+      },
+      {
+        "fact": "He received an Honorary Academy Award in 1972 and was knighted in 1975.",
+        "year": 1972,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Charlie_Chaplin",
+          "https://britannica.com/biography/Charlie-Chaplin/Introduction"
+        ],
+        "confidence": "two-source"
+      }
+    ],
+    "conflicts": [
+      "Which workhouse at seven: Wikipedia says 'Lambeth Workhouse' at seven; workhouses.org.uk (record-based) says his first workhouse admission was Newington in May 1896 (age 7) and Lambeth came in July/August 1898 (age 9). Safe wording: 'at seven he was sent to the workhouse'.",
+      "Eight Lancashire Lads start: Wikipedia says toured 1899-1900; Britannica says joined 1897.",
+      "First stage appearance age: Wikipedia/Britannica say five; English Heritage says 'roughly six or younger'. Chaplin's own recollection is the only source for the story.",
+      "Tramp debut: 'Kid Auto Races at Venice' (released 7 Feb 1914) is the first released appearance per Wikipedia, Britannica and English Heritage. Some accounts say the costume was created for a different film shot earlier; not verified here - phrase as 'first seen on screen in February 1914'."
+    ]
+  },
+  "Akshay Kumar": {
+    "angle": "Rajiv Hari Om Bhatia from Chandni Chowk learned Muay Thai and worked as a chef and waiter in Bangkok, taught martial arts in Mumbai, and a missed flight sent him into a film studio where he was signed as a hero.",
+    "hook": "Before he was Bollywood's 'Khiladi', Akshay Kumar was a waiter and chef in Bangkok.",
+    "facts": [
+      {
+        "fact": "Akshay Kumar was born Rajiv Hari Om Bhatia on 9 September 1967.",
+        "year": 1967,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Akshay_Kumar",
+          "https://www.khaleejtimes.com/lifestyle/akshay-kumar-flying-high",
+          "https://images.thedailystar.net/node/97582"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "He was born in Delhi's Chandni Chowk area (his father's family is from Amritsar) and grew up largely in Mumbai.",
+        "year": null,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Akshay_Kumar",
+          "https://www.khaleejtimes.com/lifestyle/akshay-kumar-flying-high"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "He earned a black belt in taekwondo in India, then went to Bangkok and learned Muay Thai.",
+        "year": null,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Akshay_Kumar",
+          "https://images.thedailystar.net/node/97582",
+          "https://dailypioneer.com/2019/entertainment/shooting--sooryavanshi--in-bangkok-extra-special--akshay-kumar.html"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "In Bangkok he worked as a chef and a waiter to support himself.",
+        "year": null,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Akshay_Kumar",
+          "https://www.khaleejtimes.com/lifestyle/akshay-kumar-flying-high",
+          "https://images.thedailystar.net/node/97582",
+          "https://dailypioneer.com/2019/entertainment/shooting--sooryavanshi--in-bangkok-extra-special--akshay-kumar.html"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "Akshay himself (2019): 'Many years back I would ride a bike in Bangkok to deliver food.'",
+        "year": 2019,
+        "sources": [
+          "https://dailypioneer.com/2019/entertainment/shooting--sooryavanshi--in-bangkok-extra-special--akshay-kumar.html"
+        ],
+        "confidence": "single-source"
+      },
+      {
+        "fact": "He also worked at a travel agency in Kolkata, as a hotel chef in Dhaka and sold Kundan jewellery in Delhi.",
+        "year": null,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Akshay_Kumar"
+        ],
+        "confidence": "single-source"
+      },
+      {
+        "fact": "Back in Mumbai he taught martial arts; a student's father got him a modelling job that paid more in a day (Rs 5,000) than his monthly teaching salary (Rs 4,000). He then assisted photographer Jayesh Sheth to build a portfolio.",
+        "year": null,
+        "sources": [
+          "https://images.thedailystar.net/node/97582",
+          "https://en.wikipedia.org/wiki/Akshay_Kumar",
+          "https://www.khaleejtimes.com/lifestyle/akshay-kumar-flying-high"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "After missing a flight to Bengaluru for a shoot, he took his portfolio to a film studio; producer-director Pramod Chakravorty signed him as lead for 'Deedar'.",
+        "year": null,
+        "sources": [
+          "https://www.tribuneindia.com/news/when-akshay-kumar-revealed-about-one-man-who-was-by-his-side-in-industry",
+          "https://www.patrika.com/en/bollywood-news/akshay-kumar-birthday-special-from-bangkok-waiter-to-bollywoods-khiladi-no-1-missed-flight-made-superstar-akshay-kumars-extraordinary-journey-19929717",
+          "https://www.bollywoodhungama.com/news/features/akshay-kumar-first-discovered/"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "His first screen appearance was a small role as a karate instructor in 'Aaj' (1987).",
+        "year": 1987,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Akshay_Kumar",
+          "https://www.patrika.com/en/bollywood-news/akshay-kumar-birthday-special-from-bangkok-waiter-to-bollywoods-khiladi-no-1-missed-flight-made-superstar-akshay-kumars-extraordinary-journey-19929717"
+        ],
+        "confidence": "single-source"
+      },
+      {
+        "fact": "His first film as lead hero was 'Saugandh' (1991).",
+        "year": 1991,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Akshay_Kumar",
+          "https://www.khaleejtimes.com/lifestyle/akshay-kumar-flying-high",
+          "https://www.bollywoodhungama.com/news/features/akshay-kumar-first-discovered/"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "'Khiladi' (1992) was his breakthrough hit, giving him the 'Khiladi' tag.",
+        "year": 1992,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Akshay_Kumar",
+          "https://www.patrika.com/en/bollywood-news/akshay-kumar-birthday-special-from-bangkok-waiter-to-bollywoods-khiladi-no-1-missed-flight-made-superstar-akshay-kumars-extraordinary-journey-19929717"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "He later won the National Film Award for Best Actor for 'Rustom' (2016) and received the Padma Shri in 2009.",
+        "year": 2016,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Akshay_Kumar"
+        ],
+        "confidence": "single-source"
+      }
+    ],
+    "conflicts": [
+      "First film: 'Aaj' (1987) bit role per Wikipedia (Patrika mentions an unnamed small 1987 role - treat 'Aaj' as single-source); 'Saugandh' (1991) is called his debut by Khaleej Times/Patrika and his first lead by Wikipedia. 'Deedar' was the first film he SIGNED as hero (Bollywood Hungama/Tribune) but released after Saugandh. Recommended wording: 'his first film as hero, Saugandh, released in 1991'.",
+      "Missed-flight story: Tribune says he signed with Pramod Chakravorty the same evening; Bollywood Hungama (the journalist who met him) says Chakravorty saw the photos the next morning and decided within 30 minutes; Patrika credits a makeup man named Narendra with showing the photo. Use 'soon after' not 'same day'.",
+      "Stage name origin: Wikipedia says it was inspired by Kumar Gaurav's character 'Akshay' - single-source; omit or keep vague.",
+      "Birthplace: Wikipedia - Chandni Chowk, Delhi; Amritsar is his father's hometown per Wikipedia, not his birthplace. Khaleej Times only says he is 'from Chandni Chowk'."
+    ]
+  }
+}
