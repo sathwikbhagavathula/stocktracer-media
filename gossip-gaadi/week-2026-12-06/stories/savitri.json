@@ -1,0 +1,469 @@
+{
+  "slug": "savitri",
+  "name_en": "Savitri",
+  "name_te": "సావిత్రి",
+  "te": {
+    "lines": [
+      {
+        "say": "మొదటి సినిమాలో ఆమెను హీరోయిన్‌గా తీసుకున్నారు. కానీ రీటేక్స్ ఎక్కువ అవుతున్నాయని ఆ పాత్ర నుంచి తీసేశారు.",
+        "chapter": "హుక్",
+        "card": {
+          "small": "మొదటి సినిమా",
+          "big": "రీటేక్స్",
+          "sub": "హీరోయిన్ పాత్ర పోయింది",
+          "pill": "నిజమైన కథ"
+        }
+      },
+      {
+        "say": "అదే అమ్మాయిని తర్వాత తెలుగు ప్రేక్షకులు 'మహానటి' అని పిలిచారు. ఆమె పేరు సావిత్రి.",
+        "card": {
+          "small": "తెలుగు తెర",
+          "big": "మహానటి",
+          "sub": "సావిత్రి",
+          "pill": ""
+        }
+      },
+      {
+        "say": "సావిత్రి పంతొమ్మిది వందల ముప్పైల మధ్యలో, గుంటూరు జిల్లాలోని చిర్రావూరు అనే ఊరిలో పుట్టారు.",
+        "chapter": "బాల్యం",
+        "card": {
+          "small": "పుట్టిన ఊరు",
+          "big": "చిర్రావూరు",
+          "sub": "గుంటూరు జిల్లా · 1930ల మధ్యలో",
+          "pill": ""
+        }
+      },
+      {
+        "say": "ఆమె ఆరు నెలల పాపగా ఉన్నప్పుడే నాన్నగారు చనిపోయారు. అమ్మ సుభద్రమ్మ బంధువుల ఇంట్లో పిల్లల్ని పెంచారు.",
+        "card": {
+          "small": "చిన్నతనం",
+          "big": "6 నెలలు",
+          "sub": "అప్పుడే నాన్నగారిని కోల్పోయారు",
+          "pill": ""
+        }
+      },
+      {
+        "say": "సంరక్షకుడు కొమ్మారెడ్డి వెంకటరామయ్య ఆమె టాలెంట్ గుర్తించి, డాన్స్, నాటకాల్లోకి పంపారు.",
+        "card": {
+          "small": "మొదటి వేదిక",
+          "big": "డాన్స్",
+          "sub": "నాటకాలు, నృత్య రూపకాలు",
+          "pill": "టాలెంట్ గుర్తించిన సంరక్షకుడు"
+        }
+      },
+      {
+        "say": "మరి రీటేక్స్ వల్ల తీసేసిన ఆ అమ్మాయి, మహానటి ఎలా అయ్యింది? ఆ కథ ఇంకా ఆశ్చర్యంగా ఉంటుంది.",
+        "card": {
+          "small": "అసలు ప్రశ్న",
+          "big": "ఎలా?",
+          "sub": "తీసేసిన అమ్మాయి మహానటి ఎలా అయ్యింది?",
+          "pill": ""
+        }
+      },
+      {
+        "say": "ఆ మొదటి సినిమా 'సంసారం', పంతొమ్మిది వందల యాభైలో వచ్చింది. హీరోయిన్‌గా ఎంపికైనా, రీటేక్స్ వల్ల పాత్ర చేజారింది.",
+        "chapter": "మొదటి అడుగు",
+        "card": {
+          "small": "మొదటి సినిమా · 1950",
+          "big": "సంసారం",
+          "sub": "హీరోయిన్‌గా ఎంపిక, తర్వాత తొలగింపు",
+          "pill": ""
+        }
+      },
+      {
+        "say": "అయినా ఆమె వెనక్కి తగ్గలేదు. అదే సినిమాలో ఒక చిన్న పాత్రతో సరిపెట్టుకుని, ముందుకు సాగారు.",
+        "card": {
+          "small": "వదల్లేదు",
+          "big": "చిన్న పాత్ర",
+          "sub": "అదే సినిమాలో",
+          "pill": "ఓటమిని ఒప్పుకోలేదు"
+        }
+      },
+      {
+        "say": "పంతొమ్మిది వందల యాభై రెండులో, ఎల్.వి. ప్రసాద్ 'పెళ్లి చేసి చూడు' లో రెండో హీరోయిన్‌గా మొదటి పెద్ద పాత్ర దక్కింది.",
+        "card": {
+          "small": "1952",
+          "big": "పెద్ద బ్రేక్",
+          "sub": "పెళ్లి చేసి చూడు · రెండో హీరోయిన్",
+          "pill": ""
+        }
+      },
+      {
+        "say": "తర్వాతి ఏడాది 'దేవదాసు' లో పార్వతిగా నటించారు. ఆ ఒక్క పాత్రతో తెలుగు, తమిళ్ రెండిట్లోనూ స్టార్ అయిపోయారు.",
+        "chapter": "స్టార్‌డమ్",
+        "card": {
+          "small": "1953",
+          "big": "దేవదాసు",
+          "sub": "పార్వతి పాత్రతో స్టార్‌డమ్",
+          "pill": "తెలుగు + తమిళ్"
+        }
+      },
+      {
+        "say": "పంతొమ్మిది వందల యాభై ఐదులో 'మిస్సమ్మ' లో టైటిల్ రోల్ చేశారు.",
+        "card": {
+          "small": "1955",
+          "big": "మిస్సమ్మ",
+          "sub": "టైటిల్ రోల్",
+          "pill": ""
+        }
+      },
+      {
+        "say": "పంతొమ్మిది వందల యాభై ఏడులో 'మాయాబజార్' లో శశిరేఖగా ఆమె నటన, తెలుగు సినిమా చరిత్రలో ఒక మైలురాయి.",
+        "card": {
+          "small": "1957",
+          "big": "మాయాబజార్",
+          "sub": "శశిరేఖ",
+          "pill": "ఎప్పటికీ గుర్తుండే పాత్ర"
+        }
+      },
+      {
+        "say": "తెలుగు, తమిళ్, కన్నడ, హిందీ, మలయాళం, ఐదు భాషల్లో దాదాపు రెండు వందల యాభై సినిమాల్లో నటించారు.",
+        "card": {
+          "small": "ఐదు భాషలు",
+          "big": "250",
+          "sub": "దాదాపు 250 సినిమాలు",
+          "pill": ""
+        }
+      },
+      {
+        "say": "తెలుగులో 'మహానటి' అని, తమిళ్‌లో 'నడిగైయర్ తిలగం' అని ప్రేక్షకులు ప్రేమగా పిలుచుకున్నారు.",
+        "card": {
+          "small": "రెండు బిరుదులు",
+          "big": "మహానటి",
+          "sub": "నడిగైయర్ తిలగం · తమిళ్",
+          "pill": "నటీమణుల్లో తిలకం"
+        }
+      },
+      {
+        "say": "చాలామందికి తెలియని విషయం. చిన్నప్పుడు ఒక నాట్య గురువు ఇతర విద్యార్థులకు నేర్పిస్తుంటే, చూసి చూసి భరతనాట్యం నేర్చుకున్నారని చెబుతారు.",
+        "chapter": "తెలియని నిజాలు",
+        "card": {
+          "small": "తెలియని నిజం",
+          "big": "భరతనాట్యం",
+          "sub": "చూసి నేర్చుకున్న నాట్యం",
+          "pill": ""
+        }
+      },
+      {
+        "say": "కెమెరా వెనక్కి వెళ్లి డైరెక్టర్‌గా కూడా పనిచేశారు. తెలుగులో తొలి తరం మహిళా డైరెక్టర్లలో ఆమె ఒకరు.",
+        "card": {
+          "small": "కెమెరా వెనక",
+          "big": "డైరెక్టర్",
+          "sub": "తొలి తరం మహిళా డైరెక్టర్లలో ఒకరు",
+          "pill": "నటి మాత్రమే కాదు"
+        }
+      },
+      {
+        "say": "పంతొమ్మిది వందల ఎనభై ఒకటి, డిసెంబర్ ఇరవై ఆరున, చాలా కాలం కోమాలో ఉన్న తర్వాత, సావిత్రి గారు మద్రాసులో కన్నుమూశారు.",
+        "chapter": "వారసత్వం",
+        "card": {
+          "small": "వీడ్కోలు",
+          "big": "26.12.1981",
+          "sub": "మద్రాసు",
+          "pill": ""
+        }
+      },
+      {
+        "say": "రెండు వేల పద్దెనిమిదిలో, డైరెక్టర్ నాగ్ అశ్విన్ ఆమె జీవితం ఆధారంగా 'మహానటి' సినిమా తీశారు.",
+        "card": {
+          "small": "2018",
+          "big": "మహానటి",
+          "sub": "నాగ్ అశ్విన్ సినిమా",
+          "pill": ""
+        }
+      },
+      {
+        "say": "ఆ సినిమాకు మూడు నేషనల్ అవార్డులు వచ్చాయి. సావిత్రిగా నటించిన కీర్తి సురేష్‌కు బెస్ట్ యాక్ట్రెస్ అవార్డు దక్కింది.",
+        "card": {
+          "small": "నేషనల్ అవార్డులు",
+          "big": "3",
+          "sub": "బెస్ట్ యాక్ట్రెస్ · కీర్తి సురేష్",
+          "pill": "సావిత్రి కథకు సలామ్"
+        }
+      },
+      {
+        "say": "సావిత్రి గారి సినిమాల్లో మీకు బాగా ఇష్టమైంది ఏది? కామెంట్స్‌లో చెప్పండి. సబ్‌స్క్రైబ్ చేయండి.",
+        "card": {
+          "small": "మీ ఫేవరెట్?",
+          "big": "కామెంట్",
+          "sub": "సబ్‌స్క్రైబ్ చేయండి",
+          "pill": ""
+        }
+      }
+    ],
+    "short_lines": 6,
+    "youtube": {
+      "title": "మహానటి సావిత్రి అసలు కథ | Savitri Untold Story",
+      "description": "మొదటి సినిమాలో రీటేక్స్ వల్ల హీరోయిన్ పాత్ర పోయిన అమ్మాయి, మహానటి ఎలా అయ్యింది?\nచిర్రావూరులో పుట్టిన సావిత్రి, 'సంసారం' లో చిన్న పాత్ర నుంచి 'దేవదాసు', 'మాయాబజార్' వరకు ఎలా ఎదిగారో చూడండి.\nదాదాపు 250 సినిమాలు, రెండు బిరుదులు, ఆమె జీవితంపై వచ్చిన 'మహానటి' సినిమా, అన్నీ నిజాలే.",
+      "tags": [
+        "సావిత్రి",
+        "మహానటి సావిత్రి",
+        "Savitri",
+        "Mahanati Savitri",
+        "Savitri actress",
+        "Mayabazar",
+        "Devadasu",
+        "Missamma",
+        "Pelli Chesi Choodu",
+        "Mahanati movie",
+        "Keerthy Suresh",
+        "Telugu cinema history",
+        "Tollywood facts",
+        "Gossip Gaadi"
+      ]
+    },
+    "short_youtube": {
+      "title": "రీటేక్స్ వల్ల తీసేశారు… తర్వాత మహానటి అయ్యారు! | Savitri #Shorts",
+      "description": "మొదటి సినిమాలో హీరోయిన్ పాత్ర పోయిన అమ్మాయి, సావిత్రి. పూర్తి కథ మా YouTube ఛానెల్‌లో.",
+      "tags": [
+        "సావిత్రి",
+        "Savitri",
+        "Mahanati",
+        "Telugu Shorts",
+        "Tollywood facts",
+        "Gossip Gaadi"
+      ]
+    },
+    "instagram_caption": "మొదటి సినిమాలోనే హీరోయిన్ పాత్ర పోయిన అమ్మాయి, మహానటి ఎలా అయ్యారు? 🎬\n\nరీటేక్స్ నుంచి 'మాయాబజార్' వరకు, సావిత్రి అసలు ప్రయాణం.\n\nపూర్తి కథ రేపు ఉదయం మా YouTube లో! 🎥\nఇలాంటి నిజాల కోసం @gossip_gaadi ని ఫాలో అవ్వండి.\n\n#Savitri #Mahanati #Tollywood #TeluguReels #UntoldStory #GossipGaadi #TeluguFacts",
+    "thumb": {
+      "a": "మొదటి సినిమా",
+      "b": "?",
+      "c": "పాత్ర పోయింది",
+      "q1": "మహానటి సావిత్రి",
+      "q2": "అసలు కథ",
+      "p": "రీటేక్స్ నుంచి మాయాబజార్ వరకు"
+    }
+  },
+  "en": {
+    "lines": [
+      {
+        "say": "In her very first film, she was cast as the heroine. Then she was dropped, because she needed too many retakes.",
+        "chapter": "The hook",
+        "card": {
+          "small": "First film",
+          "big": "Dropped",
+          "sub": "Too many retakes",
+          "pill": "A true story"
+        }
+      },
+      {
+        "say": "That same girl would one day be called 'Mahanati', the Great Actress of Telugu cinema. Her name was Savitri.",
+        "card": {
+          "small": "Telugu cinema",
+          "big": "Mahanati",
+          "sub": "Savitri",
+          "pill": ""
+        }
+      },
+      {
+        "say": "Savitri was born in the mid-1930s in Chirravuru, a village in the Guntur district of Andhra Pradesh.",
+        "chapter": "Early life",
+        "card": {
+          "small": "Born · mid-1930s",
+          "big": "Chirravuru",
+          "sub": "Guntur district",
+          "pill": ""
+        }
+      },
+      {
+        "say": "Her father died when she was only about six months old. Her mother raised the children in the home of relatives.",
+        "card": {
+          "small": "Childhood",
+          "big": "6 months",
+          "sub": "Old when she lost her father",
+          "pill": ""
+        }
+      },
+      {
+        "say": "Her guardian, Kommareddy Venkataramaiah, spotted her talent early and put her into dance and stage performances.",
+        "card": {
+          "small": "First stage",
+          "big": "Dance",
+          "sub": "Dance-dramas and stage shows",
+          "pill": "A guardian who saw her talent"
+        }
+      },
+      {
+        "say": "So how did a girl dropped for too many retakes become the pride of South Indian cinema? That story is even more surprising.",
+        "card": {
+          "small": "The big question",
+          "big": "How?",
+          "sub": "From dropped to Mahanati",
+          "pill": ""
+        }
+      },
+      {
+        "say": "That first film was Samsaram, in 1950. She was chosen as a lead, but the retakes cost her the role.",
+        "chapter": "First steps",
+        "card": {
+          "small": "First film · 1950",
+          "big": "Samsaram",
+          "sub": "Chosen as lead, then replaced",
+          "pill": ""
+        }
+      },
+      {
+        "say": "Instead of walking away, she accepted a small part in the same film, and kept going.",
+        "card": {
+          "small": "No giving up",
+          "big": "Small role",
+          "sub": "In the same film",
+          "pill": "She did not quit"
+        }
+      },
+      {
+        "say": "In 1952 came her first significant role, as the second heroine in L. V. Prasad's Pelli Chesi Choodu, a film made in both Telugu and Tamil.",
+        "card": {
+          "small": "1952",
+          "big": "First big role",
+          "sub": "Pelli Chesi Choodu",
+          "pill": ""
+        }
+      },
+      {
+        "say": "A year later, she played Parvati in Devadasu. That one role made her a star in both Telugu and Tamil cinema.",
+        "chapter": "Stardom",
+        "card": {
+          "small": "1953",
+          "big": "Devadasu",
+          "sub": "Parvati made her a star",
+          "pill": "Telugu + Tamil"
+        }
+      },
+      {
+        "say": "In 1955 she played the title role in Missamma, a classic that Telugu audiences still love today.",
+        "card": {
+          "small": "1955",
+          "big": "Missamma",
+          "sub": "The title role",
+          "pill": ""
+        }
+      },
+      {
+        "say": "And in 1957, her Sasirekha in K. V. Reddy's Mayabazar became one of the most famous performances in Telugu cinema.",
+        "card": {
+          "small": "1957",
+          "big": "Mayabazar",
+          "sub": "As Sasirekha",
+          "pill": "A performance for the ages"
+        }
+      },
+      {
+        "say": "She worked mainly in Telugu and Tamil, but also in Kannada, Hindi and Malayalam, acting in around two hundred and fifty films in all.",
+        "card": {
+          "small": "Five languages",
+          "big": "250",
+          "sub": "Around 250 films",
+          "pill": ""
+        }
+      },
+      {
+        "say": "Telugu audiences called her Mahanati. Tamil audiences called her Nadigaiyar Thilagam, the pride of actresses.",
+        "card": {
+          "small": "Two titles",
+          "big": "Mahanati",
+          "sub": "Nadigaiyar Thilagam in Tamil",
+          "pill": "Pride of actresses"
+        }
+      },
+      {
+        "say": "Here is something many people don't know. As a child, she is said to have learned Bharatanatyam by quietly watching a teacher train other students.",
+        "chapter": "Lesser-known facts",
+        "card": {
+          "small": "Lesser-known fact",
+          "big": "Bharatanatyam",
+          "sub": "Learned by watching",
+          "pill": ""
+        }
+      },
+      {
+        "say": "She also stepped behind the camera, becoming one of the early women directors in Telugu cinema.",
+        "card": {
+          "small": "Behind the camera",
+          "big": "Director",
+          "sub": "One of Telugu cinema's early women",
+          "pill": "More than an actress"
+        }
+      },
+      {
+        "say": "On 26 December 1981, after a long coma, Savitri passed away in Madras. Telugu cinema lost one of its brightest stars.",
+        "chapter": "Legacy",
+        "card": {
+          "small": "Farewell",
+          "big": "26.12.1981",
+          "sub": "Madras",
+          "pill": ""
+        }
+      },
+      {
+        "say": "In 2018, director Nag Ashwin brought her life to the screen in the film Mahanati, with Keerthy Suresh playing Savitri.",
+        "card": {
+          "small": "2018",
+          "big": "Mahanati",
+          "sub": "Directed by Nag Ashwin",
+          "pill": ""
+        }
+      },
+      {
+        "say": "The film won three National Awards, including Best Actress for Keerthy Suresh. Decades later, Savitri's story was winning hearts again.",
+        "card": {
+          "small": "National Awards",
+          "big": "3",
+          "sub": "Best Actress · Keerthy Suresh",
+          "pill": "Her story, honoured"
+        }
+      },
+      {
+        "say": "Which Savitri film is your favourite? Tell us in the comments, and subscribe for more true stories.",
+        "card": {
+          "small": "Your favourite?",
+          "big": "Comment",
+          "sub": "And subscribe for more",
+          "pill": ""
+        }
+      }
+    ],
+    "short_lines": 6,
+    "youtube": {
+      "title": "Savitri: Dropped From Her First Film, Then Became 'Mahanati' | Untold Story",
+      "description": "She lost her first heroine role because of retakes. Then she became the Great Actress of South Indian cinema.\nFrom a small part in Samsaram to Devadasu and Mayabazar, this is how Savitri rose to the top.\nAround 250 films, two famous titles, and a biopic that won three National Awards. Facts only, no rumours.",
+      "tags": [
+        "Savitri",
+        "Mahanati Savitri",
+        "Savitri actress",
+        "సావిత్రి",
+        "Mahanati",
+        "Mayabazar",
+        "Devadasu",
+        "Missamma",
+        "Samsaram 1950",
+        "Keerthy Suresh",
+        "Nadigaiyar Thilagam",
+        "Telugu cinema history",
+        "Indian cinema facts",
+        "Gossip Gaadi"
+      ]
+    },
+    "short_youtube": {
+      "title": "Dropped From Her First Film… Then She Became Mahanati! | Savitri #Shorts",
+      "description": "She lost her first heroine role over retakes. Her name was Savitri. Full story on our YouTube channel.",
+      "tags": [
+        "Savitri",
+        "Mahanati",
+        "Telugu cinema",
+        "Indian cinema facts",
+        "Shorts",
+        "Gossip Gaadi"
+      ]
+    },
+    "instagram_caption": "Dropped from her very first film for too many retakes. How did she become 'Mahanati'? 🎬\n\nThe real journey of Savitri, from a small part to Mayabazar.\n\nFull story tomorrow morning on our YouTube channel! 🎥\nFollow @gossip_gaadi_english for more untold stories.\n\n#Savitri #Mahanati #IndianCinema #TeluguCinema #UntoldStory #CinemaFacts #GossipGaadi",
+    "thumb": {
+      "a": "First film",
+      "b": "?",
+      "c": "Dropped as heroine",
+      "q1": "SAVITRI",
+      "q2": "Untold Story",
+      "p": "From retakes to Mahanati"
+    }
+  }
+}

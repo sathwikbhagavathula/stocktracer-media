@@ -1,0 +1,802 @@
+{
+ "Silk Smitha": {
+  "facts": [
+   {
+    "fact": "Her birth name was Vadlapati Vijayalakshmi (also written Vijayalakshmi Vadlapati).",
+    "year": null,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Silk_Smitha",
+     "https://cinemaazi.com/people/silk-smitha",
+     "https://theprint.in/theprint-profile/silk-smitha-challenged-south-indian-orthodoxy-for-that-she-was-reduced-to-a-sex-symbol/2279872"
+    ],
+    "confidence": "two-source"
+   },
+   {
+    "fact": "She was born on 2 December 1960.",
+    "year": "1960",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Silk_Smitha",
+     "https://cinemaazi.com/people/silk-smitha",
+     "https://en.wikipedia.org/wiki/The_Dirty_Picture"
+    ],
+    "confidence": "two-source",
+    "note": "The Dirty Picture article notes the film released on 2 Dec 2011, her birth anniversary."
+   },
+   {
+    "fact": "She was born in Kovvali village in Eluru district (then West Godavari region), Andhra Pradesh, into a poor Telugu family.",
+    "year": "1960",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Silk_Smitha",
+     "https://cinemaazi.com/people/silk-smitha",
+     "https://theprint.in/theprint-profile/silk-smitha-challenged-south-indian-orthodoxy-for-that-she-was-reduced-to-a-sex-symbol/2279872"
+    ],
+    "confidence": "two-source",
+    "note": "ThePrint says only 'a village in Eluru district'; Wikipedia infobox says Eluru. Compatible."
+   },
+   {
+    "fact": "Her parents were Vadlapati Ramallu and Sarasamma.",
+    "year": null,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Silk_Smitha",
+     "https://cinemaazi.com/people/silk-smitha"
+    ],
+    "confidence": "two-source"
+   },
+   {
+    "fact": "Poverty forced her to leave school very early, in primary school.",
+    "year": null,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Silk_Smitha",
+     "https://cinemaazi.com/people/silk-smitha",
+     "https://theprint.in/theprint-profile/silk-smitha-challenged-south-indian-orthodoxy-for-that-she-was-reduced-to-a-sex-symbol/2279872"
+    ],
+    "confidence": "conflicting",
+    "note": "All agree she dropped out for financial reasons, but the stage differs: Wikipedia says during 4th standard, Cinemaazi says age 8, ThePrint says age 10. Script safely as 'left school as a young child'."
+   },
+   {
+    "fact": "She was married off as a young teenager (about 14) and left that marriage, later moving to Madras (Chennai).",
+    "year": null,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Silk_Smitha",
+     "https://cinemaazi.com/people/silk-smitha",
+     "https://theprint.in/theprint-profile/silk-smitha-challenged-south-indian-orthodoxy-for-that-she-was-reduced-to-a-sex-symbol/2279872"
+    ],
+    "confidence": "two-source",
+    "note": "Sensitive; sources describe abuse by husband/in-laws. Age 14 appears in Wikipedia and ThePrint ('according to reports'). Keep phrasing factual and brief."
+   },
+   {
+    "fact": "In Chennai she first worked as a make-up 'touch-up' artist for an actress (Wikipedia names actress Aparna) before getting acting roles.",
+    "year": null,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Silk_Smitha",
+     "https://cinemaazi.com/people/silk-smitha",
+     "https://www.thenewsminute.com/tamil/vinu-chakravarthy-actor-writer-and-man-who-discovered-silk-smitha-dies-61114"
+    ],
+    "confidence": "two-source",
+    "note": "The Quint says she also worked as a housemaid; Wikipedia puts housemaid work before Chennai. The actress's name (Aparna) is single-source (Wikipedia)."
+   },
+   {
+    "fact": "Tamil actor-writer Vinu Chakravarthy is widely credited as the man who discovered her and launched her in Tamil cinema; Cinemaazi adds that he and his wife coached her in English and dance.",
+    "year": null,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Silk_Smitha",
+     "https://cinemaazi.com/people/silk-smitha",
+     "https://www.thenewsminute.com/tamil/vinu-chakravarthy-actor-writer-and-man-who-discovered-silk-smitha-dies-61114",
+     "https://www.thenewsminute.com/flix/man-who-found-silk-smitha-vinu-chakravarthy-reminded-us-classism-cinema-61116"
+    ],
+    "confidence": "two-source",
+    "note": "Discovery: two-source. English/dance coaching: single-source (Cinemaazi). The News Minute says he 'reportedly' first saw her at a flour mill; treat that detail as unverified and leave out."
+   },
+   {
+    "fact": "Her first role as heroine was in the Malayalam film 'Inaye Thedi', directed by Antony Eastman (his directing debut), released 10 July 1981. Eastman had first wanted actress Shoba for the lead.",
+    "year": "1981",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Silk_Smitha",
+     "https://cinemaazi.com/people/silk-smitha",
+     "https://en.wikipedia.org/wiki/Inayethedi"
+    ],
+    "confidence": "two-source",
+    "note": "It was shot earlier but released after Vandichakkaram, so it is her first heroine role but not her first release."
+   },
+   {
+    "fact": "The name 'Smitha' was given to her by director Antony Eastman.",
+    "year": null,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Silk_Smitha"
+    ],
+    "confidence": "single-source",
+    "note": "Cinemaazi confirms she was introduced as 'Smitha' but does not say who named her."
+   },
+   {
+    "fact": "Her first Tamil film and breakthrough was 'Vandichakkaram' (directed by K. Vijayan, written by Vinu Chakravarthy), released 29 August 1980, where she played a bar dancer named 'Silk'.",
+    "year": "1980",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Vandichakkaram",
+     "https://theprint.in/theprint-profile/silk-smitha-challenged-south-indian-orthodoxy-for-that-she-was-reduced-to-a-sex-symbol/2279872",
+     "https://cinemaazi.com/people/silk-smitha",
+     "https://en.wikipedia.org/wiki/Silk_Smitha"
+    ],
+    "confidence": "conflicting",
+    "note": "Year conflict: 1980 (Wikipedia film page with exact release date, ThePrint, Wikipedia body); 1979 (The Quint, Wikipedia intro, Cinemaazi body); 1982 (The News Minute). 1980 is best supported. ThePrint calls it her second film and first Tamil film."
+   },
+   {
+    "fact": "The 'Silk' in her screen name came from the name of her character in Vandichakkaram; she became 'Silk Smitha' after it.",
+    "year": "1980",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Silk_Smitha",
+     "https://theprint.in/theprint-profile/silk-smitha-challenged-south-indian-orthodoxy-for-that-she-was-reduced-to-a-sex-symbol/2279872",
+     "https://cinemaazi.com/people/silk-smitha",
+     "https://www.thenewsminute.com/flix/man-who-found-silk-smitha-vinu-chakravarthy-reminded-us-classism-cinema-61116"
+    ],
+    "confidence": "two-source"
+   },
+   {
+    "fact": "Vinu Chakravarthy, who wrote Vandichakkaram, came up with the character name 'Silk' and considered her his discovery; he later said he should have been shown the script of The Dirty Picture.",
+    "year": null,
+    "sources": [
+     "https://www.thenewsminute.com/tamil/vinu-chakravarthy-actor-writer-and-man-who-discovered-silk-smitha-dies-61114",
+     "https://www.thenewsminute.com/flix/man-who-found-silk-smitha-vinu-chakravarthy-reminded-us-classism-cinema-61116"
+    ],
+    "confidence": "single-source",
+    "note": "Both are The News Minute (same outlet), so treat 'coined the name' as single-source. That he wrote the script is two-source (Wikipedia film page also)."
+   },
+   {
+    "fact": "Vandichakkaram won Filmfare Awards South for its leads, Sivakumar (Best Tamil Actor) and Saritha (Best Tamil Actress), plus a Tamil Nadu State Film Award (Best Film, third prize).",
+    "year": "1980",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Vandichakkaram",
+     "https://www.thenewsminute.com/flix/man-who-found-silk-smitha-vinu-chakravarthy-reminded-us-classism-cinema-61116"
+    ],
+    "confidence": "two-source",
+    "note": "State award detail is single-source (Wikipedia)."
+   },
+   {
+    "fact": "In Bharathiraja's 'Alaigal Oivathillai' (1981) she played a non-glamour role (Elissy, wife of a Christian landlord), often cited as proof of her acting range.",
+    "year": "1981",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Silk_Smitha",
+     "https://theprint.in/theprint-profile/silk-smitha-challenged-south-indian-orthodoxy-for-that-she-was-reduced-to-a-sex-symbol/2279872",
+     "https://www.thequint.com/entertainment/celebrities/silk-smitha-ten-year-death-anniversary-did-you-know-she-could-act"
+    ],
+    "confidence": "two-source"
+   },
+   {
+    "fact": "She acted in Balu Mahendra's 'Moondram Pirai' (1982) with Kamal Haasan and Sridevi, and in its Hindi remake 'Sadma' (1983).",
+    "year": "1982",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Silk_Smitha",
+     "https://cinemaazi.com/people/silk-smitha",
+     "https://www.thequint.com/entertainment/celebrities/silk-smitha-ten-year-death-anniversary-did-you-know-she-could-act"
+    ],
+    "confidence": "two-source",
+    "note": "The Quint dates Sadma 1982; Cinemaazi 1983 (Sadma released 1983)."
+   },
+   {
+    "fact": "Other notable films include 'Moondru Mugam' and 'Sakalakala Vallavan' (both 1982), 'Paayum Puli' and 'Thanga Magan' (1983), and the Kannada hits 'Amaran' and 'Halli Meshtru' (1992).",
+    "year": "1982",
+    "sources": [
+     "https://cinemaazi.com/people/silk-smitha",
+     "https://en.wikipedia.org/wiki/Silk_Smitha"
+    ],
+    "confidence": "two-source",
+    "note": "Years are from Cinemaazi; Wikipedia names the films without all years."
+   },
+   {
+    "fact": "She was so busy that by 1984 she told Filmfare she had already done about 200 films.",
+    "year": "1984",
+    "sources": [
+     "https://www.thequint.com/entertainment/celebrities/silk-smitha-ten-year-death-anniversary-did-you-know-she-could-act",
+     "https://theprint.in/theprint-profile/silk-smitha-challenged-south-indian-orthodoxy-for-that-she-was-reduced-to-a-sex-symbol/2279872"
+    ],
+    "confidence": "two-source"
+   },
+   {
+    "fact": "Across a career of about 17 years (1979-1996) she appeared in more than 450 films in Tamil, Telugu, Malayalam, Kannada and Hindi.",
+    "year": null,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Silk_Smitha",
+     "https://theprint.in/theprint-profile/silk-smitha-challenged-south-indian-orthodoxy-for-that-she-was-reduced-to-a-sex-symbol/2279872",
+     "https://cinemaazi.com/people/silk-smitha"
+    ],
+    "confidence": "two-source",
+    "note": "Wikipedia also says '18-year career'; 17 years is the more common figure."
+   },
+   {
+    "fact": "Her Malayalam film 'Layanam' (1989) gained cult status and was later dubbed into Hindi as 'Reshma Ki Jawani' (2002).",
+    "year": "1989",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Silk_Smitha",
+     "https://cinemaazi.com/people/silk-smitha"
+    ],
+    "confidence": "single-source",
+    "note": "Layanam (1989) is two-source; the Hindi dub detail is single-source (Wikipedia)."
+   },
+   {
+    "fact": "She produced the Malayalam film 'Penn Simham' (1987), directed by M. S. Mani.",
+    "year": "1987",
+    "sources": [
+     "https://cinemaazi.com/people/silk-smitha"
+    ],
+    "confidence": "single-source"
+   },
+   {
+    "fact": "She died on 23 September 1996 in Chennai, aged 35.",
+    "year": "1996",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Silk_Smitha",
+     "https://theprint.in/theprint-profile/silk-smitha-challenged-south-indian-orthodoxy-for-that-she-was-reduced-to-a-sex-symbol/2279872",
+     "https://cinemaazi.com/people/silk-smitha"
+    ],
+    "confidence": "two-source",
+    "note": "Per brief: state only date and place."
+   },
+   {
+    "fact": "The Hindi film 'The Dirty Picture' (dir. Milan Luthria), inspired by her life, released on 2 December 2011, her birth anniversary. Vidya Balan won the National Film Award for Best Actress for it.",
+    "year": "2011",
+    "sources": [
+     "https://en.wikipedia.org/wiki/The_Dirty_Picture",
+     "https://www.britannica.com/biography/Vidya-Balan"
+    ],
+    "confidence": "two-source",
+    "note": "Say 'inspired by'. The filmmakers said it was not officially or only about her. Her brother objected that the family's consent was not sought. Britannica calls it a biopic."
+   },
+   {
+    "fact": "Other screen portrayals include the Malayalam film 'Climax' (2013, Sana Khan as her) and the Tamil film 'Mark Antony' (2023), which recreated her with a lookalike and digital effects.",
+    "year": "2023",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Silk_Smitha",
+     "https://theprint.in/theprint-profile/silk-smitha-challenged-south-indian-orthodoxy-for-that-she-was-reduced-to-a-sex-symbol/2279872"
+    ],
+    "confidence": "two-source",
+    "note": "Mark Antony is two-source; Climax is single-source (Wikipedia)."
+   }
+  ],
+  "conflicts": [
+   "Vandichakkaram year: 1980 (Wikipedia film page gives release date 29 Aug 1980; ThePrint) vs 1979 (The Quint; Wikipedia intro; Cinemaazi body) vs 1982 (The News Minute). 1980 is best supported.",
+   "First film: Vandichakkaram (1980) was her first release and Tamil debut, but her first heroine role was Malayalam 'Inaye Thedi', released later in 1981. The Quint vaguely says her first film was 'a Malayalam film in 1979'. ThePrint calls Vandichakkaram her second film.",
+   "Age when she left school: 4th standard (Wikipedia), age 8 (Cinemaazi), age 10 (ThePrint).",
+   "Who named her: Wikipedia says Antony Eastman gave 'Smitha'; The News Minute says Vinu Chakravarthy came up with 'Silk' (as the character name). They do not contradict each other.",
+   "The Dirty Picture: the producers say it is not officially her biopic; Britannica and others call it one. Use 'inspired by'."
+  ],
+  "best_hook": "The 'Silk' in Silk Smitha was never her name. It was the name of a bar dancer she played in her first Tamil film, Vandichakkaram (1980). Born Vijayalakshmi, she then went on to act in more than 450 films in about 17 years."
+ },
+ "Chiranjeevi": {
+  "facts": [
+   {
+    "fact": "His birth name is Konidela Siva Sankara Vara Prasad.",
+    "year": null,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Chiranjeevi",
+     "https://thehansindia.com/photo-stories/entertainment/hbd-chiranjeevi-lesser-known-facts-of-tollywoods-megastar-1428",
+     "https://www.business-standard.com/amp/article/economy-policy/chiranjeevi-launches-praja-rajyam-108082701046_1.html"
+    ],
+    "confidence": "two-source",
+    "note": "Spellings vary (Sivasankara Varaprasad / Konidala). Wikipedia body adds 'Rao'."
+   },
+   {
+    "fact": "He was born on 22 August 1955 in Mogalthur, a village in West Godavari district, Andhra Pradesh.",
+    "year": "1955",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Chiranjeevi",
+     "https://thehansindia.com/photo-stories/entertainment/hbd-chiranjeevi-lesser-known-facts-of-tollywoods-megastar-1428"
+    ],
+    "confidence": "two-source",
+    "note": "Business Standard (2012) confirms he was 53 in 2008."
+   },
+   {
+    "fact": "His father, Konidela Venkata Rao, was a police constable and his mother, Anjana Devi, a homemaker.",
+    "year": null,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Chiranjeevi",
+     "https://thehansindia.com/photo-stories/entertainment/hbd-chiranjeevi-lesser-known-facts-of-tollywoods-megastar-1428"
+    ],
+    "confidence": "two-source"
+   },
+   {
+    "fact": "Because his father's job meant frequent transfers, he studied in many towns, including Nidadavolu, Gurazala, Bapatla, Ponnur, Mangalagiri and Mogalthur.",
+    "year": null,
+    "sources": [
+     "https://thehansindia.com/photo-stories/entertainment/hbd-chiranjeevi-lesser-known-facts-of-tollywoods-megastar-1428",
+     "https://en.wikipedia.org/wiki/Chiranjeevi"
+    ],
+    "confidence": "two-source",
+    "note": "Wikipedia confirms the frequent transfers; the list of towns is single-source (Hans India)."
+   },
+   {
+    "fact": "He took a commerce degree from Sri Y. N. College, Narsapuram (after Intermediate at C. S. R. Sarma College, Ongole).",
+    "year": null,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Chiranjeevi",
+     "https://thehansindia.com/photo-stories/entertainment/hbd-chiranjeevi-lesser-known-facts-of-tollywoods-megastar-1428"
+    ],
+    "confidence": "two-source",
+    "note": "The Ongole college is single-source (Wikipedia)."
+   },
+   {
+    "fact": "He moved to Chennai (then Madras) and joined the Madras Film Institute in 1976 to train as an actor.",
+    "year": "1976",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Chiranjeevi",
+     "https://thehansindia.com/photo-stories/entertainment/hbd-chiranjeevi-lesser-known-facts-of-tollywoods-megastar-1428"
+    ],
+    "confidence": "two-source"
+   },
+   {
+    "fact": "His screen name 'Chiranjeevi' (meaning 'immortal', an epithet of Hanuman) was suggested by his mother, because the family worshipped Lord Hanuman (Anjaneya).",
+    "year": null,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Chiranjeevi",
+     "https://thehansindia.com/photo-stories/entertainment/hbd-chiranjeevi-lesser-known-facts-of-tollywoods-megastar-1428"
+    ],
+    "confidence": "two-source"
+   },
+   {
+    "fact": "Debut: the first film he acted in was 'Punadhirallu', but the first to reach theatres was 'Pranam Khareedu' (1978). Punadhirallu was delayed and released in 1979.",
+    "year": "1978",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Chiranjeevi",
+     "https://thehansindia.com/photo-stories/entertainment/hbd-chiranjeevi-lesser-known-facts-of-tollywoods-megastar-1428",
+     "https://www.guinnessworldrecords.com/news/commercial/2024/10/chiranjeevi-prolific-megastar-who-shaped-indian-cinema-officially-a-record-breaker",
+     "https://theprint.in/feature/megastar-chiranjeevi-honoured-with-padma-vibhushan-award/2077750"
+    ],
+    "confidence": "conflicting",
+    "note": "Wikipedia and Hans India agree: Punadhirallu was shot first and Pranam Khareedu (1978) was released first. ThePrint calls Punadhirallu (1978) his debut. Guinness names both and dates the start of his career to 1977."
+   },
+   {
+    "fact": "He worked at a furious pace early on: eight releases in 1979 and 14 in 1980.",
+    "year": "1980",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Chiranjeevi",
+     "https://thehansindia.com/photo-stories/entertainment/hbd-chiranjeevi-lesser-known-facts-of-tollywoods-megastar-1428"
+    ],
+    "confidence": "two-source"
+   },
+   {
+    "fact": "His breakthrough was the action film 'Khaidi', directed by A. Kodandarami Reddy and released on 28 October 1983. He has called it 'a great turning point in my life'.",
+    "year": "1983",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Chiranjeevi",
+     "https://outlookindia.com/art-entertainment/chiranjeevi-celebrates-40-years-of-khaidi--news-327399",
+     "https://www.indiaglitz.com/chiranjeevi-breakout-hit-khaidi-completes-38-years-tamil-news-299322"
+    ],
+    "confidence": "two-source",
+    "note": "The exact date (28 Oct 1983) is single-source (IndiaGlitz). The quote comes from Outlook. Single-source extra (IndiaGlitz): it ran 100 days in 20 centres and 365 days in two, and its 100-day gross of Rs 2.02 crore was a record at the time."
+   },
+   {
+    "fact": "'Megastar' first appeared in his title cards in 'Marana Mrudangam' (released 4 August 1988, produced by K. S. Rama Rao), replacing his earlier tags 'Supreme Hero' and 'Dynamic Hero'.",
+    "year": "1988",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Chiranjeevi",
+     "https://en.wikipedia.org/wiki/Marana_Mrudangam"
+    ],
+    "confidence": "two-source",
+    "note": "Neither source says who coined 'Megastar'. Credit K. S. Rama Rao only with popularising it."
+   },
+   {
+    "fact": "He won his first Nandi Award for Best Actor for K. Viswanath's 'Swayamkrushi' (1987). He has won three Best Actor Nandis in all: Swayamkrushi (1987), Aapadbandhavudu (1992) and Indra (2002).",
+    "year": "1987",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Chiranjeevi",
+     "https://thehansindia.com/photo-stories/entertainment/hbd-chiranjeevi-lesser-known-facts-of-tollywoods-megastar-1428",
+     "https://www.guinnessworldrecords.com/news/commercial/2024/10/chiranjeevi-prolific-megastar-who-shaped-indian-cinema-officially-a-record-breaker"
+    ],
+    "confidence": "two-source"
+   },
+   {
+    "fact": "'Rudraveena' (1988), which he co-produced and acted in, won the National Film Award (Nargis Dutt Award) for Best Feature Film on National Integration.",
+    "year": "1988",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Chiranjeevi",
+     "https://www.guinnessworldrecords.com/news/commercial/2024/10/chiranjeevi-prolific-megastar-who-shaped-indian-cinema-officially-a-record-breaker"
+    ],
+    "confidence": "two-source"
+   },
+   {
+    "fact": "He has won seven Filmfare Awards South for Best Actor (Telugu), plus a Special Award (2006) and a Lifetime Achievement Award.",
+    "year": null,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Chiranjeevi",
+     "https://thehansindia.com/photo-stories/entertainment/hbd-chiranjeevi-lesser-known-facts-of-tollywoods-megastar-1428",
+     "https://www.guinnessworldrecords.com/news/commercial/2024/10/chiranjeevi-prolific-megastar-who-shaped-indian-cinema-officially-a-record-breaker"
+    ],
+    "confidence": "two-source",
+    "note": "Lifetime Achievement year: 2010 (Hans India, Wikipedia awards table) or 2011 (Wikipedia body)."
+   },
+   {
+    "fact": "He was reportedly paid about Rs 1.25 crore for 'Aapadbandhavudu' (1992), more than any Indian actor then, including Amitabh Bachchan.",
+    "year": "1992",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Chiranjeevi",
+     "https://thehansindia.com/photo-stories/entertainment/hbd-chiranjeevi-lesser-known-facts-of-tollywoods-megastar-1428"
+    ],
+    "confidence": "two-source",
+    "note": "Say 'reportedly'. Wikipedia cites The Week and hedges 'first Rs 1 crore actor' as 'probably'."
+   },
+   {
+    "fact": "He married Surekha, daughter of comedian Allu Ramalingaiah, on 20 February 1980. Their son is actor Ram Charan, and actor Allu Arjun is his nephew.",
+    "year": "1980",
+    "sources": [
+     "https://thehansindia.com/photo-stories/entertainment/hbd-chiranjeevi-lesser-known-facts-of-tollywoods-megastar-1428",
+     "https://theprint.in/feature/megastar-chiranjeevi-honoured-with-padma-vibhushan-award/2077750"
+    ],
+    "confidence": "two-source",
+    "note": "The wedding date is single-source (Hans India). The Ram Charan and Allu Arjun relations are two-source."
+   },
+   {
+    "fact": "His younger brothers are producer-actor Nagendra Babu and actor-politician Pawan Kalyan (founder of Jana Sena, later Deputy Chief Minister of Andhra Pradesh).",
+    "year": null,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Chiranjeevi"
+    ],
+    "confidence": "single-source"
+   },
+   {
+    "fact": "He founded the Chiranjeevi Charitable Trust on 2 October 1998. It runs the Chiranjeevi Blood Bank and Eye Bank.",
+    "year": "1998",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Chiranjeevi",
+     "https://www.guinnessworldrecords.com/news/commercial/2024/10/chiranjeevi-prolific-megastar-who-shaped-indian-cinema-officially-a-record-breaker",
+     "https://www.deccanchronicle.com/amp/entertainment/padma-vibhushan-due-to-fans-love-support-says-chiru-879859"
+    ],
+    "confidence": "two-source"
+   },
+   {
+    "fact": "He received the Padma Bhushan in 2006 and an honorary doctorate from Andhra University.",
+    "year": "2006",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Chiranjeevi",
+     "https://thehansindia.com/photo-stories/entertainment/hbd-chiranjeevi-lesser-known-facts-of-tollywoods-megastar-1428",
+     "https://www.deccanchronicle.com/amp/entertainment/padma-vibhushan-due-to-fans-love-support-says-chiru-879859"
+    ],
+    "confidence": "conflicting",
+    "note": "Most sources give 2006 (Wikipedia, Hans India, Deccan Chronicle). Guinness's news page says 2007. Use 2006."
+   },
+   {
+    "fact": "He entered politics in 2008 and launched the Praja Rajyam Party at a public meeting in Tirupati in late August 2008 (reported 27 Aug 2008).",
+    "year": "2008",
+    "sources": [
+     "https://www.business-standard.com/amp/article/economy-policy/chiranjeevi-launches-praja-rajyam-108082701046_1.html",
+     "https://en.wikipedia.org/wiki/Chiranjeevi"
+    ],
+    "confidence": "two-source",
+    "note": "Business Standard implies Tuesday, 26 August 2008."
+   },
+   {
+    "fact": "In the 2009 Andhra Pradesh election Praja Rajyam won 18 seats. He won one of the two seats he contested. The party merged with the Congress in 2011.",
+    "year": "2009",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Chiranjeevi",
+     "https://www.business-standard.com/amp/article/current-affairs/chiranjeevi-s-dramatic-comeback-112102800068_1.html"
+    ],
+    "confidence": "two-source",
+    "note": "Business Standard says only 'fewer than 20 seats'. The exact figure of 18 is from Wikipedia."
+   },
+   {
+    "fact": "He was a Rajya Sabha MP (2012-2018) and Union Minister of State (Independent Charge) for Tourism from October 2012 to May 2014.",
+    "year": "2012",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Chiranjeevi",
+     "https://www.business-standard.com/amp/article/current-affairs/chiranjeevi-s-dramatic-comeback-112102800068_1.html",
+     "https://www.newsonair.gov.in/guinness-world-records-felicitates-actor-chiranjeevi-as-most-prolific-star-of-indian-film-industry"
+    ],
+    "confidence": "two-source",
+    "note": "The Rajya Sabha term is single-source (Wikipedia). The swearing-in date is 27 or 28 Oct 2012 (Wikipedia is internally inconsistent)."
+   },
+   {
+    "fact": "He received the Padma Vibhushan, India's second-highest civilian honour. It was announced in January 2024 and conferred by President Droupadi Murmu on 9 May 2024.",
+    "year": "2024",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Chiranjeevi",
+     "https://theprint.in/feature/megastar-chiranjeevi-honoured-with-padma-vibhushan-award/2077750",
+     "https://www.deccanchronicle.com/amp/entertainment/padma-vibhushan-due-to-fans-love-support-says-chiru-879859"
+    ],
+    "confidence": "two-source"
+   },
+   {
+    "fact": "On 20 September 2024, in Hyderabad, Guinness World Records named him the 'Most prolific film star in the Indian film industry - actor/dancer', for 537 songs danced across his films.",
+    "year": "2024",
+    "sources": [
+     "https://www.guinnessworldrecords.com/world-records/757591-most-prolific-film-star-in-indian-film-industry-actor-dancer",
+     "https://www.guinnessworldrecords.com/news/commercial/2024/10/chiranjeevi-prolific-megastar-who-shaped-indian-cinema-officially-a-record-breaker",
+     "https://www.newsonair.gov.in/guinness-world-records-felicitates-actor-chiranjeevi-as-most-prolific-star-of-indian-film-industry"
+    ],
+    "confidence": "conflicting",
+    "note": "Film count conflict: the Guinness record page says 143 films (only films with evidenced dancing counted, out of 155 total). All India Radio says 156 films and about 24,000 dance moves. Use '537 songs' (agreed) and say 'over 150 films' for his career."
+   },
+   {
+    "fact": "He was named Indian Film Personality of the Year at IFFI 2022, and received Andhra Pradesh's Raghupathi Venkaiah Award in 2016.",
+    "year": "2022",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Chiranjeevi",
+     "https://thehansindia.com/photo-stories/entertainment/hbd-chiranjeevi-lesser-known-facts-of-tollywoods-megastar-1428"
+    ],
+    "confidence": "two-source",
+    "note": "IFFI 2022 is single-source (Wikipedia). Raghupathi Venkaiah 2016 is two-source."
+   }
+  ],
+  "conflicts": [
+   "First film: Punadhirallu was shot first but released in 1979; Pranam Khareedu (1978) was released first (Wikipedia, Hans India). ThePrint calls Punadhirallu (1978) his debut. Guinness says his career began in 1977.",
+   "Padma Bhushan year: 2006 (Wikipedia, Hans India, Deccan Chronicle) vs 2007 (Guinness news page). 2006 is better supported.",
+   "Guinness film count: 143 films (Guinness record page, dancing films only) vs 156 films (All India Radio, Hans India). 537 songs is consistent.",
+   "Filmfare Lifetime Achievement year: 2010 vs 2011.",
+   "Rs 1 crore per film: widely reported (Rs 1.25 crore for Aapadbandhavudu), but Wikipedia hedges 'first Indian actor' as 'probably'. Say 'reportedly'."
+  ],
+  "best_hook": "The son of a police constable from the small village of Mogalthur, Konidela Siva Sankara Vara Prasad took his screen name from his mother, after the immortal Hanuman. Decades later Guinness World Records counted 537 songs danced across his films."
+ },
+ "Rajinikanth": {
+  "facts": [
+   {
+    "fact": "His birth name is Shivaji Rao Gaekwad (also spelled Gaikwad).",
+    "year": null,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Rajinikanth",
+     "https://www.ft.lk/columns/Rajinikanth-saga-From-Bengaluru-bus-conductor-to-Tamil-cinema-superstar/4-785848",
+     "https://cinemaazi.com/people/rajnikant",
+     "https://www.filmcompanion.in/features/rajinikanth-movies-how-superstar-got-his-screen-name-while-shooting-balachanders-apoorva-raagangal-shivaji-rao-gaekwad"
+    ],
+    "confidence": "two-source"
+   },
+   {
+    "fact": "He was born on 12 December 1950 in Bangalore (Bengaluru), then in Mysore State, now Karnataka.",
+    "year": "1950",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Rajinikanth",
+     "https://www.ft.lk/columns/Rajinikanth-saga-From-Bengaluru-bus-conductor-to-Tamil-cinema-superstar/4-785848",
+     "https://cinemaazi.com/people/rajnikant"
+    ],
+    "confidence": "two-source",
+    "note": "Daily FT names the hospital: Vanivilas Hospital, single-source."
+   },
+   {
+    "fact": "He was born into a Marathi (Maratha) family whose roots lie in Mavadi Kadepathar, near Jejuri in Pune district, Maharashtra.",
+    "year": null,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Rajinikanth",
+     "https://www.ft.lk/columns/Rajinikanth-saga-From-Bengaluru-bus-conductor-to-Tamil-cinema-superstar/4-785848",
+     "https://cinemaazi.com/people/rajnikant"
+    ],
+    "confidence": "two-source",
+    "note": "The ancestral village is two-source (Daily FT, Cinemaazi). Wikipedia confirms the Marathi family."
+   },
+   {
+    "fact": "His father was a police constable and his mother a homemaker. He was the youngest of four children.",
+    "year": null,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Rajinikanth",
+     "https://www.ft.lk/columns/Rajinikanth-saga-From-Bengaluru-bus-conductor-to-Tamil-cinema-superstar/4-785848",
+     "https://cinemaazi.com/people/rajnikant"
+    ],
+    "confidence": "two-source",
+    "note": "Father's name differs: 'Ramoji Rao Gaekwad' (Wikipedia) vs 'Ranoji Rao' (Daily FT). Leave the father's name out or flag it."
+   },
+   {
+    "fact": "He lost his mother when he was about nine years old.",
+    "year": null,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Rajinikanth",
+     "https://www.ft.lk/columns/Rajinikanth-saga-From-Bengaluru-bus-conductor-to-Tamil-cinema-superstar/4-785848"
+    ],
+    "confidence": "two-source"
+   },
+   {
+    "fact": "He studied at Gavipuram Government Kannada Model Primary School and then Acharya Pathasala Public School, where he acted in plays, up to pre-university level.",
+    "year": null,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Rajinikanth",
+     "https://www.ft.lk/columns/Rajinikanth-saga-From-Bengaluru-bus-conductor-to-Tamil-cinema-superstar/4-785848",
+     "https://cinemaazi.com/people/rajnikant"
+    ],
+    "confidence": "two-source"
+   },
+   {
+    "fact": "Before films he did odd jobs, including coolie and carpenter work, while acting in Kannada stage plays.",
+    "year": null,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Rajinikanth",
+     "https://www.ft.lk/columns/Rajinikanth-saga-From-Bengaluru-bus-conductor-to-Tamil-cinema-superstar/4-785848",
+     "https://cinemaazi.com/people/rajnikant"
+    ],
+    "confidence": "two-source",
+    "note": "Coolie is in all three sources; carpenter is in Daily FT and Cinemaazi."
+   },
+   {
+    "fact": "He worked as a bus conductor with the Bangalore Transport Service (BTS) after passing its entrance exam, at about age 20.",
+    "year": null,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Rajinikanth",
+     "https://www.ft.lk/columns/Rajinikanth-saga-From-Bengaluru-bus-conductor-to-Tamil-cinema-superstar/4-785848",
+     "https://cinemaazi.com/people/rajnikant",
+     "https://www.aljazeera.com/news/2020/12/29/indian-film-star-rajinikanth-ends-political-bid-over-health-fears"
+    ],
+    "confidence": "two-source",
+    "note": "The detail 'about age 20 / entrance exam' is single-source (Daily FT)."
+   },
+   {
+    "fact": "He trained in acting at the Madras Film Institute, joining in 1973 (course 1973-1975).",
+    "year": "1973",
+    "sources": [
+     "https://cinemaazi.com/people/rajnikant",
+     "https://www.ft.lk/columns/Rajinikanth-saga-From-Bengaluru-bus-conductor-to-Tamil-cinema-superstar/4-785848",
+     "https://en.wikipedia.org/wiki/Rajinikanth",
+     "https://www.filmcompanion.in/features/rajinikanth-movies-how-superstar-got-his-screen-name-while-shooting-balachanders-apoorva-raagangal-shivaji-rao-gaekwad"
+    ],
+    "confidence": "two-source",
+    "note": "Wikipedia and Film Companion confirm the institute but give no year. The year comes from Cinemaazi and Daily FT."
+   },
+   {
+    "fact": "His first film was K. Balachander's Tamil drama 'Apoorva Raagangal' (released 15 August 1975), in a small role as the heroine's estranged husband.",
+    "year": "1975",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Rajinikanth",
+     "https://cinemaazi.com/people/rajnikant",
+     "https://www.businessinsider.in/entertainment/news/indian-actor-rajinikanth-will-receive-the-51st-dadasaheb-phalke-award/amp_articleshow/81818360.cms",
+     "https://www.ft.lk/columns/Rajinikanth-saga-From-Bengaluru-bus-conductor-to-Tamil-cinema-superstar/4-785848"
+    ],
+    "confidence": "two-source",
+    "note": "No source disputes the debut. The exact release date (15 Aug 1975) is single-source (Daily FT)."
+   },
+   {
+    "fact": "K. Balachander gave him the screen name 'Rajinikanth' because the name Sivaji (after the star Sivaji Ganesan) was already famous in Tamil cinema.",
+    "year": "1975",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Rajinikanth",
+     "https://www.filmcompanion.in/features/rajinikanth-movies-how-superstar-got-his-screen-name-while-shooting-balachanders-apoorva-raagangal-shivaji-rao-gaekwad",
+     "https://www.ft.lk/columns/Rajinikanth-saga-From-Bengaluru-bus-conductor-to-Tamil-cinema-superstar/4-785848"
+    ],
+    "confidence": "two-source"
+   },
+   {
+    "fact": "The name 'Rajinikanth' was taken from a character in Balachander's 'Major Chandrakanth' (a play, then a film), a role played by AVM Rajan.",
+    "year": null,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Rajinikanth",
+     "https://www.filmcompanion.in/features/rajinikanth-movies-how-superstar-got-his-screen-name-while-shooting-balachanders-apoorva-raagangal-shivaji-rao-gaekwad",
+     "https://www.thequint.com/entertainment/celebrities/rajinikanth-dadasaheb-phalke-award-k-balachander-actor-superstar-rajini-tamil-films-kamal-haasan",
+     "https://www.ft.lk/columns/Rajinikanth-saga-From-Bengaluru-bus-conductor-to-Tamil-cinema-superstar/4-785848"
+    ],
+    "confidence": "conflicting",
+    "note": "All agree on the source. The film's year: 1966 (Wikipedia, Film Companion) vs 1967 (Daily FT). The Quint adds that Balachander offered three names (Chandrakant, Srikanth, Rajinikanth) and he chose Rajinikanth. Other sources say Balachander simply chose it."
+   },
+   {
+    "fact": "Film Companion reports the renaming happened on 27 March 1975, a Holi and full-moon day, which was also the day his first shoot was scheduled.",
+    "year": "1975",
+    "sources": [
+     "https://www.filmcompanion.in/features/rajinikanth-movies-how-superstar-got-his-screen-name-while-shooting-balachanders-apoorva-raagangal-shivaji-rao-gaekwad"
+    ],
+    "confidence": "single-source"
+   },
+   {
+    "fact": "His early roles were mostly villains or supporting parts, such as '16 Vayathinile' (1977). 'Bhuvana Oru Kelvi Kuri' (1977) gave him a positive role.",
+    "year": "1977",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Rajinikanth",
+     "https://www.ft.lk/columns/Rajinikanth-saga-From-Bengaluru-bus-conductor-to-Tamil-cinema-superstar/4-785848",
+     "https://www.thequint.com/entertainment/celebrities/rajinikanth-dadasaheb-phalke-award-k-balachander-actor-superstar-rajini-tamil-films-kamal-haasan"
+    ],
+    "confidence": "two-source"
+   },
+   {
+    "fact": "His first film as solo hero was 'Bhairavi' (1978), which earned him the 'Superstar' title.",
+    "year": "1978",
+    "sources": [
+     "https://cinemaazi.com/people/rajnikant",
+     "https://www.ft.lk/columns/Rajinikanth-saga-From-Bengaluru-bus-conductor-to-Tamil-cinema-superstar/4-785848"
+    ],
+    "confidence": "two-source",
+    "note": "Daily FT names Bairavi as part of his shift to positive roles. The 'Superstar' title link comes from Cinemaazi only."
+   },
+   {
+    "fact": "'Mullum Malarum' (1978) won critical acclaim and a Tamil Nadu State Film Award Special Prize for Best Actor.",
+    "year": "1978",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Rajinikanth",
+     "https://cinemaazi.com/people/rajnikant"
+    ],
+    "confidence": "two-source",
+    "note": "The award detail is single-source (Cinemaazi)."
+   },
+   {
+    "fact": "'Billa' (1980), a remake of Amitabh Bachchan's 'Don', was his first major solo commercial success.",
+    "year": "1980",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Rajinikanth",
+     "https://cinemaazi.com/people/rajnikant"
+    ],
+    "confidence": "two-source"
+   },
+   {
+    "fact": "'Muthu' (1995), released in Japan in June 1998 as 'Muthu Odoru Maharaja' ('The Dancing Maharaja'), ran 23 weeks in Tokyo and made him a star there. It was the highest-grossing Indian film in Japan until RRR (2022).",
+    "year": "1998",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Muthu_(film)",
+     "https://www.scmp.com/print/week-asia/society/article/2104058/tamil-star-who-inspired-new-life-paths-his-japanese-fan-club",
+     "https://cinemaazi.com/people/rajnikant"
+    ],
+    "confidence": "two-source",
+    "note": "Gross figures differ: US$1.6 million (SCMP and Cinemaazi, likely the Tokyo run) vs ¥400 million total (~US$3 million, Wikipedia). SCMP says he had never visited Japan (as of 2017)."
+   },
+   {
+    "fact": "He was paid a record fee for 'Sivaji: The Boss' (2007, dir. Shankar), reported as his highest at the time.",
+    "year": "2007",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Rajinikanth",
+     "https://cinemaazi.com/people/rajnikant"
+    ],
+    "confidence": "conflicting",
+    "note": "Amount conflict: Rs 26 crore (Wikipedia) vs Rs 55 crore (Cinemaazi, 'reportedly'). Avoid stating a number."
+   },
+   {
+    "fact": "'Enthiran' (2010), in which he played a dual role including a robot, was billed as the most expensive Indian film at the time.",
+    "year": "2010",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Rajinikanth",
+     "https://cinemaazi.com/people/rajnikant"
+    ],
+    "confidence": "two-source"
+   },
+   {
+    "fact": "He has acted in roughly 170 or more films across Tamil, Telugu, Kannada, Hindi and other languages.",
+    "year": null,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Rajinikanth",
+     "https://scroll.in/latest/991118/scroll_in",
+     "https://www.businessinsider.in/entertainment/news/indian-actor-rajinikanth-will-receive-the-51st-dadasaheb-phalke-award/amp_articleshow/81818360.cms"
+    ],
+    "confidence": "conflicting",
+    "note": "Count conflict: about 170, or 171+ with cameos (Wikipedia); 'over 150' (Scroll, 2021); 206 (Business Insider, 2021). Say 'more than 150 films'."
+   },
+   {
+    "fact": "He received the Padma Bhushan in 2000 and the Padma Vibhushan in 2016.",
+    "year": "2000",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Rajinikanth",
+     "https://www.ft.lk/columns/Rajinikanth-saga-From-Bengaluru-bus-conductor-to-Tamil-cinema-superstar/4-785848",
+     "https://cinemaazi.com/people/rajnikant"
+    ],
+    "confidence": "two-source"
+   },
+   {
+    "fact": "At the 45th IFFI in Goa (November 2014) he received the Centenary Award for Indian Film Personality of the Year, presented by Arun Jaitley and Amitabh Bachchan.",
+    "year": "2014",
+    "sources": [
+     "https://www.deccanchronicle.com/141121/entertainment-kollywood/article/rajinikanth-conferred-film-personality-year-award-iffi",
+     "https://business-standard.com/article/news-ani/rajinikanth-conferred-with-film-personality-of-the-year-award-at-iffi-114112001338_1.html",
+     "https://cinemaazi.com/people/rajnikant"
+    ],
+    "confidence": "two-source"
+   },
+   {
+    "fact": "He received India's highest film honour, the 51st Dadasaheb Phalke Award. It was announced by minister Prakash Javadekar on 1 April 2021 and presented at the 67th National Film Awards on 25 October 2021. He dedicated it to K. Balachander.",
+    "year": "2021",
+    "sources": [
+     "https://www.businessinsider.in/entertainment/news/indian-actor-rajinikanth-will-receive-the-51st-dadasaheb-phalke-award/amp_articleshow/81818360.cms",
+     "https://scroll.in/latest/991118/scroll_in",
+     "https://en.wikipedia.org/wiki/Rajinikanth",
+     "https://www.thequint.com/entertainment/celebrities/rajinikanth-dadasaheb-phalke-award-k-balachander-actor-superstar-rajini-tamil-films-kamal-haasan"
+    ],
+    "confidence": "conflicting",
+    "note": "The award year is described as 2019 (Wikipedia, Daily FT) or 2020 (Javadekar's tweet per Scroll). It is the 51st award (Business Insider). Announcement (1 Apr 2021) and ceremony (25 Oct 2021) are clear."
+   },
+   {
+    "fact": "He announced his entry into politics on 31 December 2017, but on 29 December 2020, after a hospital stay for blood-pressure problems, said he would not launch a party. He dissolved his fan-political body, Rajini Makkal Mandram, on 12 July 2021.",
+    "year": "2020",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Rajinikanth",
+     "https://cinemaazi.com/people/rajnikant",
+     "https://www.aljazeera.com/news/2020/12/29/indian-film-star-rajinikanth-ends-political-bid-over-health-fears"
+    ],
+    "confidence": "two-source"
+   }
+  ],
+  "conflicts": [
+   "Major Chandrakanth year (source of his name): 1966 (Wikipedia, Film Companion) vs 1967 (Daily FT).",
+   "How the name was chosen: Balachander chose it (Wikipedia, Film Companion) vs Balachander offered three options and he picked Rajinikanth (The Quint).",
+   "Father's name: Ramoji Rao Gaekwad (Wikipedia) vs Ranoji Rao (Daily FT).",
+   "Dadasaheb Phalke award year: 'for 2019' vs 'for 2020'. Announced 1 Apr 2021, presented 25 Oct 2021. Use the 'announced in 2021' framing.",
+   "Film count: ~170 (Wikipedia) vs over 150 (Scroll) vs 206 (Business Insider).",
+   "Sivaji fee: Rs 26 crore (Wikipedia) vs Rs 55 crore (Cinemaazi).",
+   "Muthu Japan gross: US$1.6M (SCMP, Cinemaazi) vs ¥400M (~US$3M) total (Wikipedia)."
+  ],
+  "best_hook": "Before he was Rajinikanth, Shivaji Rao Gaekwad punched tickets as a bus conductor in Bangalore. Director K. Balachander renamed him because Tamil cinema already had one famous 'Sivaji'."
+ }
+}

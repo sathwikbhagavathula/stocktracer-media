@@ -1,0 +1,786 @@
+{
+  "Nani": {
+    "facts": [
+      {
+        "fact": "Nani's birth name is Ghanta Naveen Babu.",
+        "year": null,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Nani_(actor)",
+          "https://filmibeat.com/celebs/nani/biography.html",
+          "https://www.outlookindia.com/art-entertainment/happy-birthday-nani-adivi-sesh-samantha-ruth-prabhu-and-others-wish-the-natural-star-news-183868",
+          "https://cinejosh.com/news/1/126239/nani-a-self-made-natural-star.html"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "Born on 24 February 1984 in Hyderabad.",
+        "year": "1984",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Nani_(actor)",
+          "https://filmibeat.com/celebs/nani/biography.html",
+          "https://www.outlookindia.com/art-entertainment/happy-birthday-nani-adivi-sesh-samantha-ruth-prabhu-and-others-wish-the-natural-star-news-183868"
+        ],
+        "confidence": "two-source",
+        "note": "Outlook gives 24 February and says he turned 38 in 2022 (consistent with 1984) but does not name the birthplace; Wikipedia and Filmibeat both give Hyderabad."
+      },
+      {
+        "fact": "His family roots are in Challapalli, Andhra Pradesh; his parents are Rambabu Ghanta and Vijayalakshmi Ghanta, and he grew up in a middle-class family.",
+        "year": null,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Nani_(actor)",
+          "https://filmibeat.com/celebs/nani/biography.html",
+          "https://cinejosh.com/news/1/126239/nani-a-self-made-natural-star.html"
+        ],
+        "confidence": "single-source",
+        "note": "Challapalli roots: Wikipedia only. Parents' names: Filmibeat only. Middle-class upbringing: Cinejosh only. Use cautiously."
+      },
+      {
+        "fact": "Educated at St. Alphonsa's High School (Hyderabad), Narayana Junior College (S. R. Nagar) and Wesley Degree College (Secunderabad).",
+        "year": null,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Nani_(actor)",
+          "https://filmibeat.com/celebs/nani/biography.html"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "He originally wanted to be a director, not an actor; Wikipedia says Mani Ratnam was a major influence.",
+        "year": null,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Nani_(actor)",
+          "https://www.republicworld.com/entertainment/did-you-know-nani-began-his-career-as-a-radio-jockey-and-then-ventured-into-film-industry"
+        ],
+        "confidence": "two-source",
+        "note": "The Mani Ratnam detail comes only from Wikipedia."
+      },
+      {
+        "fact": "He entered films as a clap/assistant director on Bapu's film Radha Gopalam (2005).",
+        "year": "2005",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Nani_(actor)",
+          "https://filmibeat.com/celebs/nani/biography.html",
+          "https://cinejosh.com/news/1/126239/nani-a-self-made-natural-star.html",
+          "https://www.republicworld.com/entertainment/did-you-know-nani-began-his-career-as-a-radio-jockey-and-then-ventured-into-film-industry"
+        ],
+        "confidence": "two-source",
+        "note": "Wikipedia says producer Anil Kumar Koneru got him the job."
+      },
+      {
+        "fact": "As an assistant director he also worked on Allari Bullodu (2005), Astram (2006) and Dhee (2007).",
+        "year": "2005-2007",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Nani_(actor)",
+          "https://filmibeat.com/celebs/nani/biography.html"
+        ],
+        "confidence": "single-source",
+        "note": "Only Wikipedia lists these films. Filmibeat confirms only that he assisted Sreenu Vaitla (spelled 'Seenu Vylta'), who directed Dhee."
+      },
+      {
+        "fact": "He worked as a radio jockey before acting. Wikipedia and Filmibeat say this was at WorldSpace satellite radio, where he hosted a show called 'Non-Stop Nani'.",
+        "year": null,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Nani_(actor)",
+          "https://filmibeat.com/celebs/nani/biography.html",
+          "https://www.republicworld.com/entertainment/did-you-know-nani-began-his-career-as-a-radio-jockey-and-then-ventured-into-film-industry"
+        ],
+        "confidence": "conflicting",
+        "note": "All three sources agree he was an RJ and that the show was 'Non-Stop Nani'. They disagree on who got him the job and where: see conflicts. Wikipedia says the job lasted one year. Republic says he won a best-RJ award that year (single-source)."
+      },
+      {
+        "fact": "Director Mohan Krishna Indraganti noticed him in a TV commercial and cast him as a lead in Ashta Chamma.",
+        "year": "2008",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Nani_(actor)",
+          "https://www.republicworld.com/entertainment/did-you-know-nani-began-his-career-as-a-radio-jockey-and-then-ventured-into-film-industry"
+        ],
+        "confidence": "two-source",
+        "note": "Republic says filmmaker Nandini Reddy had asked him to step into the commercial at the last minute (single-source detail)."
+      },
+      {
+        "fact": "His first film as an actor was Ashta Chamma (2008), a Telugu film directed by Mohan Krishna Indraganti and co-starring Swati Reddy; he played a lead role.",
+        "year": "2008",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Nani_(actor)",
+          "https://en.wikipedia.org/wiki/Nani_filmography",
+          "https://www.outlookindia.com/art-entertainment/happy-birthday-nani-adivi-sesh-samantha-ruth-prabhu-and-others-wish-the-natural-star-news-183868",
+          "https://cinejosh.com/news/1/126239/nani-a-self-made-natural-star.html"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "His early films were Ride (2009), Snehituda (2009) and Bheemili Kabaddi Jattu (2010); Wikipedia calls Bheemili Kabaddi Jattu a surprise box-office hit.",
+        "year": "2009-2010",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Nani_filmography",
+          "https://cinejosh.com/news/1/126239/nani-a-self-made-natural-star.html"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "Ala Modalaindi (2011) was his breakthrough and established him as a romantic lead.",
+        "year": "2011",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Nani_(actor)",
+          "https://cinejosh.com/news/1/126239/nani-a-self-made-natural-star.html"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "He made his Tamil debut with Veppam (2011) and won the Vijay Award for Best Debut Actor for it.",
+        "year": "2011",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Nani_filmography",
+          "https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Nani"
+        ],
+        "confidence": "single-source",
+        "note": "Both sources are Wikipedia."
+      },
+      {
+        "fact": "In S. S. Rajamouli's Eega (2012), a Telugu-Tamil bilingual, Nani played a man reborn as a housefly. It was one of the highest-grossing Telugu films of 2012, and he won Best Hero at the Toronto After Dark Film Festival in 2013.",
+        "year": "2012",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Nani_(actor)",
+          "https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Nani",
+          "https://www.thenewsminute.com/flix/after-years-delay-due-bifurcation-andhra-govt-announces-nandi-award-2012-2013-57963"
+        ],
+        "confidence": "single-source",
+        "note": "Only Wikipedia confirms the Toronto award. The News Minute confirms Eega won the Nandi Award for Best Film for 2012."
+      },
+      {
+        "fact": "He won the Nandi Award for Best Actor for 2012 for Yeto Vellipoyindhi Manasu. The 2012 awards were announced only in March 2017, after delays caused by the state's bifurcation.",
+        "year": "2012",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Nani_(actor)",
+          "https://www.thenewsminute.com/flix/after-years-delay-due-bifurcation-andhra-govt-announces-nandi-award-2012-2013-57963"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "Bhale Bhale Magadivoy (2015) was a blockbuster and won him the Filmfare Critics Award for Best Actor – Telugu.",
+        "year": "2015",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Nani_(actor)",
+          "https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Nani"
+        ],
+        "confidence": "single-source",
+        "note": "Both sources are Wikipedia."
+      },
+      {
+        "fact": "The 'Natural Star' title was coined by director Maruthi and first appeared on screen in Bhale Bhale Magadivoy (2015). Nani at first said no to the title; earlier, a Samuthirakani film and the media had called him a 'Natural Actor'.",
+        "year": "2015",
+        "sources": [
+          "https://www.filmcompanion.in/how-nani-became-the-natural-star"
+        ],
+        "confidence": "single-source",
+        "note": "Wikipedia says only that audiences call him Natural Star for his realistic acting, and gives no origin."
+      },
+      {
+        "fact": "He also won the Nandi Special Jury Award for Gentleman (2016).",
+        "year": "2016",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Nani_(actor)",
+          "https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Nani"
+        ],
+        "confidence": "single-source",
+        "note": "Both sources are Wikipedia."
+      },
+      {
+        "fact": "He made his TV debut as host of Bigg Boss Telugu Season 2 in 2018, taking over from Jr NTR.",
+        "year": "2018",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Nani_(actor)",
+          "https://www.thenewsminute.com/flix/bigg-boss-introduced-me-real-world-nani-hosting-telugu-version-show-89302",
+          "https://www.india.com/entertainment/bigg-boss-telugu-season-2-nani-replaces-jr-ntr-as-the-host-of-the-show-3062748/"
+        ],
+        "confidence": "two-source",
+        "note": "The 'replaces Jr NTR' detail comes from an India.com headline seen in search results; that page was not fetched."
+      },
+      {
+        "fact": "He launched the production house Wall Poster Cinema in 2018 with Prashanti Tipirneni. Its first film, Awe (2018), won two National Film Awards (Best Special Effects and Best Make-Up). It also made the HIT franchise and Court – State vs a Nobody (2025).",
+        "year": "2018",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Nani_(actor)",
+          "https://en.wikipedia.org/wiki/Nani_filmography"
+        ],
+        "confidence": "single-source",
+        "note": "Both sources are Wikipedia. His first production credit was D for Dopidi (2013), as co-producer."
+      },
+      {
+        "fact": "Jersey (2019), in which he played a cricketer, won two National Film Awards at the 67th edition: Best Telugu Film and Best Editing. These were announced in March 2021.",
+        "year": "2019",
+        "sources": [
+          "https://www.thenewsminute.com/flix/national-awards-jersey-pleasant-surprise-producer-naga-vamsi-145764",
+          "https://www.orissapost.com/67th-national-film-awards-jersey-maharshi-bag-the-prestigious-awards/"
+        ],
+        "confidence": "two-source",
+        "note": "These awards went to the film, not to Nani personally. Nani has no National Award for acting."
+      },
+      {
+        "fact": "V (2020) was his 25th film.",
+        "year": "2020",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Nani_(actor)",
+          "https://en.wikipedia.org/wiki/Nani_filmography"
+        ],
+        "confidence": "single-source",
+        "note": "Both sources are Wikipedia. Total film count: the filmography lists about 41 acting credits including 6 cameos, but no source gives a stated total."
+      },
+      {
+        "fact": "Shyam Singha Roy (2021) won him a second Filmfare Critics Award for Best Actor – Telugu.",
+        "year": "2021",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Nani_(actor)",
+          "https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Nani"
+        ],
+        "confidence": "single-source",
+        "note": "Both sources are Wikipedia."
+      },
+      {
+        "fact": "Dasara (2023) is his highest-grossing film. It won him his first Filmfare Award for Best Actor – Telugu at the 69th Filmfare Awards South (2024), and he also won the SIIMA and IIFA Utsavam Best Actor awards for it.",
+        "year": "2023",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Nani_(actor)",
+          "https://telanganatoday.com/hyderabad-hosts-star-studded-69th-sobha-filmfare-awards-south-2024",
+          "https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Nani"
+        ],
+        "confidence": "two-source",
+        "note": "The Filmfare win is two-source. The 'highest-grossing' claim and the SIIMA/IIFA wins are Wikipedia only."
+      },
+      {
+        "fact": "Lesser-known: he has done Telugu dubbing for Dulquer Salmaan in OK Bangaram (2015) and voiced Simba in the Telugu version of The Lion King (2019).",
+        "year": "2015",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Nani_(actor)"
+        ],
+        "confidence": "single-source"
+      }
+    ],
+    "conflicts": [
+      "Radio jockey job: Wikipedia says friend Bhargavi Mallela offered him the job at WorldSpace satellite radio, and Filmibeat also names WorldSpace. Republic World (citing an NTV interview) says filmmaker Nandini Reddy invited him and that he moved to Visakhapatnam for it. The WorldSpace version is better supported, with two sources.",
+      "Order of jobs: Republic says he became an RJ right after college, before the clap-director work. Wikipedia lists assistant-director work from 2005 to 2007 and the RJ job separately, without a clear order. Avoid saying which came first.",
+      "Total film count: no source gives a stated number. Wikipedia confirms V (2020) as his 25th film. A '30+ films' count would be inferred, not quoted."
+    ],
+    "best_hook": "Before he was the 'Natural Star', Nani held the clapboard on Bapu's Radha Gopalam (2005) as a clap/assistant director, and he wanted to direct, not act. A TV commercial got him noticed and cast as a hero."
+  },
+  "Ravi Teja": {
+    "facts": [
+      {
+        "fact": "Ravi Teja's birth name is Bhupatiraju Ravi Shankar Raju (sometimes written Bhupatiraju Ravi Shankar).",
+        "year": null,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ravi_Teja",
+          "https://www.thehansindia.com/cinema/biography/ravi-teja-biography-accomplished-telugu-actor-and-philanthropist-778100",
+          "https://zee5.com/zee5news/ravi-teja-birthday-special-running-away-to-see-a-superstar-to-becoming-the-mass-maharaja",
+          "https://www.filmibeat.com/celebs/ravi-teja/biography.html"
+        ],
+        "confidence": "two-source",
+        "note": "Wikipedia gives 'Bhupatiraju Ravi Shankar'. Hans India and Zee5 add 'Raju' at the end."
+      },
+      {
+        "fact": "Born on 26 January 1968 in Jaggampeta, East Godavari district, Andhra Pradesh.",
+        "year": "1968",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ravi_Teja",
+          "https://www.filmibeat.com/celebs/ravi-teja/biography.html",
+          "https://www.thehansindia.com/cinema/biography/ravi-teja-biography-accomplished-telugu-actor-and-philanthropist-778100",
+          "https://www.outlookindia.com/art-entertainment/five-best-movies-of-ravi-teja-to-watch-on-his-birthday-news-47276"
+        ],
+        "confidence": "two-source",
+        "note": "Outlook confirms the date only (he turned 54 in 2022). It is Republic Day in India."
+      },
+      {
+        "fact": "His father, Bhupatiraju Rajagopal Raju, was a pharmacist and his mother, Rajya Lakshmi, a homemaker. He is the eldest of three sons, and his brothers Bharath Raju and Raghu also became actors.",
+        "year": null,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ravi_Teja",
+          "https://www.filmibeat.com/celebs/ravi-teja/biography.html",
+          "https://zee5.com/zee5news/ravi-teja-birthday-special-running-away-to-see-a-superstar-to-becoming-the-mass-maharaja"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "Because of his father's job, he grew up in several North Indian cities (Wikipedia lists Jaipur, Delhi, Mumbai and Bhopal).",
+        "year": null,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ravi_Teja",
+          "https://zee5.com/zee5news/ravi-teja-birthday-special-running-away-to-see-a-superstar-to-becoming-the-mass-maharaja"
+        ],
+        "confidence": "two-source",
+        "note": "Only Wikipedia names the cities. Zee5 says he spent much of his childhood in North India."
+      },
+      {
+        "fact": "He was a fan of Amitabh Bachchan as a boy and once ran away from home trying to meet him.",
+        "year": null,
+        "sources": [
+          "https://zee5.com/zee5news/ravi-teja-birthday-special-running-away-to-see-a-superstar-to-becoming-the-mass-maharaja"
+        ],
+        "confidence": "single-source",
+        "note": "This is a good hook but has only one source, and that article has other errors (see conflicts). Use with an attribution such as 'as Zee5 reported', or verify further."
+      },
+      {
+        "fact": "He studied at Siddhartha Degree College in Vijayawada (BA), but in 1988, halfway through his degree, he left for Madras (Chennai) to try his luck in films.",
+        "year": "1988",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ravi_Teja",
+          "https://www.filmibeat.com/celebs/ravi-teja/biography.html",
+          "https://thetelugufilmnagar.com/the-journey-of-ravi-teja-from-a-sidekick-to-the-mass-maharaja"
+        ],
+        "confidence": "two-source",
+        "note": "Filmibeat gives the exact date as 2 October 1988 (single-source). Wikipedia says he dropped out. Zee5 says he completed a bachelor's degree, which conflicts."
+      },
+      {
+        "fact": "In his early Madras days, his roommates included future directors YVS Chowdary and Gunasekhar.",
+        "year": null,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ravi_Teja"
+        ],
+        "confidence": "single-source"
+      },
+      {
+        "fact": "His first screen appearance was an uncredited bit role in Vijayashanti's Karthavyam (1990), a Telugu film.",
+        "year": "1990",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ravi_Teja",
+          "https://en.wikipedia.org/wiki/Ravi_Teja_filmography",
+          "https://www.outlookindia.com/art-entertainment/five-best-movies-of-ravi-teja-to-watch-on-his-birthday-news-47276",
+          "https://thetelugufilmnagar.com/the-journey-of-ravi-teja-from-a-sidekick-to-the-mass-maharaja"
+        ],
+        "confidence": "two-source",
+        "note": "Outlook calls it a supporting role. Telugu Film Nagar says he appeared in 'one or two scenes'. Hans India instead names Aaj Ka Goonda Raj (1992) as his first role (see conflicts)."
+      },
+      {
+        "fact": "From 1990 to 1996 he played about nine uncredited bit parts, including in Chiranjeevi's Hindi film Aaj Ka Goonda Raj (1992), where he played one of the hero's friends, and in Allari Priyudu (1993).",
+        "year": "1990-1996",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ravi_Teja_filmography",
+          "https://www.filmibeat.com/celebs/ravi-teja/biography.html",
+          "https://www.thehansindia.com/cinema/biography/ravi-teja-biography-accomplished-telugu-actor-and-philanthropist-778100"
+        ],
+        "confidence": "two-source",
+        "note": "The count of about nine uncredited roles comes from the Wikipedia filmography table only."
+      },
+      {
+        "fact": "He also worked as an assistant director, on films including Pratibandh, Aaj Ka Goonda Raj and Criminal, and under director Krishna Vamsi on Ninne Pelladata (1996), where he also played a small uncredited role.",
+        "year": "1996",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ravi_Teja",
+          "https://www.filmibeat.com/celebs/ravi-teja/biography.html",
+          "https://www.ntvenglish.com/movie-news/ravi-teja-opens-up-about-his-early-struggles-and-upcoming-film.html",
+          "https://thetelugufilmnagar.com/the-journey-of-ravi-teja-from-a-sidekick-to-the-mass-maharaja"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "In his own words, he was repeatedly rejected as an actor, so he 'stopped trying as an actor and started working as an assistant director'.",
+        "year": null,
+        "sources": [
+          "https://www.ntvenglish.com/movie-news/ravi-teja-opens-up-about-his-early-struggles-and-upcoming-film.html"
+        ],
+        "confidence": "single-source",
+        "note": "This is a direct quote from an interview reported by NTV English."
+      },
+      {
+        "fact": "Krishna Vamsi promised him a role in Sindhooram, but Ravi Teja didn't believe it. When he refused an acting part in Ninne Pelladata, Krishna Vamsi warned him he would lose the Sindhooram role unless he took it.",
+        "year": "1996",
+        "sources": [
+          "https://www.ntvenglish.com/movie-news/ravi-teja-opens-up-about-his-early-struggles-and-upcoming-film.html"
+        ],
+        "confidence": "single-source"
+      },
+      {
+        "fact": "His first real (credited) role was in Krishna Vamsi's Sindhooram (1997), which won the National Film Award for Best Feature Film in Telugu.",
+        "year": "1997",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ravi_Teja",
+          "https://en.wikipedia.org/wiki/Ravi_Teja_filmography",
+          "https://thetelugufilmnagar.com/the-journey-of-ravi-teja-from-a-sidekick-to-the-mass-maharaja"
+        ],
+        "confidence": "conflicting",
+        "note": "Both sources agree on the film, the year and the National Award. Wikipedia calls his role 'supporting', while Telugu Film Nagar calls it 'lead hero'. Safer wording: 'his first major role'."
+      },
+      {
+        "fact": "His first solo lead was Nee Kosam (1999), directed by Srinu Vaitla, which won him the Nandi Special Jury Award.",
+        "year": "1999",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ravi_Teja",
+          "https://www.filmibeat.com/celebs/ravi-teja/biography.html",
+          "https://www.outlookindia.com/art-entertainment/five-best-movies-of-ravi-teja-to-watch-on-his-birthday-news-47276"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "Puri Jagannadh's Itlu Sravani Subramanyam (2001) was his big break. The duo followed it with Avunu Valliddaru Ista Paddaru! (2002), Idiot (2002), a blockbuster that set his energetic, sarcastic screen style, and Amma Nanna O Tamila Ammayi (2003).",
+        "year": "2001-2003",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ravi_Teja",
+          "https://www.filmibeat.com/celebs/ravi-teja/biography.html",
+          "https://thetelugufilmnagar.com/the-journey-of-ravi-teja-from-a-sidekick-to-the-mass-maharaja"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "He won a second Nandi Special Jury Award for Khadgam (2002).",
+        "year": "2002",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ravi_Teja",
+          "https://www.outlookindia.com/art-entertainment/five-best-movies-of-ravi-teja-to-watch-on-his-birthday-news-47276"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "Amma Nanna O Tamila Ammayi (2003) was his 25th film, and Devudu Chesina Manushulu (2012) his 50th.",
+        "year": "2003",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ravi_Teja_filmography"
+        ],
+        "confidence": "single-source"
+      },
+      {
+        "fact": "S. S. Rajamouli's Vikramarkudu (2006), in which he played a double role, was his biggest hit up to then. Outlook says it was the third-highest-grossing Telugu film of 2006, and it was remade in Hindi as Rowdy Rathore with Akshay Kumar.",
+        "year": "2006",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ravi_Teja",
+          "https://www.outlookindia.com/art-entertainment/five-best-movies-of-ravi-teja-to-watch-on-his-birthday-news-47276",
+          "https://thetelugufilmnagar.com/the-journey-of-ravi-teja-from-a-sidekick-to-the-mass-maharaja"
+        ],
+        "confidence": "two-source",
+        "note": "Wikipedia gives a gross of over Rs 25 crore (single-source figure)."
+      },
+      {
+        "fact": "He won the Nandi Award for Best Actor for Neninthe (2008), directed by Puri Jagannadh.",
+        "year": "2008",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ravi_Teja",
+          "https://www.indiaglitz.com/nandi-awards-2008-announced-telugu-news-51066",
+          "https://www.outlookindia.com/art-entertainment/five-best-movies-of-ravi-teja-to-watch-on-his-birthday-news-47276"
+        ],
+        "confidence": "two-source",
+        "note": "This makes three Nandi Awards in total (two Special Jury awards and one Best Actor). Hans India's claim of a Nandi for Idiot and a Filmfare for Kick is not supported by other sources and was left out."
+      },
+      {
+        "fact": "Kick (2009), directed by Surender Reddy, was a commercial success and was remade in Hindi with Salman Khan; Wikipedia gives its gross as over Rs 30 crore.",
+        "year": "2009",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ravi_Teja",
+          "https://www.outlookindia.com/art-entertainment/five-best-movies-of-ravi-teja-to-watch-on-his-birthday-news-47276",
+          "https://thetelugufilmnagar.com/the-journey-of-ravi-teja-from-a-sidekick-to-the-mass-maharaja"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "He appeared on the Forbes India Celebrity 100 list every year from 2012 to 2015.",
+        "year": "2012-2015",
+        "sources": [
+          "https://zee5.com/zee5news/ravi-teja-birthday-special-running-away-to-see-a-superstar-to-becoming-the-mass-maharaja"
+        ],
+        "confidence": "single-source"
+      },
+      {
+        "fact": "Lesser-known: he lends his voice to other films. He voiced a bicycle in Rajamouli's Maryada Ramanna (2010), a bonsai tree named Chanti in Awe (2018, produced by Nani), and Koti the monkey in Hanu-Man (2024).",
+        "year": "2010",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ravi_Teja_filmography"
+        ],
+        "confidence": "single-source"
+      },
+      {
+        "fact": "After a lean patch in the mid-2010s, Raja The Great (2017), directed by Anil Ravipudi, was a comeback hit; Outlook says it grossed over Rs 50 crore.",
+        "year": "2017",
+        "sources": [
+          "https://www.outlookindia.com/art-entertainment/five-best-movies-of-ravi-teja-to-watch-on-his-birthday-news-47276",
+          "https://www.thehansindia.com/cinema/biography/ravi-teja-biography-accomplished-telugu-actor-and-philanthropist-778100"
+        ],
+        "confidence": "two-source",
+        "note": "Hans India says he took a short break and came back with this film. The Rs 50 crore figure is from Outlook only."
+      },
+      {
+        "fact": "He turned producer with his banner RT Teamworks; its productions include Ravanasura (2023), Changure Bangaru Raja (2023) and the Tamil film Gatta Kusthi (2022).",
+        "year": "2022-2023",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ravi_Teja_filmography"
+        ],
+        "confidence": "single-source"
+      },
+      {
+        "fact": "Mass Jathara (released 31 October 2025), directed by debutant Bhanu Bhogavarapu, is his 75th film as a lead (tagged RT75).",
+        "year": "2025",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Mass_Jathara",
+          "https://www.indiaglitz.com/mass-raja-ravi-tejas-milestone-75th-film-launched-on-ugadi-news-353207"
+        ],
+        "confidence": "two-source",
+        "note": "Counting the uncredited bit roles, his total screen credits are higher: the Wikipedia filmography lists about 86 released films (an inferred count)."
+      }
+    ],
+    "conflicts": [
+      "First film: Wikipedia and Outlook say Karthavyam (1990), as an uncredited bit or supporting role. Hans India names Aaj Ka Goonda Raj (1992) as his first role. The Karthavyam version is better supported.",
+      "Debut 'proper': Wikipedia calls Sindhooram (1997) his debut in a supporting role, and Nee Kosam (1999) his first lead. Telugu Film Nagar calls Sindhooram his first lead. Zee5 calls Nee Kosam his 'acting debut'. Best wording: first uncredited appearance 1990, first major role Sindhooram 1997, first solo lead Nee Kosam 1999.",
+      "Origin of 'Mass Maharaja': Wikipedia says he came to be called that after Veera (2011), but the claim is tagged 'citation needed'. Telugu Film Nagar links the image to Puri Jagannadh's Idiot (2002). This is unresolved; don't state an origin as fact.",
+      "Education: Wikipedia says he dropped out of Siddhartha Degree College, while Zee5 says he completed a bachelor's degree in Vijayawada. Wikipedia and Filmibeat both say he left midway, so that version is better supported.",
+      "Breakthrough: most sources name Itlu Sravani Subramanyam (2001) and Idiot (2002). Zee5 credits 'Chanti (1999)', which no other source supports; it is likely an error and was left out.",
+      "Awards: Hans India claims a Nandi for Idiot and a Filmfare Award for Kick; neither is supported elsewhere and both were left out. The verified count is three Nandi Awards (Nee Kosam and Khadgam Special Jury, and Best Actor for Neninthe)."
+    ],
+    "best_hook": "Ravi Teja spent about seven years (1990-1996) in uncredited bit roles and as an assistant director in Madras. He had given up on acting until director Krishna Vamsi warned him: act in this film, or lose the role he'd promised in Sindhooram. Almost three decades later, Mass Jathara (2025) was his 75th film as a hero."
+  },
+  "Savitri": {
+    "facts": [
+      {
+        "fact": "Her name is given as Nissankara Savitri; after her marriage she was also known as Savitri Ganesan.",
+        "year": null,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Savitri_(actress)"
+        ],
+        "confidence": "single-source",
+        "note": "Wikipedia doesn't explicitly label either name as her birth name. Her mother's name is Nissankara Subhadramma."
+      },
+      {
+        "fact": "She was born on 6 December in Chirravuru, Guntur district, Madras Presidency (now Andhra Pradesh). Sources disagree on the year.",
+        "year": "1934 or 1936",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Savitri_(actress)",
+          "https://theprint.in/theprint-profile/savitri-stood-out-when-south-film-was-ruled-by-ntr-nageswara-rao-movies-waited-for-her/777102",
+          "https://scroll.in/reel/878150/scroll_in",
+          "https://www.dailymirror.lk/print/dbs-jeyaraj-column/Biopic-of-Nadigaiyar-Thilagam-Savitri-Rise-and-Fall-of-a-Great-Actress/192-149837"
+        ],
+        "confidence": "conflicting",
+        "note": "Chirravuru, Guntur district is confirmed by three sources. The 6 December date has wide support, but the year conflicts (see conflicts). Don't state the year on air; say she was born in the mid-1930s."
+      },
+      {
+        "fact": "Her father, Guravayya, died when she was about six months old. Her mother, Subhadramma, then raised her and her elder sister Maruti in the home of an aunt and uncle.",
+        "year": null,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Savitri_(actress)",
+          "https://theprint.in/theprint-profile/savitri-stood-out-when-south-film-was-ruled-by-ntr-nageswara-rao-movies-waited-for-her/777102",
+          "https://www.dailymirror.lk/print/dbs-jeyaraj-column/Biopic-of-Nadigaiyar-Thilagam-Savitri-Rise-and-Fall-of-a-Great-Actress/192-149837"
+        ],
+        "confidence": "two-source",
+        "note": "Spelling of her father's name varies: 'Guravayya' (Wikipedia), 'Kuruvaiyya' (Daily Mirror)."
+      },
+      {
+        "fact": "Her uncle, Kommareddy Venkataramaiah (Chowdary), became her guardian. He spotted her talent and put her into dance and stage performances.",
+        "year": null,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Savitri_(actress)",
+          "https://theprint.in/theprint-profile/savitri-stood-out-when-south-film-was-ruled-by-ntr-nageswara-rao-movies-waited-for-her/777102",
+          "https://www.dailymirror.lk/print/dbs-jeyaraj-column/Biopic-of-Nadigaiyar-Thilagam-Savitri-Rise-and-Fall-of-a-Great-Actress/192-149837"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "As a child she performed in dance-dramas with a theatre company, which Wikipedia says was run by actor Kongara Jaggayya.",
+        "year": null,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Savitri_(actress)",
+          "https://www.dailymirror.lk/print/dbs-jeyaraj-column/Biopic-of-Nadigaiyar-Thilagam-Savitri-Rise-and-Fall-of-a-Great-Actress/192-149837",
+          "https://scroll.in/reel/878150/scroll_in"
+        ],
+        "confidence": "two-source",
+        "note": "The Jaggayya link comes only from Wikipedia."
+      },
+      {
+        "fact": "Lesser-known: according to ThePrint, a Bharatanatyam teacher ridiculed her, so she learned the dance by watching him teach other students.",
+        "year": null,
+        "sources": [
+          "https://theprint.in/theprint-profile/savitri-stood-out-when-south-film-was-ruled-by-ntr-nageswara-rao-movies-waited-for-her/777102"
+        ],
+        "confidence": "single-source"
+      },
+      {
+        "fact": "In 1949 she screen-tested for Agni Pariksha but was rejected for looking too young.",
+        "year": "1949",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Savitri_(actress)"
+        ],
+        "confidence": "single-source"
+      },
+      {
+        "fact": "Her first film was Samsaram (1950, Telugu). She was originally cast as a lead but was replaced because she needed too many retakes, and ended up with only a minor role.",
+        "year": "1950",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Savitri_(actress)",
+          "https://theprint.in/theprint-profile/savitri-stood-out-when-south-film-was-ruled-by-ntr-nageswara-rao-movies-waited-for-her/777102",
+          "https://www.dailymirror.lk/print/dbs-jeyaraj-column/Biopic-of-Nadigaiyar-Thilagam-Savitri-Rise-and-Fall-of-a-Great-Actress/192-149837"
+        ],
+        "confidence": "two-source",
+        "note": "ThePrint confirms a 1950 first film she was dismissed from for retakes, but doesn't name it. Scroll calls Pelli Chesi Choodu (1952) her debut (see conflicts)."
+      },
+      {
+        "fact": "In 1951 she had small roles in Roopavati and the classic Pathala Bhairavi.",
+        "year": "1951",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Savitri_(actress)"
+        ],
+        "confidence": "single-source"
+      },
+      {
+        "fact": "Her first significant role and breakthrough was as the second heroine in L. V. Prasad's Pelli Chesi Choodu (1952), made in both Telugu and Tamil (Kalyanam Panni Paar).",
+        "year": "1952",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Savitri_(actress)",
+          "https://theprint.in/theprint-profile/savitri-stood-out-when-south-film-was-ruled-by-ntr-nageswara-rao-movies-waited-for-her/777102",
+          "https://www.dailymirror.lk/print/dbs-jeyaraj-column/Biopic-of-Nadigaiyar-Thilagam-Savitri-Rise-and-Fall-of-a-Great-Actress/192-149837",
+          "https://scroll.in/reel/878150/scroll_in"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "Playing Parvati (Paro) in Devadasu (1953) made her a star in both Telugu and Tamil cinema.",
+        "year": "1953",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Savitri_(actress)",
+          "https://www.dailymirror.lk/print/dbs-jeyaraj-column/Biopic-of-Nadigaiyar-Thilagam-Savitri-Rise-and-Fall-of-a-Great-Actress/192-149837",
+          "https://www.thetelugufilmnagar.com/2019/12/06/mahanati-savitri-83rd-birth-anniversary-of-legendary-actress/"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "She starred in Missamma (1955); Wikipedia says she got the title role of Miss Mary after replacing Bhanumathi.",
+        "year": "1955",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Savitri_(actress)",
+          "https://theprint.in/theprint-profile/savitri-stood-out-when-south-film-was-ruled-by-ntr-nageswara-rao-movies-waited-for-her/777102",
+          "https://scroll.in/reel/878150/scroll_in"
+        ],
+        "confidence": "two-source",
+        "note": "The film is two-source. The Bhanumathi replacement is Wikipedia only."
+      },
+      {
+        "fact": "Her role as Sasirekha in K. V. Reddy's Mayabazar (1957) is one of her most famous; Wikipedia says it 'skyrocketed her to stardom'.",
+        "year": "1957",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Savitri_(actress)",
+          "https://www.thetelugufilmnagar.com/2019/12/06/mahanati-savitri-83rd-birth-anniversary-of-legendary-actress/",
+          "https://scroll.in/reel/878150/scroll_in"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "Her other notable films include Kalathur Kannamma (1959), Chivaraku Migiledi (1960), Pasamalar (1961), Narthanasala (1963, as Draupadi), Karpagam (1963), Mooga Manasulu (1964) and Thiruvilaiyadal.",
+        "year": "1959-1967",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Savitri_(actress)",
+          "https://scroll.in/reel/878150/scroll_in",
+          "https://theprint.in/theprint-profile/savitri-stood-out-when-south-film-was-ruled-by-ntr-nageswara-rao-movies-waited-for-her/777102",
+          "https://www.thetelugufilmnagar.com/2019/12/06/mahanati-savitri-83rd-birth-anniversary-of-legendary-actress/"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "She was called 'Mahanati' (Great Actress) in Telugu and 'Nadigaiyar Thilagam' (Pride of Actresses) in Tamil.",
+        "year": null,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Savitri_(actress)",
+          "https://www.dailymirror.lk/print/dbs-jeyaraj-column/Biopic-of-Nadigaiyar-Thilagam-Savitri-Rise-and-Fall-of-a-Great-Actress/192-149837"
+        ],
+        "confidence": "two-source"
+      },
+      {
+        "fact": "She worked mainly in Telugu and Tamil but also in Kannada, Hindi and Malayalam. One count is 248 films: 136 Telugu, 90 Tamil, 9 Kannada, 7 Hindi and 6 Malayalam.",
+        "year": "1950-1981",
+        "sources": [
+          "https://www.dailymirror.lk/print/dbs-jeyaraj-column/Biopic-of-Nadigaiyar-Thilagam-Savitri-Rise-and-Fall-of-a-Great-Actress/192-149837",
+          "https://en.wikipedia.org/wiki/Savitri_(actress)",
+          "https://theprint.in/theprint-profile/savitri-stood-out-when-south-film-was-ruled-by-ntr-nageswara-rao-movies-waited-for-her/777102",
+          "https://www.thetelugufilmnagar.com/2019/12/06/mahanati-savitri-83rd-birth-anniversary-of-legendary-actress/"
+        ],
+        "confidence": "conflicting",
+        "note": "Counts vary: 248 (Daily Mirror), 'more than 250' (Wikipedia), 'over 300' (ThePrint), '200 odd' (Telugu Film Nagar). The safest on-air wording is 'around 250 films'."
+      },
+      {
+        "fact": "She married Tamil actor Gemini Ganesan in 1952.",
+        "year": "1952",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Savitri_(actress)",
+          "https://scroll.in/reel/878150/scroll_in"
+        ],
+        "confidence": "two-source",
+        "note": "Scroll confirms the marriage but not the year, so 1952 is single-source (Wikipedia). Keep it to this public fact only, with no relationship detail."
+      },
+      {
+        "fact": "For Chivaraku Migiledi (1960) she received a 'special mention' at the national awards, popularly called the Rashtrapati award.",
+        "year": "1960",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Savitri_(actress)"
+        ],
+        "confidence": "single-source",
+        "note": "Wikipedia calls it a special mention, not an award. Director Nag Ashwin said in 2019 that she 'never won a national award' (Deccan Chronicle), so don't call it a National Award."
+      },
+      {
+        "fact": "She became one of the early women directors in Telugu cinema. Her directorial debut, Chinnari Papalu (1968), was made with a largely female crew and won the Nandi Award for Second Best Feature Film (Silver).",
+        "year": "1968",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Chinnari_Papalu",
+          "https://en.wikipedia.org/wiki/Savitri_(actress)"
+        ],
+        "confidence": "single-source",
+        "note": "Both sources are Wikipedia. She also directed Matru Devata (1969) and the Tamil film Kuzhandhai Ullam (1969). The Daily Mirror confirms she directed and produced films."
+      },
+      {
+        "fact": "Lesser-known: Scroll describes her as also a producer, director, singer and race-car driver, with a collection of vintage cars.",
+        "year": null,
+        "sources": [
+          "https://scroll.in/reel/878150/scroll_in"
+        ],
+        "confidence": "single-source"
+      },
+      {
+        "fact": "Lesser-known: ThePrint reports that at her peak she donated her jewellery to an army relief fund.",
+        "year": null,
+        "sources": [
+          "https://theprint.in/theprint-profile/savitri-stood-out-when-south-film-was-ruled-by-ntr-nageswara-rao-movies-waited-for-her/777102"
+        ],
+        "confidence": "single-source",
+        "note": "Wikipedia mentions her philanthropy generally but not this donation."
+      },
+      {
+        "fact": "She fell into a coma in 1980 and remained in it for about 19 months. She died in Madras on 26 December 1981.",
+        "year": "1981",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Savitri_(actress)",
+          "https://theprint.in/theprint-profile/savitri-stood-out-when-south-film-was-ruled-by-ntr-nageswara-rao-movies-waited-for-her/777102",
+          "https://www.dailymirror.lk/print/dbs-jeyaraj-column/Biopic-of-Nadigaiyar-Thilagam-Savitri-Rise-and-Fall-of-a-Great-Actress/192-149837"
+        ],
+        "confidence": "two-source",
+        "note": "Her age at death is given as 47 (Wikipedia, Scroll) or 46 (ThePrint), depending on the birth year. Keep this brief, as the brief asked."
+      },
+      {
+        "fact": "In 2011 India Post issued a Rs 5 postage stamp bearing her face.",
+        "year": "2011",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Savitri_(actress)"
+        ],
+        "confidence": "single-source"
+      },
+      {
+        "fact": "Her life was made into Mahanati (2018), directed by Nag Ashwin, with Keerthy Suresh as Savitri and Dulquer Salmaan as Gemini Ganesan. It released on 9 May 2018 in Telugu, with a Tamil version titled Nadigaiyar Thilagam, and was a commercial success.",
+        "year": "2018",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Mahanati",
+          "https://scroll.in/reel/878150/scroll_in",
+          "https://www.deccanchronicle.com/nation/current-affairs/100819/fourth-telegu-actress-to-win-the-honour.html"
+        ],
+        "confidence": "two-source",
+        "note": "Wikipedia gives the box office as about Rs 83 crore gross on a Rs 25 crore budget (single-source figures). Scroll reports her daughter Vijaya Chamundeswari helped with the script."
+      },
+      {
+        "fact": "Mahanati won three National Film Awards at the 66th edition (announced August 2019): Best Telugu Film, Best Actress for Keerthy Suresh, and Best Costume Design. Keerthy was the first Telugu-film Best Actress winner since Vijayashanti in 1990.",
+        "year": "2019",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Mahanati",
+          "https://www.deccanchronicle.com/nation/current-affairs/100819/fourth-telegu-actress-to-win-the-honour.html",
+          "https://theprint.in/theprint-profile/savitri-stood-out-when-south-film-was-ruled-by-ntr-nageswara-rao-movies-waited-for-her/777102"
+        ],
+        "confidence": "two-source",
+        "note": "The 'first since Vijayashanti 1990' point comes only from Deccan Chronicle."
+      }
+    ],
+    "conflicts": [
+      "Birth year: 6 December 1934 (Wikipedia, Scroll; consistent with Wikipedia's age of 47 at death), 6 December 1936 (ThePrint, and Telugu Film Nagar's '83rd birth anniversary' in 2019), and 4 January 1936 (Daily Mirror, Sri Lanka). Your brief's '1935/36' matches none of these exactly. 6 December is the best-supported date; the year is genuinely disputed. Say 'born in the mid-1930s' on air.",
+      "First film: Samsaram (1950), as a minor role after being dropped as lead (Wikipedia, Daily Mirror; ThePrint describes the same 1950 episode without naming the film), versus Pelli Chesi Choodu (1952), called her 'debut' by Scroll. The Samsaram version is better supported. Pelli Chesi Choodu was her first significant role.",
+      "Film count: 248 (Daily Mirror, with a language breakdown), 'more than 250' (Wikipedia), 'over 300' (ThePrint), '200 odd' (Telugu Film Nagar). Use 'around 250'.",
+      "Age at death: 47 (Wikipedia, Scroll) or 46 (ThePrint), following from the birth-year dispute.",
+      "National recognition: Wikipedia records a national-level 'special mention' for Chivaraku Migiledi (1960). Mahanati director Nag Ashwin said she never won a National Award. Both can be true; don't claim she won a National Award."
+    ],
+    "best_hook": "In 1950 the girl who would be called 'Mahanati' was dropped as heroine of her very first film, Samsaram, for needing too many retakes, and was left with a tiny role. Within a few years she was one of the top stars of Telugu and Tamil cinema. Decades later, an actress playing her won the National Award."
+  }
+}
